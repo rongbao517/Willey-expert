@@ -1,0 +1,72 @@
+=== Job started: Thu Jun  4 06:52:40 AM UTC 2026 ===
+Node: nid010268
+GPU: 0
+optuna: 4.8.0 | torch: 2.6.0+cu126 | sqlite3: 3.50.2
+CUDA available: True
+CUDA device: NVIDIA GH200 120GB
+Device: cuda
+N_TRIALS=60, TRIAL_MAX_EPOCHS=60, FINAL_MAX_EPOCHS=200
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+
+Split — train: 11070, val: 5535, test: 5535
+Train label dist: [540, 10530]
+Val   label dist: [270, 5265]
+Test  label dist: [270, 5265]
+
+Starting Optuna search: 60 trials, up to 60 epochs each.
+Optuna finished in 155.3 min
+
+Best trial #31
+Best val f1_macro: 0.9811
+Best params: {'rnn_type': 'gru', 'hidden_size': 128, 'num_layers': 2, 'bidirectional': False, 'dropout': 0.25960443349430423, 'mlp_hidden': 192, 'lr': 0.0022749984739763693, 'weight_decay': 0.00040907858156503826, 'batch_size': 128, 'fixed_len': 48, 'focal_gamma': 2.171097467291882, 'smooth_alpha': 0.1666887048513131, 'input_dropout': 0.05865950697602374, 'embedding_dropout': 0.12414669841590165, 'modality_dropout': 0.04446784499897051, 'seq_aug_prob': 0.47045967696719354, 'aug_missing_rate': 0.0625277282844961, 'aug_noise_std': 0.023166333075035458, 'aug_outlier_rate': 0.0025114024537421947, 'aug_outlier_mag': 3.0159968335523}
+All trials saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_optuna_robust/optuna_trials.csv
+
+============================================================
+Final training with best params (up to 200 epochs)...
+Epoch 001 | loss=0.2424 | train_f1=0.1494 | val_f1=0.6291 | th=0.160 | no_improve=0/35
+Epoch 010 | loss=0.2149 | train_f1=0.2360 | val_f1=0.6322 | th=0.190 | no_improve=6/35
+Epoch 020 | loss=0.2278 | train_f1=0.1663 | val_f1=0.6449 | th=0.155 | no_improve=0/35
+Epoch 030 | loss=0.1923 | train_f1=0.3602 | val_f1=0.6547 | th=0.195 | no_improve=0/35
+Epoch 040 | loss=0.1605 | train_f1=0.4077 | val_f1=0.7391 | th=0.155 | no_improve=0/35
+Epoch 050 | loss=0.1266 | train_f1=0.4713 | val_f1=0.8598 | th=0.090 | no_improve=0/35
+Epoch 060 | loss=0.0955 | train_f1=0.5276 | val_f1=0.8709 | th=0.080 | no_improve=5/35
+Epoch 070 | loss=0.0894 | train_f1=0.6060 | val_f1=0.9049 | th=0.145 | no_improve=2/35
+Epoch 080 | loss=0.0692 | train_f1=0.6196 | val_f1=0.9289 | th=0.105 | no_improve=0/35
+Epoch 090 | loss=0.0826 | train_f1=0.5835 | val_f1=0.9277 | th=0.065 | no_improve=8/35
+Epoch 100 | loss=0.0636 | train_f1=0.6885 | val_f1=0.9509 | th=0.185 | no_improve=0/35
+Epoch 110 | loss=0.0683 | train_f1=0.6778 | val_f1=0.9454 | th=0.115 | no_improve=3/35
+Epoch 120 | loss=0.0638 | train_f1=0.6559 | val_f1=0.8988 | th=0.140 | no_improve=3/35
+Epoch 130 | loss=0.0460 | train_f1=0.7261 | val_f1=0.9522 | th=0.085 | no_improve=13/35
+Epoch 140 | loss=0.0601 | train_f1=0.7051 | val_f1=0.9447 | th=0.110 | no_improve=3/35
+Epoch 150 | loss=0.0574 | train_f1=0.7183 | val_f1=0.9524 | th=0.195 | no_improve=13/35
+Epoch 160 | loss=0.0519 | train_f1=0.7254 | val_f1=0.9612 | th=0.110 | no_improve=1/35
+Epoch 170 | loss=0.0470 | train_f1=0.7290 | val_f1=0.9607 | th=0.095 | no_improve=9/35
+Epoch 180 | loss=0.0433 | train_f1=0.7810 | val_f1=0.9572 | th=0.225 | no_improve=19/35
+Epoch 190 | loss=0.0465 | train_f1=0.7234 | val_f1=0.9634 | th=0.150 | no_improve=7/35
+Epoch 200 | loss=0.0565 | train_f1=0.6968 | val_f1=0.9501 | th=0.140 | no_improve=17/35
+Training history saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_optuna_robust/dual_rnn_optuna_training_history.csv
+
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_optuna_robust/dual_rnn_trialbest_val_f1_macro_0.9727.pt
+Best epoch: 183
+Best threshold: 0.240
+Val  metrics: {'acc': 0.9949412827461608, 'balanced_acc': 0.9727445394112061, 'f1_0': 0.9481481481481482, 'f1_pos': 0.997340930674264, 'f1_macro': 0.9727445394112061}
+Test metrics: {'acc': 0.9924119241192412, 'balanced_acc': 0.9784425451092118, 'f1_0': 0.9252669039145908, 'f1_pos': 0.99600304529882, 'f1_macro': 0.9606349746067053}
+
+Test confusion matrix:
+[[ 260   10]
+ [  32 5233]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.8904    0.9630    0.9253       270
+           1     0.9981    0.9939    0.9960      5265
+
+    accuracy                         0.9924      5535
+   macro avg     0.9443    0.9784    0.9606      5535
+weighted avg     0.9928    0.9924    0.9926      5535
+
+Training curves saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_optuna_robust/dual_rnn_optuna_training_curves.png
+Param importance saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_optuna_robust/optuna_param_importance.png
+Trial history plot saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_optuna_robust/optuna_trial_history.png
+=== Job finished: Thu Jun  4 09:36:17 AM UTC 2026 ===

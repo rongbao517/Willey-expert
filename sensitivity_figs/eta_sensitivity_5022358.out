@@ -1,0 +1,22 @@
+Google Drive mount skipped: No module named 'google.colab'
+Skipping Optuna install/import for server run; RUN_OPTUNA=False
+Optuna unavailable: Module 'sqlite3' is not installed.
+Use:
+  sudo zypper install python311
+to install it.
+Device: cuda
+Save dir: /home/b5by/zhirong.b5by/work/willey revise/saved_models
+Split mode: time
+Time split -> train months=[1, 2, 3, 4, 5, 6], val months=[7, 8, 9], test months=[10, 11, 12]
+Grid ID is used for splitting and graph construction, but excluded from static features.
+X_dyn: (12, 1845, 64, 2) [months, grids, time_steps, channels]
+X_static: (12, 1845, 13)
+y: (12, 1845)
+Neighbor index: (1845, 13)
+Train labels: 11070
+Val labels: 5535
+Test labels: 5535
+Label counts: [1080, 21060]
+Checkpoint best_threshold: 0.075
+有效节点数: 1845
+概率范围: [0.011, 0.996]

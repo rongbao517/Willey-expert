@@ -1,0 +1,75 @@
+Google Drive mount skipped: No module named 'google.colab'
+torch_geometric is already installed: 2.7.0
+Device: cuda
+Save dir: /home/b5by/zhirong.b5by/work/willey revise/saved_models_gat_250
+Split mode: time
+Selection metric: f1_macro
+Time split -> train months=[1, 2, 3, 4, 5, 6], val months=[7, 8, 9], test months=[10, 11, 12]
+Grid ID is used for graph construction/splitting, but excluded from model features.
+Data(x=[22140, 117], edge_index=[2, 222582], y=[22140], train_edge_index=[2, 109446], val_edge_index=[2, 166014], train_mask=[22140], val_mask=[22140], test_mask=[22140])
+Feature dim: 117
+Edges: 222582
+Train-only edges: 109446
+Train+val edges: 166014
+Train samples: 11070
+Val samples: 5535
+Test samples: 5535
+Label counts: [1080, 21060]
+GATBinaryClassifier(
+  (convs): ModuleList(
+    (0): GATConv(117, 64, heads=4)
+  )
+  (out_conv): GATConv(256, 2, heads=1)
+)
+Epoch 001 | loss=0.8787 | train_macro_f1=0.3534 | val_macro_f1=0.3187 | val_acc=0.4396
+Epoch 010 | loss=0.6026 | train_macro_f1=0.5809 | val_macro_f1=0.5839 | val_acc=0.9044
+Epoch 020 | loss=0.5651 | train_macro_f1=0.5730 | val_macro_f1=0.5397 | val_acc=0.7566
+Epoch 030 | loss=0.5590 | train_macro_f1=0.5714 | val_macro_f1=0.5707 | val_acc=0.7984
+Epoch 040 | loss=0.5419 | train_macro_f1=0.5865 | val_macro_f1=0.5804 | val_acc=0.8103
+Epoch 050 | loss=0.5377 | train_macro_f1=0.5894 | val_macro_f1=0.5912 | val_acc=0.8193
+Epoch 060 | loss=0.5318 | train_macro_f1=0.5919 | val_macro_f1=0.5855 | val_acc=0.8123
+Epoch 070 | loss=0.5260 | train_macro_f1=0.5997 | val_macro_f1=0.6028 | val_acc=0.8322
+Epoch 080 | loss=0.5203 | train_macro_f1=0.6021 | val_macro_f1=0.6054 | val_acc=0.8343
+Epoch 090 | loss=0.5094 | train_macro_f1=0.6042 | val_macro_f1=0.6050 | val_acc=0.8345
+Epoch 100 | loss=0.5152 | train_macro_f1=0.6075 | val_macro_f1=0.6043 | val_acc=0.8332
+Epoch 110 | loss=0.4989 | train_macro_f1=0.6104 | val_macro_f1=0.6073 | val_acc=0.8363
+Epoch 120 | loss=0.5063 | train_macro_f1=0.6104 | val_macro_f1=0.6160 | val_acc=0.8452
+Epoch 130 | loss=0.4948 | train_macro_f1=0.6107 | val_macro_f1=0.6134 | val_acc=0.8410
+Epoch 140 | loss=0.5021 | train_macro_f1=0.6184 | val_macro_f1=0.6167 | val_acc=0.8443
+Epoch 150 | loss=0.4989 | train_macro_f1=0.6149 | val_macro_f1=0.6154 | val_acc=0.8430
+Epoch 160 | loss=0.4875 | train_macro_f1=0.6190 | val_macro_f1=0.6228 | val_acc=0.8502
+Epoch 170 | loss=0.4793 | train_macro_f1=0.6147 | val_macro_f1=0.6183 | val_acc=0.8459
+Epoch 180 | loss=0.4809 | train_macro_f1=0.6230 | val_macro_f1=0.6247 | val_acc=0.8520
+Epoch 190 | loss=0.4659 | train_macro_f1=0.6178 | val_macro_f1=0.6147 | val_acc=0.8423
+Epoch 200 | loss=0.4741 | train_macro_f1=0.6154 | val_macro_f1=0.6298 | val_acc=0.8584
+Epoch 210 | loss=0.4642 | train_macro_f1=0.6228 | val_macro_f1=0.6346 | val_acc=0.8627
+Epoch 220 | loss=0.4633 | train_macro_f1=0.6239 | val_macro_f1=0.6246 | val_acc=0.8490
+Epoch 230 | loss=0.4580 | train_macro_f1=0.6260 | val_macro_f1=0.6305 | val_acc=0.8575
+Epoch 240 | loss=0.4504 | train_macro_f1=0.6230 | val_macro_f1=0.6312 | val_acc=0.8576
+Epoch 250 | loss=0.4405 | train_macro_f1=0.6277 | val_macro_f1=0.6390 | val_acc=0.8656
+Best model saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_gat_250/best_gat_binary.pt
+     epoch  train_loss  train_acc  ...  val_f1_0  val_f1_pos  val_f1_macro
+245    246    0.454279   0.832159  ...  0.340704    0.918266      0.629485
+246    247    0.445939   0.831256  ...  0.340741    0.918721      0.629731
+247    248    0.441160   0.834779  ...  0.345059    0.920818      0.632938
+248    249    0.440923   0.841012  ...  0.347826    0.922704      0.635265
+249    250    0.440493   0.847787  ...  0.353043    0.925000      0.639022
+
+[5 rows x 12 columns]
+Best epoch: 250
+Validation metrics: {'acc': 0.8655826558265582, 'balanced_acc': 0.811633428300095, 'f1_0': 0.35304347826086957, 'f1_pos': 0.925, 'f1_macro': 0.6390217391304348}
+Test metrics: {'acc': 0.8390243902439024, 'balanced_acc': 0.8310541310541311, 'f1_0': 0.3325842696629214, 'f1_pos': 0.9084745762711864, 'f1_macro': 0.6205294229670539}
+Test confusion matrix:
+[[ 222   48]
+ [ 843 4422]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.2085    0.8222    0.3326       270
+           1     0.9893    0.8399    0.9085      5265
+
+    accuracy                         0.8390      5535
+   macro avg     0.5989    0.8311    0.6205      5535
+weighted avg     0.9512    0.8390    0.8804      5535
+

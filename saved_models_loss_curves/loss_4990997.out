@@ -1,0 +1,268 @@
+=== Job started: Tue Jun  2 01:28:18 PM UTC 2026 ===
+Node: nid010410  GPU: 0
+Device: cuda  MAX_EPOCHS=200
+
+Loading data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Train=11070 samples  Labels: [540, 10530]
+
+============================================================
+Training all 5 models for 200 epochs (no early stopping)
+============================================================
+
+Building panel tensors (shared)...
+
+Building GAT data...
+
+[1/5] DualRNN
+  DualRNN  ep  20 | loss=0.0833
+  DualRNN  ep  40 | loss=0.0103
+  DualRNN  ep  60 | loss=0.0010
+  DualRNN  ep  80 | loss=0.0005
+  DualRNN  ep 100 | loss=0.0010
+  DualRNN  ep 120 | loss=0.0002
+  DualRNN  ep 140 | loss=0.0001
+  DualRNN  ep 160 | loss=0.0000
+  DualRNN  ep 180 | loss=0.0001
+  DualRNN  ep 200 | loss=0.0000
+
+[2/5] AGG-DGRU
+  AGG-DGRU ep  20 | loss=0.2935
+  AGG-DGRU ep  40 | loss=0.2604
+  AGG-DGRU ep  60 | loss=0.1875
+  AGG-DGRU ep  80 | loss=0.1338
+  AGG-DGRU ep 100 | loss=0.0984
+  AGG-DGRU ep 120 | loss=0.0646
+  AGG-DGRU ep 140 | loss=0.0500
+  AGG-DGRU ep 160 | loss=0.0448
+  AGG-DGRU ep 180 | loss=0.0391
+  AGG-DGRU ep 200 | loss=0.0332
+
+[3/5] GAT
+  GAT      ep   3 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep   4 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep   5 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep   6 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep   7 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep   8 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep   9 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  10 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  11 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  12 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  13 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  14 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  15 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  16 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  17 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  18 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  19 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  20 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  21 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  22 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  23 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  24 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  25 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  26 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  27 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  28 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  29 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  30 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  31 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  32 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  33 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  34 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  35 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  36 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  37 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  38 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  39 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  40 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  41 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  42 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  43 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  44 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  45 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  46 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  47 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  48 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  49 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  50 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  51 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  52 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  53 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  54 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  55 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  56 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  57 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  58 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  59 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  60 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  61 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  62 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  63 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  64 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  65 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  66 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  67 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  68 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  69 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  70 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  71 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  72 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  73 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  74 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  75 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  76 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  77 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  78 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  79 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  80 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  81 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  82 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  83 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  84 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  85 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  86 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  87 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  88 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  89 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  90 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  91 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  92 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  93 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  94 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  95 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  96 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  97 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  98 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep  99 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 100 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 101 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 102 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 103 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 104 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 105 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 106 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 107 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 108 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 109 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 110 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 111 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 112 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 113 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 114 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 115 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 116 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 117 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 118 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 119 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 120 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 121 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 122 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 123 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 124 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 125 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 126 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 127 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 128 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 129 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 130 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 131 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 132 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 133 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 134 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 135 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 136 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 137 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 138 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 139 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 140 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 141 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 142 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 143 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 144 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 145 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 146 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 147 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 148 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 149 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 150 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 151 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 152 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 153 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 154 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 155 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 156 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 157 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 158 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 159 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 160 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 161 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 162 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 163 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 164 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 165 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 166 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 167 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 168 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 169 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 170 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 171 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 172 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 173 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 174 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 175 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 176 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 177 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 178 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 179 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 180 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 181 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 182 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 183 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 184 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 185 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 186 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 187 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 188 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 189 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 190 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 191 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 192 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 193 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 194 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 195 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 196 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 197 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 198 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 199 | WARNING: NaN/Inf loss, skipping update
+  GAT      ep 200 | WARNING: NaN/Inf loss, skipping update
+
+[4/5] STGCN
+  STGCN    ep  20 | loss=0.5737
+  STGCN    ep  40 | loss=0.5518
+  STGCN    ep  60 | loss=0.5395
+  STGCN    ep  80 | loss=0.5319
+  STGCN    ep 100 | loss=0.5227
+  STGCN    ep 120 | loss=0.5168
+  STGCN    ep 140 | loss=0.5146
+  STGCN    ep 160 | loss=0.5059
+  STGCN    ep 180 | loss=0.5001
+  STGCN    ep 200 | loss=0.5008
+
+[5/5] ST-Transformer
+  ST-Trans ep  20 | loss=0.5444
+  ST-Trans ep  40 | loss=0.5177
+  ST-Trans ep  60 | loss=0.4265
+  ST-Trans ep  80 | loss=0.3349
+  ST-Trans ep 100 | loss=0.2778
+  ST-Trans ep 120 | loss=0.2337
+  ST-Trans ep 140 | loss=0.2145
+  ST-Trans ep 160 | loss=0.2034
+  ST-Trans ep 180 | loss=0.1996
+  ST-Trans ep 200 | loss=0.1940
+
+Loss data saved.
+Figure saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_loss_curves/training_loss_unified_200ep.png
+Done.
+=== Job finished: Tue Jun  2 01:31:41 PM UTC 2026 ===

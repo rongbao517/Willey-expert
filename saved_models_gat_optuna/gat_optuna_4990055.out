@@ -1,0 +1,63 @@
+=== Job started: Tue Jun  2 01:00:48 PM UTC 2026 ===
+Node: nid010739  GPU: 0
+torch=2.6.0+cu126  pyg=2.7.0  optuna=4.8.0
+CUDA=True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+N_TRIALS=0, TRIAL_MAX_EPOCHS=100, FINAL_MAX_EPOCHS=350
+
+Building GAT data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Features: 117  Edges: 222582
+Train=11070  Val=5535  Test=5535
+Label dist (train): [540, 10530]
+
+Starting Optuna: 0 trials × up to 100 epochs each
+Optuna finished in 0.0 min
+
+Best trial #22
+Best val f1_macro: 0.7627
+Best params: {'heads': 8, 'hidden_channels': 64, 'num_layers': 3, 'dropout': 0.14142184366949975, 'lr': 0.004988656801192917, 'weight_decay': 5.080510203649947e-06, 'focal_gamma': 0.48119784815030253}
+All trials saved.
+
+============================================================
+Final training with best params (up to 350 epochs)...
+Epoch 001 | loss=0.6653 | lr=7.23e-04 | train_f1=0.3396 | val_f1=0.5511 (th=0.050) | no_improve=0/70
+Epoch 020 | loss=0.7745 | lr=4.99e-03 | train_f1=0.3758 | val_f1=0.5509 (th=0.320) | no_improve=2/70
+Epoch 040 | loss=0.3774 | lr=4.94e-03 | train_f1=0.5386 | val_f1=0.6505 (th=0.165) | no_improve=2/70
+Epoch 060 | loss=0.3099 | lr=4.81e-03 | train_f1=0.5690 | val_f1=0.6906 (th=0.195) | no_improve=1/70
+Epoch 080 | loss=0.2593 | lr=4.60e-03 | train_f1=0.6211 | val_f1=0.7290 (th=0.145) | no_improve=1/70
+Epoch 100 | loss=nan | lr=4.31e-03 | train_f1=0.0465 | val_f1=0.0465 (th=0.050) | no_improve=19/70
+Epoch 120 | loss=nan | lr=3.95e-03 | train_f1=0.0465 | val_f1=0.0465 (th=0.050) | no_improve=39/70
+Epoch 140 | loss=nan | lr=3.55e-03 | train_f1=0.0465 | val_f1=0.0465 (th=0.050) | no_improve=59/70
+Early stop @ epoch 151. Best epoch 81, val f1=0.7543
+
+Best val f1_macro: 0.7543
+
+Tuned threshold: 0.135  val f1_macro=0.7581
+
+Test (th=0.5):
+  acc=0.7572  balanced_acc=0.8653  f1_macro=0.5687
+  precision_0=0.1656  recall_0=0.9852  f1_0=0.2836
+
+Test (th=0.135):
+  acc=0.9342  balanced_acc=0.8249  f1_macro=0.7378
+  precision_0=0.4008  recall_0=0.7037  f1_0=0.5108
+
+Test confusion matrix:
+[[ 190   80]
+ [ 284 4981]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.4008    0.7037    0.5108       270
+           1     0.9842    0.9461    0.9647      5265
+
+    accuracy                         0.9342      5535
+   macro avg     0.6925    0.8249    0.7378      5535
+weighted avg     0.9557    0.9342    0.9426      5535
+
+
+Plots saved. Done.
+=== Job finished: Tue Jun  2 01:02:09 PM UTC 2026 ===

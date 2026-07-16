@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/b5by/zhirong.b5by/work/willey revise/compare_models.py", line 396, in <module>
+    agg_model.load_state_dict(agg_ckpt["model_state_dict"])
+  File "/home/b5by/zhirong.b5by/.local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 2581, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for AdaptiveGraphGatedDualGRUClassifier:
+	Missing key(s) in state_dict: "cross_gate.0.weight", "cross_gate.0.bias", "fusion.0.weight", "fusion.0.bias", "fusion.1.weight", "fusion.1.bias", "spatial_blocks.0.gate.0.weight", "spatial_blocks.0.gate.0.bias", "spatial_blocks.1.gate.0.weight", "spatial_blocks.1.gate.0.bias". 
+	Unexpected key(s) in state_dict: "cross_modal_gate.0.weight", "cross_modal_gate.0.bias", "fusion_proj.0.weight", "fusion_proj.0.bias", "fusion_proj.1.weight", "fusion_proj.1.bias", "spatial_blocks.0.spatial_gate.0.weight", "spatial_blocks.0.spatial_gate.0.bias", "spatial_blocks.1.spatial_gate.0.weight", "spatial_blocks.1.spatial_gate.0.bias". 

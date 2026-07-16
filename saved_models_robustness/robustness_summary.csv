@@ -1,0 +1,10 @@
+Scenario,Metric,Baseline,At worst level,Δ
+Missing Data,Macro-F1,0.9981,0.5611,-0.437
+Missing Data,F1 (Class 0),0.9963,0.1724,-0.824
+Missing Data,Balanced Acc,0.9998,0.5717,-0.4281
+Gaussian Noise,Macro-F1,0.9981,0.6053,-0.3927
+Gaussian Noise,F1 (Class 0),0.9963,0.2752,-0.7211
+Gaussian Noise,Balanced Acc,0.9998,0.6818,-0.318
+Point Outliers,Macro-F1,0.9981,0.5251,-0.473
+Point Outliers,F1 (Class 0),0.9963,0.1234,-0.8729
+Point Outliers,Balanced Acc,0.9998,0.5471,-0.4527

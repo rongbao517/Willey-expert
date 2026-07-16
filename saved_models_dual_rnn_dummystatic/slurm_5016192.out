@@ -1,0 +1,68 @@
+=== Job started: Wed Jun  3 08:51:32 AM UTC 2026  Node: nid010790 ===
+Script  : dual_rnn_binary_server_dummystatic.py
+Split   : time split
+Features: TC/DM sequences only (dummy static = 0)
+Save dir: saved_models_dual_rnn_dummystatic  (original saved_models_dual_rnn untouched)
+cuda: True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+MAX_EPOCHS=200, PATIENCE=35
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+
+Split — train: 11070, val: 5535, test: 5535
+Train label dist: [540, 10530]
+Val   label dist: [270, 5265]
+Test  label dist: [270, 5265]
+
+============================================================
+Config A: {'rnn_type': 'gru', 'hidden_size': 96, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.2, 'mlp_hidden': 192, 'lr': 0.0008, 'weight_decay': 0.0001, 'batch_size': 128, 'fixed_len': 48}
+Epoch 001 | loss=0.6212 | lr=1.16e-04 | train_f1=0.5354 | val_f1=0.5354 | no_improve=0/35
+Epoch 010 | loss=0.5617 | lr=4.40e-04 | train_f1=0.4959 | val_f1=0.4959 | no_improve=3/35
+Epoch 020 | loss=0.5495 | lr=8.00e-04 | train_f1=0.5206 | val_f1=0.5206 | no_improve=13/35
+Epoch 030 | loss=0.3516 | lr=7.94e-04 | train_f1=0.6615 | val_f1=0.6615 | no_improve=0/35
+Epoch 040 | loss=0.1290 | lr=7.76e-04 | train_f1=0.8879 | val_f1=0.8879 | no_improve=0/35
+Epoch 050 | loss=0.0446 | lr=7.47e-04 | train_f1=0.9705 | val_f1=0.9705 | no_improve=0/35
+Epoch 060 | loss=0.0510 | lr=7.07e-04 | train_f1=0.9884 | val_f1=0.9884 | no_improve=7/35
+Epoch 070 | loss=0.0097 | lr=6.59e-04 | train_f1=0.9828 | val_f1=0.9828 | no_improve=7/35
+Epoch 080 | loss=0.0060 | lr=6.02e-04 | train_f1=0.9971 | val_f1=0.9971 | no_improve=17/35
+Epoch 090 | loss=0.0183 | lr=5.39e-04 | train_f1=0.9942 | val_f1=0.9942 | no_improve=27/35
+Epoch 100 | loss=0.0272 | lr=4.73e-04 | train_f1=0.9914 | val_f1=0.9914 | no_improve=6/35
+Epoch 110 | loss=0.0034 | lr=4.04e-04 | train_f1=0.9971 | val_f1=0.9971 | no_improve=16/35
+Epoch 120 | loss=0.0167 | lr=3.35e-04 | train_f1=0.9942 | val_f1=0.9942 | no_improve=26/35
+Early stopping at epoch 129. Best epoch: 94, best val f1_macro: 0.9971
+Config A best val f1_macro: 0.9971
+
+============================================================
+Config B: {'rnn_type': 'lstm', 'hidden_size': 64, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.3, 'mlp_hidden': 128, 'lr': 0.001, 'weight_decay': 0.0005, 'batch_size': 64, 'fixed_len': 64}
+Epoch 001 | loss=0.6936 | lr=1.45e-04 | train_f1=0.4875 | val_f1=0.4875 | no_improve=0/35
+Epoch 010 | loss=0.5633 | lr=5.50e-04 | train_f1=0.5431 | val_f1=0.5431 | no_improve=4/35
+Epoch 020 | loss=0.5659 | lr=1.00e-03 | train_f1=0.5543 | val_f1=0.5543 | no_improve=14/35
+Epoch 030 | loss=0.5657 | lr=9.92e-04 | train_f1=0.5458 | val_f1=0.5458 | no_improve=24/35
+Epoch 040 | loss=0.5521 | lr=9.70e-04 | train_f1=0.5523 | val_f1=0.5523 | no_improve=34/35
+Early stopping at epoch 41. Best epoch: 6, best val f1_macro: 0.6064
+Config B best val f1_macro: 0.6064
+
+Winner: Config A — val f1_macro: 0.9971
+Training history saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_dummystatic/dual_rnn_training_history.csv
+
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_dummystatic/dual_rnn_server_val_f1_macro_0.9971.pt
+Best epoch: 94
+Val  metrics: {'acc': 0.9994579945799458, 'balanced_acc': 0.9997150997150996, 'f1_0': 0.994475138121547, 'f1_pos': 0.999715018523796, 'f1_macro': 0.9970950783226715}
+Test metrics: {'acc': 0.9994579945799458, 'balanced_acc': 0.9997150997150996, 'f1_0': 0.994475138121547, 'f1_pos': 0.999715018523796, 'f1_macro': 0.9970950783226715}
+
+Test confusion matrix:
+[[ 270    0]
+ [   3 5262]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.9890    1.0000    0.9945       270
+           1     1.0000    0.9994    0.9997      5265
+
+    accuracy                         0.9995      5535
+   macro avg     0.9945    0.9997    0.9971      5535
+weighted avg     0.9995    0.9995    0.9995      5535
+
+Training curves saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_dummystatic/dual_rnn_server_training_curves.png
+=== Job finished: Wed Jun  3 08:56:00 AM UTC 2026 ===

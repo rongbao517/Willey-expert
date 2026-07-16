@@ -1,0 +1,135 @@
+=== Job started: Tue Jun  2 12:22:01 PM UTC 2026 ===
+Node: nid011048  GPU: 0
+Device: cuda
+
+=== Loading data ===
+  Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Time split: train=11070, val=5535, test=5535
+Train label dist: [540, 10530]
+
+Building panel tensors...
+Building GAT data...
+Building ST-Transformer grid-split data...
+  Grid split — train grids=1107, val=369, test=369
+  Samples — train=13284, val=4428, test=4428
+
+=== STGCN ===
+
+────────────────────────────────────────────────────────────
+STGCN (time split)
+  Best threshold (val): 0.490  val f1_macro=0.6102
+  Test (threshold=0.490): {'acc': 0.860523938572719, 'balanced_acc': 0.6666666666666667, 'precision_0': 0.16353887399463807, 'recall_0': 0.45185185185185184, 'f1_0': 0.24015748031496062, 'precision_1': 0.9690958446439758, 'recall_1': 0.8814814814814815, 'f1_pos': 0.9232146409389298, 'f1_macro': 0.5816860606269452}
+  Test (threshold=0.50): {'acc': 0.8439024390243902, 'balanced_acc': 0.6667141500474834, 'precision_0': 0.14976415094339623, 'recall_0': 0.4703703703703704, 'f1_0': 0.22719141323792486, 'precision_1': 0.9694900789417538, 'recall_1': 0.8630579297245964, 'f1_pos': 0.9131832797427653, 'f1_macro': 0.5701873464903451}
+  Confusion matrix (threshold=0.490):
+   [[ 122  148]
+ [ 624 4641]]
+  Classification report:
+              precision    recall  f1-score   support
+
+     class_0     0.1635    0.4519    0.2402       270
+     class_1     0.9691    0.8815    0.9232      5265
+
+    accuracy                         0.8605      5535
+   macro avg     0.5663    0.6667    0.5817      5535
+weighted avg     0.9298    0.8605    0.8899      5535
+
+
+=== GAT ===
+
+────────────────────────────────────────────────────────────
+GAT (time split)
+  Best threshold (val): 0.355  val f1_macro=0.6745
+  Test (threshold=0.355): {'acc': 0.8820234869015356, 'balanced_acc': 0.8150047483380817, 'precision_0': 0.2554278416347382, 'recall_0': 0.7407407407407407, 'f1_0': 0.3798670465337132, 'precision_1': 0.9852693602693603, 'recall_1': 0.8892687559354227, 'f1_pos': 0.9348108216032744, 'f1_macro': 0.6573389340684939}
+  Test (threshold=0.50): {'acc': 0.8390243902439024, 'balanced_acc': 0.8310541310541311, 'precision_0': 0.2084507042253521, 'recall_0': 0.8222222222222222, 'f1_0': 0.3325842696629214, 'precision_1': 0.9892617449664429, 'recall_1': 0.8398860398860399, 'f1_pos': 0.9084745762711864, 'f1_macro': 0.6205294229670539}
+  Confusion matrix (threshold=0.355):
+   [[ 200   70]
+ [ 583 4682]]
+  Classification report:
+              precision    recall  f1-score   support
+
+     class_0     0.2554    0.7407    0.3799       270
+     class_1     0.9853    0.8893    0.9348      5265
+
+    accuracy                         0.8820      5535
+   macro avg     0.6203    0.8150    0.6573      5535
+weighted avg     0.9497    0.8820    0.9077      5535
+
+
+=== AGG-DGRU ===
+
+────────────────────────────────────────────────────────────
+AGG-DGRU (time split)
+  Best threshold (val): 0.090  val f1_macro=0.9892
+  Test (threshold=0.090): {'acc': 0.9947606142728094, 'balanced_acc': 0.9937321937321937, 'precision_0': 0.9084745762711864, 'recall_0': 0.9925925925925926, 'f1_0': 0.9486725663716814, 'precision_1': 0.999618320610687, 'recall_1': 0.9948717948717949, 'f1_pos': 0.9972394098048548, 'f1_macro': 0.9729559880882681}
+  Test (threshold=0.50): {'acc': 0.9815718157181572, 'balanced_acc': 0.9903133903133903, 'precision_0': 0.7258064516129032, 'recall_0': 1.0, 'f1_0': 0.8411214953271028, 'precision_1': 1.0, 'recall_1': 0.9806267806267807, 'f1_pos': 0.9902186421173763, 'f1_macro': 0.9156700687222395}
+  Confusion matrix (threshold=0.090):
+   [[ 268    2]
+ [  27 5238]]
+  Classification report:
+              precision    recall  f1-score   support
+
+     class_0     0.9085    0.9926    0.9487       270
+     class_1     0.9996    0.9949    0.9972      5265
+
+    accuracy                         0.9948      5535
+   macro avg     0.9540    0.9937    0.9730      5535
+weighted avg     0.9952    0.9948    0.9949      5535
+
+
+=== DualRNN ===
+
+────────────────────────────────────────────────────────────
+DualRNN (time split)
+  Best threshold (val): 0.145  val f1_macro=1.0000
+  Test (threshold=0.145): {'acc': 1.0, 'balanced_acc': 1.0, 'precision_0': 1.0, 'recall_0': 1.0, 'f1_0': 1.0, 'precision_1': 1.0, 'recall_1': 1.0, 'f1_pos': 1.0, 'f1_macro': 1.0}
+  Test (threshold=0.50): {'acc': 0.9996386630532972, 'balanced_acc': 0.9998100664767331, 'precision_0': 0.9926470588235294, 'recall_0': 1.0, 'f1_0': 0.996309963099631, 'precision_1': 1.0, 'recall_1': 0.9996201329534663, 'f1_pos': 0.9998100303951368, 'f1_macro': 0.998059996747384}
+  Confusion matrix (threshold=0.145):
+   [[ 270    0]
+ [   0 5265]]
+  Classification report:
+              precision    recall  f1-score   support
+
+     class_0     1.0000    1.0000    1.0000       270
+     class_1     1.0000    1.0000    1.0000      5265
+
+    accuracy                         1.0000      5535
+   macro avg     1.0000    1.0000    1.0000      5535
+weighted avg     1.0000    1.0000    1.0000      5535
+
+
+=== ST-Transformer (grid split — different test set) ===
+
+────────────────────────────────────────────────────────────
+ST-Transformer (grid split)
+  Best threshold (val): 0.050  val f1_macro=0.7256
+  Test (threshold=0.050): {'acc': 0.8976964769647696, 'balanced_acc': 0.5943708213944603, 'precision_0': 0.18208955223880596, 'recall_0': 0.25416666666666665, 'f1_0': 0.21217391304347827, 'precision_1': 0.9562667969704374, 'recall_1': 0.934574976122254, 'f1_pos': 0.9452964617799783, 'f1_macro': 0.5787351874117282}
+  Test (threshold=0.50): {'acc': 0.7800361336946703, 'balanced_acc': 0.5950155205348615, 'precision_0': 0.10108695652173913, 'recall_0': 0.3875, 'f1_0': 0.16034482758620688, 'precision_1': 0.9580957810718358, 'recall_1': 0.8025310410697231, 'f1_pos': 0.8734407484407485, 'f1_macro': 0.5168927880134777}
+  Confusion matrix (threshold=0.050):
+   [[  61  179]
+ [ 274 3914]]
+  Classification report:
+              precision    recall  f1-score   support
+
+     class_0     0.1821    0.2542    0.2122       240
+     class_1     0.9563    0.9346    0.9453      4188
+
+    accuracy                         0.8977      4428
+   macro avg     0.5692    0.5944    0.5787      4428
+weighted avg     0.9143    0.8977    0.9056      4428
+
+
+==========================================================================================
+UNIFIED EVALUATION SUMMARY (threshold tuned on val set)
+==========================================================================================
+                      model  n_test  threshold  val_f1_macro      acc  balanced_acc  precision_0  recall_0     f1_0  f1_macro
+         STGCN (time split)    5535      0.490      0.610177 0.860524      0.666667     0.163539  0.451852 0.240157  0.581686
+           GAT (time split)    5535      0.355      0.674494 0.882023      0.815005     0.255428  0.740741 0.379867  0.657339
+      AGG-DGRU (time split)    5535      0.090      0.989198 0.994761      0.993732     0.908475  0.992593 0.948673  0.972956
+       DualRNN (time split)    5535      0.145      1.000000 1.000000      1.000000     1.000000  1.000000 1.000000  1.000000
+ST-Transformer (grid split)    4428      0.050      0.725574 0.897696      0.594371     0.182090  0.254167 0.212174  0.578735
+
+Saved: /home/b5by/zhirong.b5by/work/willey revise/unified_eval_results/unified_eval_results.csv
+Plot saved: /home/b5by/zhirong.b5by/work/willey revise/unified_eval_results/unified_eval_comparison.png
+
+Done.
+=== Job finished: Tue Jun  2 12:22:52 PM UTC 2026 ===

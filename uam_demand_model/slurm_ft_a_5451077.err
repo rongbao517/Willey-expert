@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/b5by/zhirong.b5by/work/willey revise/uam_demand_model/train_shanghai_uam_od.py", line 513, in <module>
+    main()
+  File "/home/b5by/zhirong.b5by/work/willey revise/uam_demand_model/train_shanghai_uam_od.py", line 383, in main
+    save_path.mkdir(parents=True, exist_ok=False)
+  File "/opt/cray/pe/python/3.11.7/lib/python3.11/pathlib.py", line 1116, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: 'save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701052212'

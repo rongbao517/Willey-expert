@@ -1,0 +1,26 @@
+[
+  {
+    "channel": 1,
+    "name": "holiday_or_weekend",
+    "mean": 0.0,
+    "std": 0.7071067690849304
+  },
+  {
+    "channel": 2,
+    "name": "HourlyAltimeterSetting",
+    "mean": -1.4671912573760437e-09,
+    "std": 0.7071067690849304
+  },
+  {
+    "channel": 3,
+    "name": "HourlyDewPointTemperature",
+    "mean": 0.00742677366361022,
+    "std": 0.6916207671165466
+  },
+  {
+    "channel": 4,
+    "name": "HourlyDryBulbTemperature",
+    "mean": -0.015421846881508827,
+    "std": 0.7220578789710999
+  }
+]

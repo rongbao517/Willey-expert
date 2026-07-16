@@ -1,0 +1,50 @@
+=== Job started: Tue Jun  2 12:59:32 PM UTC 2026 ===
+Node: nid010728  GPU: 0
+Device: cuda
+
+Loading data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Train=11070, Val=5535, Test=5535
+
+Loading study from /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_optuna/dual_rnn_optuna.db
+Complete trials: 65
+Best trial #5  val f1_macro=1.0000
+Best params: {'rnn_type': 'gru', 'hidden_size': 64, 'num_layers': 3, 'bidirectional': True, 'dropout': 0.09117406501677668, 'mlp_hidden': 192, 'lr': 0.0007374699809816792, 'weight_decay': 1.7874463256238412e-05, 'batch_size': 256, 'fixed_len': 32, 'focal_gamma': 2.4060379177903557}
+
+Final training: up to 200 epochs, patience=35
+Epoch 001 | loss=0.2265 | lr=7.37e-04 | val_f1=0.6116 (th=0.160) | no_improve=0/35
+Epoch 010 | loss=0.1833 | lr=7.33e-04 | val_f1=0.6474 (th=0.145) | no_improve=1/35
+Epoch 020 | loss=0.0742 | lr=7.20e-04 | val_f1=0.8724 (th=0.135) | no_improve=0/35
+Epoch 030 | loss=0.0160 | lr=6.98e-04 | val_f1=0.9803 (th=0.170) | no_improve=0/35
+Epoch 040 | loss=0.0073 | lr=6.68e-04 | val_f1=0.9951 (th=0.145) | no_improve=2/35
+Epoch 050 | loss=0.0038 | lr=6.31e-04 | val_f1=0.9971 (th=0.060) | no_improve=5/35
+Epoch 060 | loss=0.0027 | lr=5.87e-04 | val_f1=0.9961 (th=0.070) | no_improve=15/35
+Epoch 070 | loss=0.0031 | lr=5.38e-04 | val_f1=0.9981 (th=0.075) | no_improve=9/35
+Epoch 080 | loss=0.0009 | lr=4.85e-04 | val_f1=0.9961 (th=0.120) | no_improve=1/35
+Epoch 090 | loss=0.0006 | lr=4.30e-04 | val_f1=1.0000 (th=0.235) | no_improve=9/35
+Epoch 100 | loss=0.0024 | lr=3.72e-04 | val_f1=0.9990 (th=0.135) | no_improve=19/35
+Epoch 110 | loss=0.0005 | lr=3.15e-04 | val_f1=1.0000 (th=0.095) | no_improve=29/35
+Early stop @ epoch 116. Best epoch 81, val f1=1.0000
+
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_optuna/dual_rnn_optuna_final_val_f1_macro_1.0000.pt
+
+Best epoch: 81  threshold: 0.340
+Val  metrics: {'acc': 1.0, 'balanced_acc': 1.0, 'f1_0': 1.0, 'f1_pos': 1.0, 'f1_macro': 1.0}
+Test metrics: {'acc': 0.9996386630532972, 'balanced_acc': 0.9998100664767331, 'f1_0': 0.996309963099631, 'f1_pos': 0.9998100303951368, 'f1_macro': 0.998059996747384}
+
+Test confusion matrix:
+[[ 270    0]
+ [   2 5263]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.9926    1.0000    0.9963       270
+           1     1.0000    0.9996    0.9998      5265
+
+    accuracy                         0.9996      5535
+   macro avg     0.9963    0.9998    0.9981      5535
+weighted avg     0.9996    0.9996    0.9996      5535
+
+Curves saved. Done.
+=== Job finished: Tue Jun  2 01:01:28 PM UTC 2026 ===

@@ -1,0 +1,12 @@
+{
+  "flowpath": "shanghai_od_zones_k10_30min_1channel.npz",
+  "hidden": 128,
+  "layers": 1,
+  "dropout": 0.1,
+  "lr": 0.001,
+  "batchsize": 64,
+  "epoch": 150,
+  "patience": 25,
+  "seed": 100,
+  "gpu": 0
+}

@@ -1,0 +1,14 @@
+{
+  "8": {
+    "bias_init": -0.7768,
+    "loss_weight": 3.72
+  },
+  "10": {
+    "bias_init": -1.1381,
+    "loss_weight": 4.46
+  },
+  "12": {
+    "bias_init": -1.42,
+    "loss_weight": 5.31
+  }
+}

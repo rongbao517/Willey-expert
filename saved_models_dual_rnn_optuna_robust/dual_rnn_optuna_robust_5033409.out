@@ -1,0 +1,6 @@
+=== Job started: Thu Jun  4 06:50:37 AM UTC 2026 ===
+Node: nid011255
+GPU: 0
+optuna: 4.8.0 | torch: 2.6.0+cu126 | sqlite3: 3.50.2
+CUDA available: True
+CUDA device: NVIDIA GH200 120GB

@@ -1,0 +1,7 @@
+rule,label,count
+tourist,Tourist attraction (Area Type 1),79
+sports,Sports / recreation (Area Type 5),1
+hi_noise,High noise (noise > 0.80),31
+low_demand,Extremely low demand (Total_demand < 1303),7
+total_excluded,Total excluded,118
+total_retained,Total retained,1558

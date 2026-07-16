@@ -1,0 +1,80 @@
+=== Job started: Tue Jun  2 11:10:36 AM UTC 2026 ===
+Node: nid010728
+GPU: 0
+pandas: 3.0.3 | torch: 2.6.0+cu126
+CUDA available: True
+CUDA device: NVIDIA GH200 120GB
+Device: cuda
+MAX_EPOCHS=200, PATIENCE=35
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+
+Split — train: 11070, val: 5535, test: 5535
+Train label dist: [540, 10530]
+Val   label dist: [270, 5265]
+Test  label dist: [270, 5265]
+
+============================================================
+Config A: {'rnn_type': 'gru', 'hidden_size': 96, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.2, 'mlp_hidden': 192, 'lr': 0.0008, 'weight_decay': 0.0001, 'batch_size': 128, 'fixed_len': 48}
+Epoch 001 | loss=0.5649 | lr=8.00e-04 | train_f1=0.5124 | val_f1=0.5254 | no_improve=0/35
+Epoch 010 | loss=0.4754 | lr=7.95e-04 | train_f1=0.5328 | val_f1=0.5362 | no_improve=2/35
+Epoch 020 | loss=0.2155 | lr=7.81e-04 | train_f1=0.7714 | val_f1=0.7788 | no_improve=0/35
+Epoch 030 | loss=0.0541 | lr=7.57e-04 | train_f1=0.9403 | val_f1=0.9303 | no_improve=0/35
+Epoch 040 | loss=0.0143 | lr=7.24e-04 | train_f1=0.9794 | val_f1=0.9803 | no_improve=1/35
+Epoch 050 | loss=0.0254 | lr=6.84e-04 | train_f1=0.9794 | val_f1=0.9858 | no_improve=8/35
+Epoch 060 | loss=0.0036 | lr=6.37e-04 | train_f1=0.9909 | val_f1=0.9942 | no_improve=3/35
+Epoch 070 | loss=0.0040 | lr=5.84e-04 | train_f1=0.9914 | val_f1=0.9895 | no_improve=2/35
+Epoch 080 | loss=0.0024 | lr=5.26e-04 | train_f1=0.9937 | val_f1=0.9961 | no_improve=3/35
+Epoch 090 | loss=0.0154 | lr=4.66e-04 | train_f1=0.9666 | val_f1=0.9767 | no_improve=13/35
+Epoch 100 | loss=0.0016 | lr=4.04e-04 | train_f1=0.9976 | val_f1=1.0000 | no_improve=6/35
+Epoch 110 | loss=0.0023 | lr=3.42e-04 | train_f1=0.9995 | val_f1=1.0000 | no_improve=16/35
+Epoch 120 | loss=0.0010 | lr=2.82e-04 | train_f1=0.9971 | val_f1=0.9971 | no_improve=26/35
+Early stopping at epoch 129. Best epoch: 94, best val f1_macro: 1.0000
+Config A best val f1_macro: 1.0000
+
+============================================================
+Config B: {'rnn_type': 'lstm', 'hidden_size': 64, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.3, 'mlp_hidden': 128, 'lr': 0.001, 'weight_decay': 0.0005, 'batch_size': 64, 'fixed_len': 64}
+Epoch 001 | loss=0.5943 | lr=1.00e-03 | train_f1=0.5515 | val_f1=0.5669 | no_improve=0/35
+Epoch 010 | loss=0.5175 | lr=9.94e-04 | train_f1=0.5583 | val_f1=0.5663 | no_improve=6/35
+Epoch 020 | loss=0.4749 | lr=9.76e-04 | train_f1=0.5754 | val_f1=0.5953 | no_improve=0/35
+Epoch 030 | loss=0.4152 | lr=9.46e-04 | train_f1=0.5981 | val_f1=0.6018 | no_improve=3/35
+Epoch 040 | loss=0.3397 | lr=9.05e-04 | train_f1=0.6387 | val_f1=0.6403 | no_improve=3/35
+Epoch 050 | loss=0.2857 | lr=8.55e-04 | train_f1=0.7249 | val_f1=0.7119 | no_improve=0/35
+Epoch 060 | loss=0.2217 | lr=7.96e-04 | train_f1=0.7671 | val_f1=0.7646 | no_improve=4/35
+Epoch 070 | loss=0.1590 | lr=7.30e-04 | train_f1=0.8209 | val_f1=0.8447 | no_improve=6/35
+Epoch 080 | loss=0.1254 | lr=6.58e-04 | train_f1=0.8915 | val_f1=0.8982 | no_improve=1/35
+Epoch 090 | loss=0.0647 | lr=5.82e-04 | train_f1=0.9397 | val_f1=0.9489 | no_improve=0/35
+Epoch 100 | loss=0.0421 | lr=5.05e-04 | train_f1=0.9613 | val_f1=0.9617 | no_improve=0/35
+Epoch 110 | loss=0.0347 | lr=4.28e-04 | train_f1=0.9536 | val_f1=0.9628 | no_improve=1/35
+Epoch 120 | loss=0.0277 | lr=3.52e-04 | train_f1=0.9785 | val_f1=0.9766 | no_improve=1/35
+Epoch 130 | loss=0.0216 | lr=2.80e-04 | train_f1=0.9844 | val_f1=0.9821 | no_improve=5/35
+Epoch 140 | loss=0.0085 | lr=2.14e-04 | train_f1=0.9909 | val_f1=0.9933 | no_improve=3/35
+Epoch 150 | loss=0.0058 | lr=1.55e-04 | train_f1=0.9971 | val_f1=1.0000 | no_improve=8/35
+Epoch 160 | loss=0.0039 | lr=1.05e-04 | train_f1=0.9947 | val_f1=0.9990 | no_improve=18/35
+Epoch 170 | loss=0.0030 | lr=6.40e-05 | train_f1=0.9971 | val_f1=0.9981 | no_improve=28/35
+Early stopping at epoch 177. Best epoch: 142, best val f1_macro: 1.0000
+Config B best val f1_macro: 1.0000
+
+Winner: Config A — val f1_macro: 1.0000
+Training history saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_training_history.csv
+
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_val_f1_macro_1.0000.pt
+Best epoch: 142
+Val  metrics: {'acc': 1.0, 'balanced_acc': 1.0, 'f1_0': 1.0, 'f1_pos': 1.0, 'f1_macro': 1.0}
+Test metrics: {'acc': 0.9996386630532972, 'balanced_acc': 0.9998100664767331, 'f1_0': 0.996309963099631, 'f1_pos': 0.9998100303951368, 'f1_macro': 0.998059996747384}
+
+Test confusion matrix:
+[[ 270    0]
+ [   2 5263]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.9926    1.0000    0.9963       270
+           1     1.0000    0.9996    0.9998      5265
+
+    accuracy                         0.9996      5535
+   macro avg     0.9963    0.9998    0.9981      5535
+weighted avg     0.9996    0.9996    0.9996      5535
+
+Training curves saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_training_curves.png
+=== Job finished: Tue Jun  2 11:19:02 AM UTC 2026 ===

@@ -1,0 +1,30 @@
+torch: 2.6.0+cu126
+CUDA available: True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+GPU: NVIDIA GH200 120GB
+Loading data …
+Building panel: 12 months × 1845 grids …
+X_dyn (12, 1845, 48, 2)  X_static (12, 1845, 13)  neighbor_index (1845, 13)
+No checkpoint at /home/b5by/zhirong.b5by/work/willey revise/saved_models/best_st_transformer_binary.pt — using random weights (timing unaffected)
+Total parameters: 227,202
+
+Profiling inference (repeats=30) …
+N= 100     1.94 ms  141.7 MB
+N= 300     2.61 ms  338.6 MB
+N= 600     4.84 ms  634.9 MB
+N= 900     7.16 ms  929.7 MB
+N=1200     9.39 ms  1224.7 MB
+N=1500    11.65 ms  1520.1 MB
+N=1845    14.05 ms  1861.9 MB
+
+Saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models/stt_inference_profile.csv
+   N  inference_time_ms  peak_memory_mb
+ 100           1.939086      141.712402
+ 300           2.610608      338.616211
+ 600           4.838103      634.852051
+ 900           7.161281      929.659180
+1200           9.391549     1224.716309
+1500          11.654132     1520.085938
+1845          14.047687     1861.944824
+Done.

@@ -1,0 +1,42 @@
+=== Job started: Tue Jun  2 05:07:21 PM UTC 2026 ===
+Device: cuda
+
+==========================================================================================
+Variant                                   F1_macro   F1_c0   Prec_c0   Rec_c0   Bal_Acc
+==========================================================================================
+Full model (baseline)                       0.9981  0.9963    0.9926   1.0000    0.9998
+No TC  (zero TC input)                      0.9981  0.9963    0.9926   1.0000    0.9998  (Δ F1_macro=+0.0000)
+No DM  (zero DM input)                      0.4874  0.0000    0.0000   0.0000    0.4998  (Δ F1_macro=-0.5107)
+No Static (zero static)                     0.6795  0.3817    0.6098   0.2778    0.6343  (Δ F1_macro=-0.3186)
+DM branch only (no TC, no St)               0.6795  0.3817    0.6098   0.2778    0.6343  (Δ F1_macro=-0.3186)
+DM mean only  (no temporal)                 0.5895  0.2431    0.1768   0.3889    0.6480  (Δ F1_macro=-0.4086)
+TC branch only (no DM, no St)               0.4875  0.0000    0.0000   0.0000    0.5000  (Δ F1_macro=-0.5106)
+==========================================================================================
+
+--- Confusion Matrices ---
+
+[Full model (baseline)]
+  [[ 270    0]   (class_0: 270 correct, 0 missed)
+   [   2 5263]]  (class_1: 5263 correct, 2 false alarm)
+
+[No TC  (zero TC input)]
+  [[ 270    0]   (class_0: 270 correct, 0 missed)
+   [   2 5263]]  (class_1: 5263 correct, 2 false alarm)
+
+[No DM  (zero DM input)]
+  [[   0  270]   (class_0: 0 correct, 270 missed)
+   [   2 5263]]  (class_1: 5263 correct, 2 false alarm)
+
+[No Static (zero static)]
+  [[  75  195]   (class_0: 75 correct, 195 missed)
+   [  48 5217]]  (class_1: 5217 correct, 48 false alarm)
+
+[DM branch only (no TC, no St)]
+  [[  75  195]   (class_0: 75 correct, 195 missed)
+   [  48 5217]]  (class_1: 5217 correct, 48 false alarm)
+
+Saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/ablation_dualrnn.csv
+Plot saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/ablation_dualrnn.png
+
+Done.
+=== Job finished: Tue Jun  2 05:07:42 PM UTC 2026 ===

@@ -1,0 +1,14 @@
+/home/b5by/zhirong.b5by/work/willey revise/unified_eval.py:536: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  gat_tr_mask[tr_idx] = True; gat_va_mask[va_idx] = True; gat_te_mask[te_idx] = True
+/home/b5by/zhirong.b5by/.local/lib/python3.11/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+/home/b5by/zhirong.b5by/work/willey revise/unified_eval.py:757: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  ax.set_ylim(0, 1.12); ax.set_xticklabels(names, rotation=25, ha='right', fontsize=8)
+/home/b5by/zhirong.b5by/work/willey revise/unified_eval.py:757: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  ax.set_ylim(0, 1.12); ax.set_xticklabels(names, rotation=25, ha='right', fontsize=8)
+/home/b5by/zhirong.b5by/work/willey revise/unified_eval.py:757: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  ax.set_ylim(0, 1.12); ax.set_xticklabels(names, rotation=25, ha='right', fontsize=8)
+/home/b5by/zhirong.b5by/work/willey revise/unified_eval.py:757: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  ax.set_ylim(0, 1.12); ax.set_xticklabels(names, rotation=25, ha='right', fontsize=8)
+/home/b5by/zhirong.b5by/work/willey revise/unified_eval.py:757: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  ax.set_ylim(0, 1.12); ax.set_xticklabels(names, rotation=25, ha='right', fontsize=8)

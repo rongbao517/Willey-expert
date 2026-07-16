@@ -1,0 +1,80 @@
+=== Job started: Tue Jun  2 01:54:40 PM UTC 2026 ===
+Node: nid011093  GPU: 0
+Device: cuda  MAX_EPOCHS=200
+
+Loading data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Train=11070 samples  Labels: [540, 10530]
+
+============================================================
+Training all 5 models for 200 epochs (no early stopping)
+============================================================
+
+Building panel tensors (shared)...
+
+Building GAT data...
+
+[1/5] DualRNN
+  DualRNN  ep  20 | loss=0.0833
+  DualRNN  ep  40 | loss=0.0103
+  DualRNN  ep  60 | loss=0.0010
+  DualRNN  ep  80 | loss=0.0005
+  DualRNN  ep 100 | loss=0.0010
+  DualRNN  ep 120 | loss=0.0002
+  DualRNN  ep 140 | loss=0.0001
+  DualRNN  ep 160 | loss=0.0000
+  DualRNN  ep 180 | loss=0.0001
+  DualRNN  ep 200 | loss=0.0000
+
+[2/5] AGG-DGRU
+  AGG-DGRU ep  20 | loss=0.2935
+  AGG-DGRU ep  40 | loss=0.2604
+  AGG-DGRU ep  60 | loss=0.1875
+  AGG-DGRU ep  80 | loss=0.1338
+  AGG-DGRU ep 100 | loss=0.0984
+  AGG-DGRU ep 120 | loss=0.0646
+  AGG-DGRU ep 140 | loss=0.0500
+  AGG-DGRU ep 160 | loss=0.0448
+  AGG-DGRU ep 180 | loss=0.0391
+  AGG-DGRU ep 200 | loss=0.0332
+
+[3/5] GAT
+  GAT      ep  20 | loss=0.5770 | lr=2.52e-04
+  GAT      ep  40 | loss=0.5138 | lr=5.00e-04
+  GAT      ep  60 | loss=0.4789 | lr=4.81e-04
+  GAT      ep  80 | loss=0.4603 | lr=4.28e-04
+  GAT      ep 100 | loss=0.4457 | lr=3.47e-04
+  GAT      ep 120 | loss=0.4266 | lr=2.52e-04
+  GAT      ep 140 | loss=0.4161 | lr=1.58e-04
+  GAT      ep 160 | loss=0.4096 | lr=7.75e-05
+  GAT      ep 180 | loss=0.4033 | lr=2.38e-05
+  GAT      ep 200 | loss=0.4032 | lr=5.00e-06
+
+[4/5] STGCN
+  STGCN    ep  20 | loss=0.5737
+  STGCN    ep  40 | loss=0.5518
+  STGCN    ep  60 | loss=0.5395
+  STGCN    ep  80 | loss=0.5319
+  STGCN    ep 100 | loss=0.5227
+  STGCN    ep 120 | loss=0.5168
+  STGCN    ep 140 | loss=0.5146
+  STGCN    ep 160 | loss=0.5059
+  STGCN    ep 180 | loss=0.5001
+  STGCN    ep 200 | loss=0.5008
+
+[5/5] ST-Transformer
+  ST-Trans ep  20 | loss=0.5444
+  ST-Trans ep  40 | loss=0.5177
+  ST-Trans ep  60 | loss=0.4265
+  ST-Trans ep  80 | loss=0.3349
+  ST-Trans ep 100 | loss=0.2778
+  ST-Trans ep 120 | loss=0.2337
+  ST-Trans ep 140 | loss=0.2145
+  ST-Trans ep 160 | loss=0.2034
+  ST-Trans ep 180 | loss=0.1996
+  ST-Trans ep 200 | loss=0.1940
+
+Loss data saved.
+Figure saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_loss_curves/training_loss_unified_200ep.png
+Done.
+=== Job finished: Tue Jun  2 01:58:13 PM UTC 2026 ===

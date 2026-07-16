@@ -1,0 +1,70 @@
+=== Job started: Tue Jun  2 11:51:36 AM UTC 2026 ===
+Node: nid010542  GPU: 0
+Device: cuda
+MAX_EPOCHS: 300 | PATIENCE: 50
+
+Building panel tensors...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Train panel indices: [0, 1, 2, 3, 4, 5]
+Val   panel indices: [6, 7, 8]
+Test  panel indices: [9, 10, 11]
+Panel built. Train slice: (6, 1845, 64, 2)  Full panel: (12, 1845, 64, 2)
+Train nodes: 11070  Val: 5535  Test: 5535
+
+============================================================
+Training AGG-DGRU (improved v2 — train-only spatial attention)...
+Epoch 001 | loss=0.4584 | lr=1.81e-03 | train_f1=0.4395 | val_f1=0.5907 (th=0.215) | no_improve=0/50
+Epoch 010 | loss=0.3074 | lr=1.81e-03 | train_f1=0.4420 | val_f1=0.5934 (th=0.150) | no_improve=3/50
+Epoch 020 | loss=0.2943 | lr=1.79e-03 | train_f1=0.4379 | val_f1=0.6123 (th=0.120) | no_improve=2/50
+Epoch 030 | loss=0.2794 | lr=1.77e-03 | train_f1=0.4642 | val_f1=0.6335 (th=0.120) | no_improve=0/50
+Epoch 040 | loss=0.2621 | lr=1.74e-03 | train_f1=0.4605 | val_f1=0.6350 (th=0.110) | no_improve=4/50
+Epoch 050 | loss=0.2324 | lr=1.69e-03 | train_f1=0.4801 | val_f1=0.6627 (th=0.105) | no_improve=1/50
+Epoch 060 | loss=0.2007 | lr=1.64e-03 | train_f1=0.5016 | val_f1=0.7000 (th=0.100) | no_improve=2/50
+Epoch 070 | loss=0.1681 | lr=1.58e-03 | train_f1=0.5624 | val_f1=0.7577 (th=0.095) | no_improve=0/50
+Epoch 080 | loss=0.1335 | lr=1.52e-03 | train_f1=0.5982 | val_f1=0.8045 (th=0.120) | no_improve=0/50
+Epoch 090 | loss=0.1060 | lr=1.44e-03 | train_f1=0.6734 | val_f1=0.8350 (th=0.145) | no_improve=1/50
+Epoch 100 | loss=0.0947 | lr=1.37e-03 | train_f1=0.6980 | val_f1=0.7979 (th=0.085) | no_improve=5/50
+Epoch 110 | loss=0.0784 | lr=1.28e-03 | train_f1=0.7301 | val_f1=0.8805 (th=0.085) | no_improve=0/50
+Epoch 120 | loss=0.0663 | lr=1.19e-03 | train_f1=0.7550 | val_f1=0.8918 (th=0.125) | no_improve=0/50
+Epoch 130 | loss=0.0520 | lr=1.10e-03 | train_f1=0.8171 | val_f1=0.9056 (th=0.180) | no_improve=1/50
+Epoch 140 | loss=0.0444 | lr=1.01e-03 | train_f1=0.8144 | val_f1=0.9239 (th=0.125) | no_improve=0/50
+Epoch 150 | loss=0.0408 | lr=9.16e-04 | train_f1=0.8177 | val_f1=0.9275 (th=0.130) | no_improve=1/50
+Epoch 160 | loss=0.0337 | lr=8.22e-04 | train_f1=0.8391 | val_f1=0.9396 (th=0.260) | no_improve=0/50
+Epoch 170 | loss=0.0370 | lr=7.30e-04 | train_f1=0.8510 | val_f1=0.9379 (th=0.200) | no_improve=9/50
+Epoch 180 | loss=0.0281 | lr=6.39e-04 | train_f1=0.8536 | val_f1=0.9501 (th=0.110) | no_improve=0/50
+Epoch 190 | loss=0.0208 | lr=5.51e-04 | train_f1=0.8853 | val_f1=0.9606 (th=0.210) | no_improve=0/50
+Epoch 200 | loss=0.0282 | lr=4.67e-04 | train_f1=0.8945 | val_f1=0.9704 (th=0.135) | no_improve=0/50
+Epoch 210 | loss=0.0214 | lr=3.88e-04 | train_f1=0.9004 | val_f1=0.9715 (th=0.280) | no_improve=0/50
+Epoch 220 | loss=0.0200 | lr=3.15e-04 | train_f1=0.8986 | val_f1=0.9737 (th=0.290) | no_improve=2/50
+Epoch 230 | loss=0.0184 | lr=2.49e-04 | train_f1=0.9073 | val_f1=0.9682 (th=0.375) | no_improve=9/50
+Epoch 240 | loss=0.0163 | lr=1.90e-04 | train_f1=0.9168 | val_f1=0.9675 (th=0.250) | no_improve=19/50
+Epoch 250 | loss=0.0173 | lr=1.38e-04 | train_f1=0.9190 | val_f1=0.9654 (th=0.375) | no_improve=29/50
+Epoch 260 | loss=0.0145 | lr=9.58e-05 | train_f1=0.9193 | val_f1=0.9668 (th=0.400) | no_improve=39/50
+Epoch 270 | loss=0.0203 | lr=6.21e-05 | train_f1=0.9152 | val_f1=0.9696 (th=0.330) | no_improve=49/50
+Early stopping @ epoch 271. Best epoch 221, val f1_macro=0.9746
+
+Best epoch: 221 | val f1_macro: 0.9746 | threshold: 0.300
+
+Val  metrics: {'acc': 0.9953026196928636, 'balanced_acc': 0.9729344729344729, 'f1_0': 0.9516728624535316, 'f1_pos': 0.9975313330801368, 'f1_macro': 0.9746020977668342}
+Test metrics: {'acc': 0.9817524841915086, 'balanced_acc': 0.9693257359924027, 'f1_0': 0.8363047001620746, 'f1_pos': 0.9903377020950923, 'f1_macro': 0.9133212011285834}
+
+Test confusion matrix:
+[[ 258   12]
+ [  89 5176]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.7435    0.9556    0.8363       270
+           1     0.9977    0.9831    0.9903      5265
+
+    accuracy                         0.9818      5535
+   macro avg     0.8706    0.9693    0.9133      5535
+weighted avg     0.9853    0.9818    0.9828      5535
+
+
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_agg_improved_v2/agg_dgru_v2_test_f1_macro_0.9133.pt
+Training curves: /home/b5by/zhirong.b5by/work/willey revise/saved_models_agg_improved_v2/agg_dgru_v2_training_curves.png
+
+Done.
+=== Job finished: Tue Jun  2 11:53:09 AM UTC 2026 ===

@@ -1,0 +1,1 @@
+epoch 2 time used: 1324 seconds train loss: 0.0277338831 validation loss: 0.0282918411

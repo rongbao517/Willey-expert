@@ -1,0 +1,44 @@
+=== Job started: Wed Jun 17 11:37:26 PM UTC 2026  Node: nid010307 ===
+cuda: True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+
+Loading data...
+Rows: 22140  static cols: 13
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Panel: M=12, N=1845, D=13
+Val: 5535  Test: 5535
+
+Loading STTransformer checkpoint...
+  STTransformer loaded (T=48, d_model=64)
+
+Tuning threshold on val set...
+  threshold=0.500  clean test F1_macro=0.5939  F1_c0=0.2500
+
+--- missing_data ---
+  STTransformer  level=0.00  F1_macro=0.5939±0.0000
+  STTransformer  level=0.10  F1_macro=0.5943±0.0016
+  STTransformer  level=0.20  F1_macro=0.5941±0.0020
+  STTransformer  level=0.30  F1_macro=0.5858±0.0027
+  STTransformer  level=0.50  F1_macro=0.5677±0.0043
+
+--- gaussian_noise ---
+  STTransformer  level=0.00  F1_macro=0.5939±0.0000
+  STTransformer  level=0.50  F1_macro=0.5932±0.0012
+  STTransformer  level=1.00  F1_macro=0.5888±0.0025
+  STTransformer  level=2.00  F1_macro=0.5801±0.0023
+  STTransformer  level=3.00  F1_macro=0.5692±0.0012
+
+--- point_outliers ---
+  STTransformer  level=0.00  F1_macro=0.5939±0.0000
+  STTransformer  level=0.05  F1_macro=0.5900±0.0012
+  STTransformer  level=0.10  F1_macro=0.5893±0.0010
+  STTransformer  level=0.20  F1_macro=0.5881±0.0014
+  STTransformer  level=0.30  F1_macro=0.5830±0.0033
+
+STTransformer robustness saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/robustness_st_timesplit.csv
+
+Generating combined robustness plot...
+Combined plot saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/robustness_dragnet_vs_baselines.png
+Done.
+=== Job finished: Wed Jun 17 11:37:56 PM UTC 2026 ===

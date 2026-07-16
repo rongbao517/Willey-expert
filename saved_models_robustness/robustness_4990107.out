@@ -1,0 +1,41 @@
+=== Job started: Tue Jun  2 01:03:50 PM UTC 2026 ===
+Node: nid011049  GPU: 0
+Device: cuda
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_val_f1_macro_1.0000.pt
+
+Loading data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Test set: 5535 samples
+
+Loading checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_val_f1_macro_1.0000.pt
+Model loaded. Params: 302,082
+Using threshold: 0.500
+
+Baseline (clean): f1_macro=0.9981  f1_0=0.9963  balanced_acc=0.9998
+
+--- missing_data | target=tc ---
+  missing_rate=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.10 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.20 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.30 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.40 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.50 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+
+--- missing_data | target=dm ---
+  missing_rate=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.10 | f1_macro=0.7286±0.0105 | f1_0=0.4849±0.0205 | balanced_acc=0.7387±0.0159
+  missing_rate=0.20 | f1_macro=0.6435±0.0089 | f1_0=0.3232±0.0174 | balanced_acc=0.6491±0.0121
+  missing_rate=0.30 | f1_macro=0.5943±0.0102 | f1_0=0.2305±0.0199 | balanced_acc=0.5997±0.0122
+  missing_rate=0.40 | f1_macro=0.5681±0.0060 | f1_0=0.1832±0.0116 | balanced_acc=0.5759±0.0073
+  missing_rate=0.50 | f1_macro=0.5630±0.0077 | f1_0=0.1758±0.0141 | balanced_acc=0.5736±0.0085
+
+--- missing_data | target=both ---
+  missing_rate=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.10 | f1_macro=0.7279±0.0124 | f1_0=0.4831±0.0235 | balanced_acc=0.7348±0.0134
+  missing_rate=0.20 | f1_macro=0.6439±0.0067 | f1_0=0.3242±0.0126 | balanced_acc=0.6509±0.0070
+  missing_rate=0.30 | f1_macro=0.5989±0.0082 | f1_0=0.2393±0.0149 | balanced_acc=0.6043±0.0074
+  missing_rate=0.40 | f1_macro=0.5721±0.0092 | f1_0=0.1914±0.0177 | balanced_acc=0.5813±0.0109
+  missing_rate=0.50 | f1_macro=0.5611±0.0090 | f1_0=0.1724±0.0169 | balanced_acc=0.5717±0.0105
+
+--- gaussian_noise | target=tc ---
+  sigma=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000

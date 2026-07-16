@@ -1,0 +1,91 @@
+Google Drive mount skipped: No module named 'google.colab'
+Skipping Optuna install/import for server run; RUN_OPTUNA=False
+Optuna unavailable: Module 'sqlite3' is not installed.
+Use:
+  sudo zypper install python311
+to install it.
+Device: cuda
+Save dir: /home/b5by/zhirong.b5by/work/willey revise/saved_models
+Split mode: time
+Time split -> train months=[1, 2, 3, 4, 5, 6], val months=[7, 8, 9], test months=[10, 11, 12]
+Grid ID is used for splitting and graph construction, but excluded from static features.
+X_dyn: (12, 1845, 64, 2) [months, grids, time_steps, channels]
+X_static: (12, 1845, 13)
+y: (12, 1845)
+Neighbor index: (1845, 13)
+Train labels: 11070
+Val labels: 5535
+Test labels: 5535
+Label counts: [1080, 21060]
+Checkpoint best_threshold: 0.075
+有效节点数: 1845
+概率范围: [0.011, 0.996]
+节点→原始行映射: 1607 / 1845
+
+=== η 敏感性实验（5 seeds × 10 η）===
+  η=0.050 seed=42 | n_cand=1537 | demand=90699 | HV=8.198e+04
+  η=0.050 seed=0 | n_cand=1537 | demand=94347 | HV=7.798e+04
+  η=0.050 seed=1 | n_cand=1537 | demand=95972 | HV=8.384e+04
+  η=0.050 seed=2 | n_cand=1537 | demand=96902 | HV=9.006e+04
+  η=0.050 seed=3 | n_cand=1537 | demand=79694 | HV=6.909e+04
+  η=0.075 seed=42 | n_cand=1525 | demand=100132 | HV=8.524e+04
+  η=0.075 seed=0 | n_cand=1525 | demand=93698 | HV=8.692e+04
+  η=0.075 seed=1 | n_cand=1525 | demand=87315 | HV=7.010e+04
+  η=0.075 seed=2 | n_cand=1525 | demand=85471 | HV=7.684e+04
+  η=0.075 seed=3 | n_cand=1525 | demand=95671 | HV=8.215e+04
+  η=0.100 seed=42 | n_cand=1517 | demand=93576 | HV=8.419e+04
+  η=0.100 seed=0 | n_cand=1517 | demand=91141 | HV=6.977e+04
+  η=0.100 seed=1 | n_cand=1517 | demand=92889 | HV=8.395e+04
+  η=0.100 seed=2 | n_cand=1517 | demand=83825 | HV=7.389e+04
+  η=0.100 seed=3 | n_cand=1517 | demand=93225 | HV=8.297e+04
+  η=0.150 seed=42 | n_cand=1509 | demand=91625 | HV=7.870e+04
+  η=0.150 seed=0 | n_cand=1509 | demand=92329 | HV=9.258e+04
+  η=0.150 seed=1 | n_cand=1509 | demand=92300 | HV=7.733e+04
+  η=0.150 seed=2 | n_cand=1509 | demand=89350 | HV=7.464e+04
+  η=0.150 seed=3 | n_cand=1509 | demand=87365 | HV=6.699e+04
+  η=0.200 seed=42 | n_cand=1504 | demand=87769 | HV=7.465e+04
+  η=0.200 seed=0 | n_cand=1504 | demand=91657 | HV=7.715e+04
+  η=0.200 seed=1 | n_cand=1504 | demand=90040 | HV=7.999e+04
+  η=0.200 seed=2 | n_cand=1504 | demand=89411 | HV=6.774e+04
+  η=0.200 seed=3 | n_cand=1504 | demand=90265 | HV=7.041e+04
+  η=0.300 seed=42 | n_cand=1492 | demand=90702 | HV=7.495e+04
+  η=0.300 seed=0 | n_cand=1492 | demand=88552 | HV=8.229e+04
+  η=0.300 seed=1 | n_cand=1492 | demand=88164 | HV=7.866e+04
+  η=0.300 seed=2 | n_cand=1492 | demand=90308 | HV=8.551e+04
+  η=0.300 seed=3 | n_cand=1492 | demand=90723 | HV=7.276e+04
+  η=0.400 seed=42 | n_cand=1479 | demand=89335 | HV=7.972e+04
+  η=0.400 seed=0 | n_cand=1479 | demand=94461 | HV=8.309e+04
+  η=0.400 seed=1 | n_cand=1479 | demand=89942 | HV=7.228e+04
+  η=0.400 seed=2 | n_cand=1479 | demand=79141 | HV=5.916e+04
+  η=0.400 seed=3 | n_cand=1479 | demand=94515 | HV=8.011e+04
+  η=0.500 seed=42 | n_cand=1462 | demand=95382 | HV=7.709e+04
+  η=0.500 seed=0 | n_cand=1462 | demand=83111 | HV=7.293e+04
+  η=0.500 seed=1 | n_cand=1462 | demand=93054 | HV=8.133e+04
+  η=0.500 seed=2 | n_cand=1462 | demand=86441 | HV=8.221e+04
+  η=0.500 seed=3 | n_cand=1462 | demand=86975 | HV=6.561e+04
+  η=0.600 seed=42 | n_cand=1434 | demand=85943 | HV=7.147e+04
+  η=0.600 seed=0 | n_cand=1434 | demand=91088 | HV=8.094e+04
+  η=0.600 seed=1 | n_cand=1434 | demand=86668 | HV=6.499e+04
+  η=0.600 seed=2 | n_cand=1434 | demand=94292 | HV=7.373e+04
+  η=0.600 seed=3 | n_cand=1434 | demand=90441 | HV=7.972e+04
+  η=0.700 seed=42 | n_cand=1393 | demand=90898 | HV=7.348e+04
+  η=0.700 seed=0 | n_cand=1393 | demand=92296 | HV=7.702e+04
+  η=0.700 seed=1 | n_cand=1393 | demand=92617 | HV=8.640e+04
+  η=0.700 seed=2 | n_cand=1393 | demand=90021 | HV=6.808e+04
+  η=0.700 seed=3 | n_cand=1393 | demand=88823 | HV=7.946e+04
+
+=== 聚合结果 ===
+  eta  n_cand  demand_mean  demand_std      hv_mean      hv_std
+0.050    1537 91522.551958 7023.149687 80590.362662 7767.556725
+0.075    1525 92457.406917 6041.765470 80248.546960 6850.045922
+0.100    1517 90931.059208 4081.161367 78957.768898 6679.284406
+0.150    1509 90593.973458 2176.802326 78046.613854 9301.853918
+0.200    1504 89828.536250 1413.648352 73987.778872 4955.639068
+0.300    1492 89689.914750 1234.608799 78835.190136 5210.269716
+0.400    1479 89478.740083 6271.068529 74873.059084 9642.640189
+0.500    1462 88992.530542 5062.093486 75836.355803 6806.577472
+0.600    1434 89686.278667 3423.140460 74170.550051 6487.585740
+0.700    1393 90930.988958 1579.649750 76888.242073 6826.144996
+
+图已保存: /home/b5by/zhirong.b5by/work/willey revise/sensitivity_figs/eta_sensitivity.png / .svg
+Our setting η=0.075 | Best HV η=0.050

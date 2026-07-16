@@ -1,0 +1,95 @@
+Using device: cuda:0
+Save path: /home/b5by/zhirong.b5by/work/willey revise/uam_demand_model/save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701054635
+Arguments: Namespace(dataname='shanghai_uam_od', timestep_in=48, timestep_out=1, n_node=30, channel=1, batchsize=64, lr=0.001, epoch=100, patience=20, optimizer='Adam', loss='WeightedMSE', loss_weight=5.0, trainratio=0.896551724137931, trainvalsplit=0.11538461538461539, flowpath='shanghai_od_30min_1channel.npz', adjpath='shanghai_adj_matrix_30.csv', corridor_mask='', restricted_mask='', gpu=0, num_blocks=1, num_heads=8, head_dim=8, dropout=0.1, seed=100, allow_self_loop=False, allow_negative_output=False, no_context_standardize=False, disable_context_graph=False, disable_context_message=False, disable_context_decoder=False, disable_context_film=False, init_checkpoint='', epoch_offset=0, output_bias_init=-3.0, no_output_bias_init=False)
+data.shape (1, 1392, 30, 30)
+context_standardized True
+TRAIN XS.shape YS.shape (1200, 30, 30, 1, 48) (1200, 30, 30, 1)
+TEST XS.shape YS.shape (144, 30, 30, 1, 48) (144, 30, 30, 1)
+tr/val/test sample counts: 1061/139/144
+output_proj final layer re-initialized: weight=0, bias=-3.0 (softplus -> 0.0486)
+pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701054635 training started Wed Jul  1 05:46:39 2026
+epoch 0 time used: 3 seconds train loss: 0.2663667731 validation loss: 0.2544527974
+epoch 1 time used: 2 seconds train loss: 0.1950854880 validation loss: 0.1233393335
+epoch 2 time used: 2 seconds train loss: 0.1217804274 validation loss: 0.1110835880
+epoch 3 time used: 2 seconds train loss: 0.1126763576 validation loss: 0.1055192844
+epoch 4 time used: 2 seconds train loss: 0.1077104058 validation loss: 0.1023732508
+epoch 5 time used: 2 seconds train loss: 0.1051624168 validation loss: 0.1006889099
+epoch 6 time used: 2 seconds train loss: 0.1032337984 validation loss: 0.0994875275
+epoch 7 time used: 2 seconds train loss: 0.1022186709 validation loss: 0.0987409798
+epoch 8 time used: 2 seconds train loss: 0.1015565623 validation loss: 0.0988599353
+epoch 9 time used: 2 seconds train loss: 0.1003789770 validation loss: 0.0981928529
+epoch 10 time used: 2 seconds train loss: 0.0994167177 validation loss: 0.0971690399
+epoch 11 time used: 2 seconds train loss: 0.0985841813 validation loss: 0.0966970394
+epoch 12 time used: 2 seconds train loss: 0.0979487387 validation loss: 0.0969112618
+epoch 13 time used: 2 seconds train loss: 0.0978399048 validation loss: 0.0958952317
+epoch 14 time used: 2 seconds train loss: 0.0969869381 validation loss: 0.0961649708
+epoch 15 time used: 2 seconds train loss: 0.0964972914 validation loss: 0.0955306563
+epoch 16 time used: 2 seconds train loss: 0.0965800894 validation loss: 0.0961229161
+epoch 17 time used: 2 seconds train loss: 0.0965279807 validation loss: 0.0961010955
+epoch 18 time used: 2 seconds train loss: 0.0968780584 validation loss: 0.0954227480
+epoch 19 time used: 2 seconds train loss: 0.0960676677 validation loss: 0.0952953906
+epoch 20 time used: 2 seconds train loss: 0.0960043543 validation loss: 0.0952905884
+epoch 21 time used: 2 seconds train loss: 0.0957363994 validation loss: 0.0951241501
+epoch 22 time used: 2 seconds train loss: 0.0956245109 validation loss: 0.0956592451
+epoch 23 time used: 2 seconds train loss: 0.0961023264 validation loss: 0.0951834758
+epoch 24 time used: 2 seconds train loss: 0.0955701434 validation loss: 0.0949953325
+epoch 25 time used: 2 seconds train loss: 0.0953518519 validation loss: 0.0947048015
+epoch 26 time used: 2 seconds train loss: 0.0954213898 validation loss: 0.0947729614
+epoch 27 time used: 2 seconds train loss: 0.0953510620 validation loss: 0.0947409841
+epoch 28 time used: 2 seconds train loss: 0.0952374758 validation loss: 0.0951665205
+epoch 29 time used: 2 seconds train loss: 0.0952294246 validation loss: 0.0948385922
+epoch 30 time used: 2 seconds train loss: 0.0952344043 validation loss: 0.0945763744
+epoch 31 time used: 2 seconds train loss: 0.0950961263 validation loss: 0.0946704001
+epoch 32 time used: 2 seconds train loss: 0.0952029900 validation loss: 0.0952221801
+epoch 33 time used: 2 seconds train loss: 0.0951152847 validation loss: 0.0951067440
+epoch 34 time used: 2 seconds train loss: 0.0948629134 validation loss: 0.0948342853
+epoch 35 time used: 2 seconds train loss: 0.0949843164 validation loss: 0.0956113212
+epoch 36 time used: 2 seconds train loss: 0.0952053853 validation loss: 0.0951338961
+epoch 37 time used: 2 seconds train loss: 0.0947800363 validation loss: 0.0945950453
+epoch 38 time used: 2 seconds train loss: 0.0949772487 validation loss: 0.0950541454
+epoch 39 time used: 2 seconds train loss: 0.0945716675 validation loss: 0.0948288467
+epoch 40 time used: 2 seconds train loss: 0.0947498450 validation loss: 0.0951831521
+epoch 41 time used: 2 seconds train loss: 0.0946414251 validation loss: 0.0948486111
+epoch 42 time used: 2 seconds train loss: 0.0947157680 validation loss: 0.0949435138
+epoch 43 time used: 2 seconds train loss: 0.0946222871 validation loss: 0.0946833110
+epoch 44 time used: 2 seconds train loss: 0.0943758877 validation loss: 0.0952967194
+epoch 45 time used: 2 seconds train loss: 0.0944863132 validation loss: 0.0946195914
+epoch 46 time used: 2 seconds train loss: 0.0943960686 validation loss: 0.0949160213
+epoch 47 time used: 2 seconds train loss: 0.0944375560 validation loss: 0.0952193454
+epoch 48 time used: 2 seconds train loss: 0.0944659039 validation loss: 0.0947507958
+epoch 49 time used: 2 seconds train loss: 0.0939760370 validation loss: 0.0952750509
+epoch 50 time used: 2 seconds train loss: 0.0944127274 validation loss: 0.0945747847
+epoch 51 time used: 2 seconds train loss: 0.0943022676 validation loss: 0.0946196181
+epoch 52 time used: 2 seconds train loss: 0.0941917023 validation loss: 0.0949066886
+epoch 53 time used: 2 seconds train loss: 0.0941439230 validation loss: 0.0947373557
+epoch 54 time used: 2 seconds train loss: 0.0937258117 validation loss: 0.0944004825
+epoch 55 time used: 2 seconds train loss: 0.0938492920 validation loss: 0.0951271964
+epoch 56 time used: 2 seconds train loss: 0.0937658929 validation loss: 0.0944285034
+epoch 57 time used: 2 seconds train loss: 0.0938468040 validation loss: 0.0944336220
+epoch 58 time used: 2 seconds train loss: 0.0938184639 validation loss: 0.0946338140
+epoch 59 time used: 2 seconds train loss: 0.0935794502 validation loss: 0.0947824704
+epoch 60 time used: 2 seconds train loss: 0.0937091186 validation loss: 0.0946736663
+epoch 61 time used: 2 seconds train loss: 0.0936878541 validation loss: 0.0951204684
+epoch 62 time used: 2 seconds train loss: 0.0935645538 validation loss: 0.0954025352
+epoch 63 time used: 2 seconds train loss: 0.0936655992 validation loss: 0.0946717406
+epoch 64 time used: 2 seconds train loss: 0.0931840369 validation loss: 0.0945449415
+epoch 65 time used: 2 seconds train loss: 0.0935622159 validation loss: 0.0945313352
+epoch 66 time used: 2 seconds train loss: 0.0935877244 validation loss: 0.0950336684
+epoch 67 time used: 2 seconds train loss: 0.0936689760 validation loss: 0.0947144446
+epoch 68 time used: 2 seconds train loss: 0.0934317639 validation loss: 0.0960407447
+epoch 69 time used: 2 seconds train loss: 0.0937846831 validation loss: 0.0950985015
+epoch 70 time used: 2 seconds train loss: 0.0936477504 validation loss: 0.0950062753
+epoch 71 time used: 2 seconds train loss: 0.0931854217 validation loss: 0.0954174728
+epoch 72 time used: 2 seconds train loss: 0.0935191604 validation loss: 0.0947825178
+epoch 73 time used: 2 seconds train loss: 0.0930748827 validation loss: 0.0946888050
+epoch 74 time used: 2 seconds train loss: 0.0930673091 validation loss: 0.0945604631
+Early stopping at epoch: 74
+****************************************
+ShanghaiUAM_1, train, log-space MSE, RMSE, MAE, MAPE, 0.1828896403, 0.4276559949, 0.3398930132, 40.1623219252
+ShanghaiUAM_1, train, original-space MSE, RMSE, MAE, MAPE, 5.2479109764, 2.2908320427, 0.8447874188, 50.4779636860
+pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701054635 testing started Wed Jul  1 05:49:39 2026
+****************************************
+ShanghaiUAM_1, test, log-space MSE, RMSE, MAE, MAPE, 0.2093769312, 0.4575772285, 0.3591284454, 40.5996322632
+ShanghaiUAM_1, test, original-space MSE, RMSE, MAE, MAPE, 12.1978616714, 3.4925436974, 1.0381883383, 51.2889087200
+Model Testing Ended Wed Jul  1 05:49:40 2026
+Saved model weight: /home/b5by/zhirong.b5by/work/willey revise/uam_demand_model/save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701054635/ShanghaiUAM_1.pt

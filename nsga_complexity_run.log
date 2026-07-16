@@ -1,0 +1,63 @@
+cwd: /home/b5by/zhirong.b5by/work/willey revise
+python runner: python3.11
+loading data...
+candidate count: 187
+c_values source: Traffic Congestion
+SELECT_N: 30
+executing last code cell: 81 lines: 447
+Total available candidates: 187
+Fixed K: 30
+M sweep: [50, 100]
+P sweep: [40, 80, 160, 320]
+G sweep: [50, 100, 200, 400]
+Repeats: 3
+[M sweep] M=50, seed=0, runtime=1.029s
+[M sweep] M=50, seed=1, runtime=1.024s
+[M sweep] M=50, seed=2, runtime=1.013s
+[M sweep] M=100, seed=0, runtime=1.160s
+[M sweep] M=100, seed=1, runtime=1.129s
+[M sweep] M=100, seed=2, runtime=1.089s
+[P sweep] P=40, seed=0, runtime=0.354s
+[P sweep] P=40, seed=1, runtime=0.352s
+[P sweep] P=40, seed=2, runtime=0.352s
+[P sweep] P=80, seed=0, runtime=0.648s
+[P sweep] P=80, seed=1, runtime=0.627s
+[P sweep] P=80, seed=2, runtime=0.627s
+[P sweep] P=160, seed=0, runtime=1.238s
+[P sweep] P=160, seed=1, runtime=1.253s
+[P sweep] P=160, seed=2, runtime=1.230s
+[P sweep] P=320, seed=0, runtime=2.617s
+[P sweep] P=320, seed=1, runtime=2.645s
+[P sweep] P=320, seed=2, runtime=2.556s
+[G sweep] G=50, seed=0, runtime=0.311s
+[G sweep] G=50, seed=1, runtime=0.310s
+[G sweep] G=50, seed=2, runtime=0.310s
+[G sweep] G=100, seed=0, runtime=0.643s
+[G sweep] G=100, seed=1, runtime=0.616s
+[G sweep] G=100, seed=2, runtime=0.616s
+[G sweep] G=200, seed=0, runtime=1.255s
+[G sweep] G=200, seed=1, runtime=1.251s
+[G sweep] G=200, seed=2, runtime=1.231s
+[G sweep] G=400, seed=0, runtime=2.480s
+[G sweep] G=400, seed=1, runtime=2.474s
+[G sweep] G=400, seed=2, runtime=2.475s
+Saved raw runtime CSV: nsga_complexity/nsga_complexity_runtime.csv
+Saved summary CSV: nsga_complexity/nsga_complexity_summary.csv
+  sweep             x_name  x_value  ...  runtime_q25  runtime_q75  n_runs
+0     G       generation_G       50  ...     0.310324     0.310448       3
+1     G       generation_G      100  ...     0.616353     0.629536       3
+2     G       generation_G      200  ...     1.241338     1.253093       3
+3     G       generation_G      400  ...     2.474531     2.477528       3
+4     M   candidate_size_M       50  ...     1.018220     1.026327       3
+5     M   candidate_size_M      100  ...     1.108738     1.144320       3
+6     P  population_size_P       40  ...     0.352145     0.352914       3
+7     P  population_size_P       80  ...     0.626697     0.637457       3
+8     P  population_size_P      160  ...     1.234167     1.245787       3
+9     P  population_size_P      320  ...     2.586582     2.630898       3
+
+[10 rows x 9 columns]
+Saved: nsga_complexity/runtime_vs_M.png
+Saved: nsga_complexity/runtime_vs_P.png
+Saved: nsga_complexity/runtime_vs_G.png
+Saved combined figure: nsga_complexity/nsga_complexity_combined.png
+DONE

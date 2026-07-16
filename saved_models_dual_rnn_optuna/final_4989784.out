@@ -1,0 +1,12 @@
+=== Job started: Tue Jun  2 12:49:45 PM UTC 2026 ===
+Node: nid011020  GPU: 0
+Device: cuda
+N_TRIALS=60, TRIAL_MAX_EPOCHS=60, FINAL_MAX_EPOCHS=200
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+
+Split — train: 11070, val: 5535, test: 5535
+Train label dist: [540, 10530]
+Val   label dist: [270, 5265]
+Test  label dist: [270, 5265]
+
+Starting Optuna search: 60 trials, up to 60 epochs each.

@@ -1,0 +1,66 @@
+=== Job started: Tue Jun  2 12:35:16 PM UTC 2026 ===
+Node: nid010533  GPU: 0
+Google Drive mount skipped: No module named 'google.colab'
+torch_geometric is already installed: 2.7.0
+Device: cuda
+Save dir: /home/b5by/zhirong.b5by/work/willey revise/saved_models_gat_focal
+Split mode: time
+Selection metric: f1_macro
+Time split -> train months=[1, 2, 3, 4, 5, 6], val months=[7, 8, 9], test months=[10, 11, 12]
+Grid ID is used for graph construction/splitting, but excluded from model features.
+Data(x=[22140, 117], edge_index=[2, 222582], y=[22140], train_edge_index=[2, 109446], val_edge_index=[2, 166014], train_mask=[22140], val_mask=[22140], test_mask=[22140])
+Feature dim: 117
+Edges: 222582
+Train-only edges: 109446
+Train+val edges: 166014
+Train samples: 11070
+Val samples: 5535
+Test samples: 5535
+Label counts: [1080, 21060]
+GATBinaryClassifier(
+  (convs): ModuleList(
+    (0): GATConv(117, 64, heads=4)
+  )
+  (out_conv): GATConv(256, 2, heads=1)
+)
+Epoch 001 | loss=0.5494 | lr=1.45e-04 | train_f1=0.4161 | val_f1=0.3223 | no_improve=0/50
+Epoch 010 | loss=0.3710 | lr=5.50e-04 | train_f1=0.4978 | val_f1=0.5523 | no_improve=0/50
+Epoch 020 | loss=0.2708 | lr=1.00e-03 | train_f1=0.3133 | val_f1=0.3761 | no_improve=8/50
+Epoch 030 | loss=0.2596 | lr=9.97e-04 | train_f1=0.3023 | val_f1=0.2627 | no_improve=18/50
+Epoch 040 | loss=0.2428 | lr=9.88e-04 | train_f1=0.3995 | val_f1=0.4208 | no_improve=28/50
+Epoch 050 | loss=0.2411 | lr=9.72e-04 | train_f1=0.3682 | val_f1=0.4224 | no_improve=38/50
+Epoch 060 | loss=0.2356 | lr=9.51e-04 | train_f1=0.3486 | val_f1=0.4166 | no_improve=48/50
+Early stopping at epoch 62. Best epoch: 12, best val f1_macro: 0.5660
+Best model saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_gat_focal/best_gat_focal.pt
+    epoch  train_loss  train_acc  train_balanced_acc  train_f1_0  train_f1_pos  train_f1_macro   val_acc  val_balanced_acc  val_f1_0  val_f1_pos  val_f1_macro
+57     58    0.236299   0.421680            0.662631    0.135566      0.565495        0.350530  0.559350          0.720940  0.166154    0.700552      0.433353
+58     59    0.236963   0.411653            0.660874    0.134485      0.554362        0.344424  0.535682          0.708500  0.159031    0.679311      0.419171
+59     60    0.235626   0.418338            0.662631    0.135357      0.561764        0.348560  0.531346          0.706220  0.157792    0.675344      0.416568
+60     61    0.236992   0.421500            0.665171    0.136229      0.565123        0.350676  0.525203          0.702991  0.156069    0.669683      0.412876
+61     62    0.239161   0.409575            0.659782    0.134075      0.552083        0.343079  0.502078          0.690836  0.149907    0.647931      0.398919
+Training curves saved.
+
+Best epoch: 12
+Val  metrics (th=0.5): {'acc': 0.8319783197831978, 'balanced_acc': 0.6762583095916429, 'f1_0': 0.22628951747088186, 'f1_pos': 0.9057559789217673, 'f1_macro': 0.5660227481963246}
+Test metrics (th=0.5): {'acc': 0.7902439024390244, 'balanced_acc': 0.6824311490978158, 'f1_0': 0.2075085324232082, 'f1_pos': 0.8791254554919313, 'f1_macro': 0.5433169939575697}
+
+Tuned threshold: 0.430  val f1_macro=0.5975
+Test metrics (th=0.430):
+  acc=0.8719   balanced_acc=0.6639   f1_macro=0.5891
+  precision_0=0.1738   recall_0=0.4333   f1_0=0.2481
+
+Test confusion matrix:
+[[ 117  153]
+ [ 556 4709]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.1738    0.4333    0.2481       270
+           1     0.9685    0.8944    0.9300      5265
+
+    accuracy                         0.8719      5535
+   macro avg     0.5712    0.6639    0.5891      5535
+weighted avg     0.9298    0.8719    0.8967      5535
+
+=== Job finished: Tue Jun  2 12:35:51 PM UTC 2026 ===

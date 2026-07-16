@@ -1,0 +1,71 @@
+=== Job started: Tue Jun  2 11:18:35 AM UTC 2026 ===
+Node: nid010096  GPU: 0
+Device: cuda
+AGG-DGRU  checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_optuna/agg_dgru_trialbest_val_f1_macro_0.9892.pt
+DualRNN   checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_val_f1_macro_1.0000.pt
+
+Loading data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Train=11070, Val=5535, Test=5535
+
+--- Loading DualRNN ---
+DualRNN params: 524,930
+DualRNN config: {'rnn_type': 'gru', 'hidden_size': 96, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.2, 'mlp_hidden': 192, 'lr': 0.0008, 'weight_decay': 0.0001, 'batch_size': 128, 'fixed_len': 48}
+
+--- Building panel tensors for AGG-DGRU ---
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+
+--- Loading AGG-DGRU ---
+AGG-DGRU params: 699,934
+AGG-DGRU config: {'d_model': 128, 'rnn_type': 'lstm', 'hidden_size': 64, 'num_layers': 2, 'bidirectional': True, 'fixed_len': 32, 'nhead': 2, 'num_spatial_layers': 2, 'dim_feedforward': 192, 'dropout': 0.17569616354472614, 'lr': 0.0018146075082838495, 'weight_decay': 3.670129882717633e-05, 'focal_gamma': 1.288650461458149}
+
+--- Profiling DualRNN ---
+DualRNN  | time=197.29ms | mem=151.2MB | {'acc': 0.9994579945799458, 'balanced_acc': 0.9997150997150996, 'f1_0': 0.994475138121547, 'f1_pos': 0.999715018523796, 'f1_macro': 0.9970950783226715}
+
+--- Profiling AGG-DGRU ---
+AGG-DGRU | time=35.19ms | mem=5922.9MB | {'acc': 0.9947606142728094, 'balanced_acc': 0.9937321937321937, 'f1_0': 0.9486725663716814, 'f1_pos': 0.9972394098048548, 'f1_macro': 0.9729559880882681}
+
+======================================================================
+COMPARISON TABLE
+======================================================================
+              Model  params  infer_ms  peak_mem_mb      acc  balanced_acc     f1_0   f1_pos  f1_macro
+ DualRNN (baseline)  524930    197.29        151.2 0.999458      0.999715 0.994475 0.999715  0.997095
+AGG-DGRU (proposed)  699934     35.19       5922.9 0.994761      0.993732 0.948673 0.997239  0.972956
+
+Saved to: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison.csv
+
+DualRNN test confusion matrix:
+[[ 270    0]
+ [   3 5262]]
+
+DualRNN classification report:
+              precision    recall  f1-score   support
+
+           0     0.9890    1.0000    0.9945       270
+           1     1.0000    0.9994    0.9997      5265
+
+    accuracy                         0.9995      5535
+   macro avg     0.9945    0.9997    0.9971      5535
+weighted avg     0.9995    0.9995    0.9995      5535
+
+
+AGG-DGRU test confusion matrix:
+[[ 268    2]
+ [  27 5238]]
+
+AGG-DGRU classification report:
+              precision    recall  f1-score   support
+
+           0     0.9085    0.9926    0.9487       270
+           1     0.9996    0.9949    0.9972      5265
+
+    accuracy                         0.9948      5535
+   macro avg     0.9540    0.9937    0.9730      5535
+weighted avg     0.9952    0.9948    0.9949      5535
+
+
+Comparison plot saved to: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_full.png
+Radar chart saved to: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_radar.png
+
+Done.
+=== Job finished: Tue Jun  2 11:19:08 AM UTC 2026 ===

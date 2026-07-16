@@ -1,0 +1,101 @@
+=== Job started: Tue Jun  2 12:35:16 PM UTC 2026 ===
+Node: nid010533  GPU: 0
+Google Drive mount skipped: No module named 'google.colab'
+Device: cuda
+Save dir: /home/b5by/zhirong.b5by/work/willey revise/saved_models_stgcn_focal
+Split mode: time
+Selection metric: f1_macro
+Time split -> train months=[1, 2, 3, 4, 5, 6], val months=[7, 8, 9], test months=[10, 11, 12]
+Grid ID is used for graph construction/splitting, but excluded from model features.
+X_dyn: (12, 1845, 48, 2)   [months, grids, time_steps, channels]
+X_static: (12, 1845, 13)
+y: (12, 1845)
+A_norm: (1845, 1845)
+Train labels: 11070
+Val labels: 5535
+Test labels: 5535
+Valid labels: 22140
+Label counts: [1080, 21060]
+STGCNBinaryClassifier(
+  (blocks): ModuleList(
+    (0): STGCNBlock(
+      (tconv1): TemporalConv(
+        (conv): Conv2d(2, 64, kernel_size=(1, 3), stride=(1, 1), padding=(0, 1))
+      )
+      (gconv): GraphConv(
+        (linear): Linear(in_features=64, out_features=64, bias=True)
+      )
+      (tconv2): TemporalConv(
+        (conv): Conv2d(64, 64, kernel_size=(1, 3), stride=(1, 1), padding=(0, 1))
+      )
+      (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout): Dropout(p=0.3, inplace=False)
+      (res_proj): Linear(in_features=2, out_features=64, bias=True)
+    )
+    (1): STGCNBlock(
+      (tconv1): TemporalConv(
+        (conv): Conv2d(64, 64, kernel_size=(1, 3), stride=(1, 1), padding=(0, 1))
+      )
+      (gconv): GraphConv(
+        (linear): Linear(in_features=64, out_features=64, bias=True)
+      )
+      (tconv2): TemporalConv(
+        (conv): Conv2d(64, 64, kernel_size=(1, 3), stride=(1, 1), padding=(0, 1))
+      )
+      (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout): Dropout(p=0.3, inplace=False)
+      (res_proj): Identity()
+    )
+  )
+  (static_mlp): Sequential(
+    (0): Linear(in_features=13, out_features=32, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+  )
+  (classifier): Sequential(
+    (0): Linear(in_features=96, out_features=64, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+    (3): Linear(in_features=64, out_features=2, bias=True)
+  )
+)
+Epoch 001 | loss=0.3982 | lr=1.45e-04 | train_f1=0.4810 | val_f1=0.4875 | no_improve=0/50
+Epoch 010 | loss=0.3348 | lr=5.50e-04 | train_f1=0.0466 | val_f1=0.0495 | no_improve=4/50
+Epoch 020 | loss=0.2731 | lr=1.00e-03 | train_f1=0.0465 | val_f1=0.0465 | no_improve=14/50
+Epoch 030 | loss=0.2491 | lr=9.97e-04 | train_f1=0.3662 | val_f1=0.4257 | no_improve=24/50
+Epoch 040 | loss=0.2478 | lr=9.88e-04 | train_f1=0.0848 | val_f1=0.2273 | no_improve=34/50
+Epoch 050 | loss=0.2430 | lr=9.72e-04 | train_f1=0.2476 | val_f1=0.4027 | no_improve=44/50
+Early stopping at epoch 56. Best epoch: 6, best val f1_macro: 0.5102
+Best model saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_stgcn_focal/best_stgcn_focal.pt
+    epoch  train_loss  train_acc  train_balanced_acc  train_f1_0  train_f1_pos  train_f1_macro   val_acc  val_balanced_acc  val_f1_0  val_f1_pos  val_f1_macro
+51     52    0.242658   0.241192            0.595869    0.112801      0.337121        0.224961  0.497561          0.681434  0.146671    0.643964      0.395317
+52     53    0.240069   0.226739            0.589150    0.111111      0.315747        0.213429  0.487624          0.677968  0.144753    0.634253      0.389503
+53     54    0.240311   0.217164            0.584117    0.109901      0.301354        0.205628  0.480397          0.677683  0.144048    0.626978      0.385513
+54     55    0.240593   0.212376            0.581600    0.109306      0.294065        0.201686  0.474255          0.674454  0.142605    0.620896      0.381750
+55     56    0.243806   0.222403            0.586871    0.110560      0.309260        0.209910  0.481301          0.678158  0.144262    0.627868      0.386065
+Training curves saved.
+
+Best epoch: 6
+Val  metrics (th=0.5): {'acc': 0.8381210478771455, 'balanced_acc': 0.5371794871794872, 'f1_0': 0.10934393638170974, 'f1_pos': 0.9109697933227345, 'f1_macro': 0.5101568648522221}
+Test metrics (th=0.5): {'acc': 0.38952122854561877, 'balanced_acc': 0.5367996201329535, 'f1_0': 0.1006121905775885, 'f1_pos': 0.5379461233419938, 'f1_macro': 0.31927915695979114}
+
+Tuned threshold: 0.500  val f1_macro=0.5102
+Test metrics (th=0.500):
+  acc=0.3895   balanced_acc=0.5368   f1_macro=0.3193
+  precision_0=0.0542   recall_0=0.7000   f1_0=0.1006
+
+Test confusion matrix:
+[[ 189   81]
+ [3298 1967]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.0542    0.7000    0.1006       270
+           1     0.9604    0.3736    0.5379      5265
+
+    accuracy                         0.3895      5535
+   macro avg     0.5073    0.5368    0.3193      5535
+weighted avg     0.9162    0.3895    0.5166      5535
+
+=== Job finished: Tue Jun  2 12:35:44 PM UTC 2026 ===

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/b5by/zhirong.b5by/work/willey revise/run_recency_train_robust.py", line 621, in <module>
+    p_va_gat_np = p_va_gat[torch.tensor(va_idx,device=DEVICE)].cpu().numpy()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.

@@ -1,0 +1,7 @@
+{
+  "flowpath": "shanghai_od_zones_k10_30min_1channel.npz",
+  "max_iter": 200,
+  "max_depth": 6,
+  "learning_rate": 0.05,
+  "seed": 100
+}

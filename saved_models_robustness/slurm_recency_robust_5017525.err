@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/b5by/zhirong.b5by/work/willey revise/run_recency_train_robust.py", line 553, in <module>
+    gat_model.load_state_dict(gat_ckpt['model_state_dict']); gat_model.eval()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/b5by/zhirong.b5by/.local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 2581, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for GATBinaryClassifier:
+	Missing key(s) in state_dict: "out.att_src", "out.att_dst", "out.bias", "out.lin.weight". 
+	Unexpected key(s) in state_dict: "out_conv.att_src", "out_conv.att_dst", "out_conv.bias", "out_conv.lin.weight". 

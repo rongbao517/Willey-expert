@@ -1,0 +1,86 @@
+=== Job started: Tue Jun  2 04:45:07 PM UTC 2026 ===
+Node: nid010326  GPU: 0
+torch: 2.6.0+cu126 | CUDA: True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+
+Loading data...
+  Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+  train=11070, val=5535, test=5535
+  TC std_train=0.6544, DM std_train=9.6929
+
+Loading model checkpoints...
+  STGCN loaded
+  GAT loaded
+  AGG-DGRU loaded
+  DualRNN loaded
+
+Computing clean baselines and tuning thresholds...
+  STGCN        th=0.490  F1_macro=0.5817  F1_0=0.2402
+  AGG-DGRU     th=0.090  F1_macro=0.9730  F1_0=0.9487
+  GAT          th=0.355  F1_macro=0.6573  F1_0=0.3799
+  DualRNN      th=0.145  F1_macro=1.0000  F1_0=1.0000
+
+============================================================
+Scenario: missing
+============================================================
+  rate=0.0 ✓
+  rate=0.1 ✓
+  rate=0.2 ✓
+  rate=0.3 ✓
+  rate=0.5 ✓
+
+============================================================
+Scenario: gaussian
+============================================================
+  sigma=0.0 ✓
+  sigma=0.5 ✓
+  sigma=1.0 ✓
+  sigma=2.0 ✓
+  sigma=3.0 ✓
+
+============================================================
+Scenario: outlier
+============================================================
+  rate=0.0 ✓
+  rate=0.05 ✓
+  rate=0.1 ✓
+  rate=0.2 ✓
+  rate=0.3 ✓
+
+Results saved → /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/robustness_all_models.csv
+
+==========================================================================================
+ROBUSTNESS SUMMARY — F1 Macro (mean)
+==========================================================================================
+
+[missing]
+model  AGG-DGRU  DualRNN     GAT   STGCN
+rate                                    
+0.0      0.9730   1.0000  0.6573  0.5817
+0.1      0.9144   0.7328  0.6561  0.5851
+0.2      0.8305   0.6373  0.5931  0.5854
+0.3      0.7614   0.5944  0.5595  0.5866
+0.5      0.6749   0.5594  0.5320  0.5903
+
+[gaussian]
+model  AGG-DGRU  DualRNN     GAT   STGCN
+sigma                                   
+0.0      0.9730   1.0000  0.6573  0.5817
+0.5      0.9537   0.5426  0.6510  0.5849
+1.0      0.9015   0.5120  0.6176  0.5848
+2.0      0.7679   0.5364  0.5380  0.5751
+3.0      0.6591   0.5382  0.5101  0.5584
+
+[outlier]
+model  AGG-DGRU  DualRNN     GAT   STGCN
+rate                                    
+0.00     0.9730   1.0000  0.6573  0.5817
+0.05     0.9127   0.5726  0.5731  0.5840
+0.10     0.8549   0.5132  0.5388  0.5821
+0.20     0.7752   0.4977  0.5215  0.5803
+0.30     0.7170   0.5060  0.5140  0.5799
+Plot saved → /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/robustness_all_models.png
+
+Done.
+=== Job finished: Tue Jun  2 04:46:52 PM UTC 2026 ===

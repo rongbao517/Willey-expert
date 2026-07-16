@@ -1,0 +1,16 @@
+=== Job started: Tue Jun  2 12:15:58 PM UTC 2026 ===
+Node: nid011021  GPU: 0
+Device: cuda
+
+=== Loading data ===
+  Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Time split: train=11070, val=5535, test=5535
+Train label dist: [540, 10530]
+
+Building panel tensors...
+Building GAT data...
+Building ST-Transformer grid-split data...
+  Grid split — train grids=1107, val=369, test=369
+  Samples — train=13284, val=4428, test=4428
+
+=== STGCN ===

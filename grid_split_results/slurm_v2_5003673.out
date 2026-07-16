@@ -1,0 +1,73 @@
+=== Job started: Tue Jun  2 08:19:51 PM UTC 2026  Node: nid010226 ===
+torch 2.6.0+cu126   cuda: True
+GPU: NVIDIA GH200 120GB
+PyG: 2.7.0
+Device: cuda
+
+======================================================================
+Grid-Split Unified Evaluation v2 — DualRNN / AGG-DGRU / STGCN / GAT
+======================================================================
+Loaded 22140 rows  |  static cols: 13
+Grid split — train:1107(54c0)  val:369(18c0)  test:369(18c0)
+
+------------------------------------------------------------
+Training DualRNN (inductive) ...
+  [DualRNN] Ep 001 | val_f1=0.6094 | ni=0/50
+  [DualRNN] Ep 050 | val_f1=0.5983 | ni=46/50
+  Early stop @54. Best=0.6763
+
+  [DualRNN] Test → F1=0.5403  F1_c0=0.1215  Bal=0.5372
+  Confusion:
+  [[  24  192]
+ [ 155 4057]]
+
+------------------------------------------------------------
+Training AGG-DGRU (transductive) ...
+  [AGG-DGRU] Ep 001 | val_f1=0.5919 (th=0.130) | ni=0/50
+  [AGG-DGRU] Ep 050 | val_f1=0.5633 (th=0.125) | ni=30/50
+  Early stop @ 70. Best val_f1=0.6256
+
+  [AGG-DGRU] Test → F1_macro=0.4972  F1_c0=0.0311  Bal=0.4996
+  Confusion:
+  [[   5  211]
+ [ 101 4111]]
+
+------------------------------------------------------------
+Training STGCN (transductive) ...
+  [STGCN] Ep 001 | val_f1=0.5012 (th=0.435) | ni=0/50
+  [STGCN] Ep 050 | val_f1=0.6430 (th=0.140) | ni=2/50
+  [STGCN] Ep 100 | val_f1=0.6241 (th=0.190) | ni=42/50
+  Early stop @ 108. Best val_f1=0.6447
+
+  [STGCN] Test → F1_macro=0.5452  F1_c0=0.1287  Bal=0.5398
+  Confusion:
+  [[  24  192]
+ [ 133 4079]]
+
+------------------------------------------------------------
+Training GAT (transductive row-graph) ...
+  [GAT] Ep 001 | val_f1=0.3735 (th=0.050) | ni=0/50
+  [GAT] Ep 050 | val_f1=0.4875 (th=0.050) | ni=48/50
+  Early stop @52. Best=0.5747
+
+  [GAT] Test → F1=0.5301  F1_c0=0.1670  Bal=0.6106
+  Confusion:
+  [[  84  132]
+ [ 706 3506]]
+
+=====================================================================================
+GRID-SPLIT EVALUATION RESULTS v2
+(test: 18 c0 + ~367 c1 grids — never seen during training)
+=====================================================================================
+Model         F1_macro   F1_c0   F1_c1   Prec_c0   Rec_c0   Bal_Acc
+-------------------------------------------------------------------------------------
+DualRNN         0.5403  0.1215  0.9590    0.1341   0.1111    0.5372
+AGG-DGRU        0.4972  0.0311  0.9634    0.0472   0.0231    0.4996
+STGCN           0.5452  0.1287  0.9617    0.1529   0.1111    0.5398
+GAT             0.5301  0.1670  0.8932    0.1063   0.3889    0.6106
+=====================================================================================
+
+Saved: /home/b5by/zhirong.b5by/work/willey revise/grid_split_results/grid_split_v2.csv
+Plot saved.
+Done.
+=== Job finished: Tue Jun  2 08:22:24 PM UTC 2026 ===

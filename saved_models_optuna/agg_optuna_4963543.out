@@ -1,0 +1,78 @@
+Python preflight OK
+sqlite3: 3.50.2
+optuna: 4.8.0
+torch: 2.6.0+cu126
+CUDA available: True
+CUDA device: NVIDIA GH200 120GB
+Google Drive mount skipped: No module named 'google.colab'
+Optuna server run enabled
+Device: cuda
+Save dir: /home/b5by/zhirong.b5by/work/willey revise/saved_models_optuna
+Split mode: time
+Time split -> train months=[1, 2, 3, 4, 5, 6], val months=[7, 8, 9], test months=[10, 11, 12]
+Grid ID is used for splitting and graph construction, but excluded from static features.
+X_dyn: (12, 1845, 64, 2) [months, grids, time_steps, channels]
+X_static: (12, 1845, 13)
+y: (12, 1845)
+Neighbor index: (1845, 13)
+Train labels: 11070
+Val labels: 5535
+Test labels: 5535
+Label counts: [1080, 21060]
+Best trial params: {'d_model': 128, 'rnn_type': 'lstm', 'hidden_size': 64, 'num_layers': 2, 'bidirectional': True, 'fixed_len': 32, 'nhead': 2, 'num_spatial_layers': 2, 'dim_feedforward': 192, 'dropout': 0.17569616354472614, 'lr': 0.0018146075082838495, 'weight_decay': 3.670129882717633e-05, 'focal_gamma': 1.288650461458149}
+Best validation f1_macro: 1.0
+Epoch 001 | loss=0.4553 | train_macro_f1=0.0669 | val_macro_f1=0.5920 | val_th=0.205
+Epoch 010 | loss=0.3069 | train_macro_f1=0.4785 | val_macro_f1=0.5988 | val_th=0.150
+Epoch 020 | loss=0.2942 | train_macro_f1=0.4511 | val_macro_f1=0.6162 | val_th=0.115
+Epoch 030 | loss=0.2807 | train_macro_f1=0.4575 | val_macro_f1=0.6345 | val_th=0.110
+Epoch 040 | loss=0.2609 | train_macro_f1=0.4893 | val_macro_f1=0.6377 | val_th=0.105
+Epoch 050 | loss=0.2303 | train_macro_f1=0.5152 | val_macro_f1=0.6532 | val_th=0.155
+Epoch 060 | loss=0.1821 | train_macro_f1=0.5570 | val_macro_f1=0.7147 | val_th=0.115
+Epoch 070 | loss=0.1497 | train_macro_f1=0.5940 | val_macro_f1=0.7809 | val_th=0.075
+Epoch 080 | loss=0.1267 | train_macro_f1=0.6501 | val_macro_f1=0.7988 | val_th=0.090
+Epoch 090 | loss=0.0977 | train_macro_f1=0.7359 | val_macro_f1=0.8392 | val_th=0.050
+Epoch 100 | loss=0.0866 | train_macro_f1=0.7499 | val_macro_f1=0.8615 | val_th=0.070
+Epoch 110 | loss=0.0721 | train_macro_f1=0.7715 | val_macro_f1=0.8777 | val_th=0.130
+Epoch 120 | loss=0.0543 | train_macro_f1=0.8480 | val_macro_f1=0.9238 | val_th=0.070
+Epoch 130 | loss=0.0401 | train_macro_f1=0.8525 | val_macro_f1=0.9221 | val_th=0.145
+Epoch 140 | loss=0.0305 | train_macro_f1=0.8938 | val_macro_f1=0.9458 | val_th=0.065
+Epoch 150 | loss=0.0207 | train_macro_f1=0.9328 | val_macro_f1=0.9431 | val_th=0.100
+Epoch 160 | loss=0.0259 | train_macro_f1=0.9440 | val_macro_f1=0.9231 | val_th=0.080
+Epoch 170 | loss=0.0222 | train_macro_f1=0.9432 | val_macro_f1=0.9629 | val_th=0.050
+Epoch 180 | loss=0.0236 | train_macro_f1=0.9767 | val_macro_f1=0.9567 | val_th=0.095
+Epoch 190 | loss=0.0165 | train_macro_f1=0.9705 | val_macro_f1=0.9822 | val_th=0.050
+Epoch 200 | loss=0.0128 | train_macro_f1=0.9688 | val_macro_f1=0.9748 | val_th=0.055
+Epoch 210 | loss=0.0123 | train_macro_f1=0.9928 | val_macro_f1=0.9825 | val_th=0.125
+Epoch 220 | loss=0.0113 | train_macro_f1=0.9794 | val_macro_f1=0.9813 | val_th=0.070
+Epoch 230 | loss=0.0154 | train_macro_f1=0.9928 | val_macro_f1=0.9680 | val_th=0.345
+Epoch 240 | loss=0.0087 | train_macro_f1=0.9904 | val_macro_f1=0.9763 | val_th=0.220
+Epoch 250 | loss=0.0066 | train_macro_f1=0.9942 | val_macro_f1=0.9862 | val_th=0.105
+Best model saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_optuna/agg_dgru_trialbest_val_f1_macro_0.9892.pt
+Training history saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_optuna/agg_dgru_training_history.csv
+Best validation threshold: 0.09
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_optuna/agg_dgru_trialbest_val_f1_macro_0.9892.pt
+Best epoch: 249
+Best validation threshold: 0.09
+Validation metrics: {'acc': 0.9980126467931346, 'balanced_acc': 0.9849002849002848, 'f1_0': 0.9794392523364486, 'f1_pos': 0.9989558614143331, 'f1_macro': 0.9891975568753908}
+Test metrics: {'acc': 0.9947606142728094, 'balanced_acc': 0.9937321937321937, 'f1_0': 0.9486725663716814, 'f1_pos': 0.9972394098048548, 'f1_macro': 0.9729559880882681}
+
+Test confusion matrix:
+[[ 268    2]
+ [  27 5238]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.9085    0.9926    0.9487       270
+           1     0.9996    0.9949    0.9972      5265
+
+    accuracy                         0.9948      5535
+   macro avg     0.9540    0.9937    0.9730      5535
+weighted avg     0.9952    0.9948    0.9949      5535
+
+     epoch  train_loss  train_acc  train_balanced_acc  train_f1_0  train_f1_pos  train_f1_macro   val_acc  val_balanced_acc  val_f1_0  val_f1_pos  val_f1_macro  val_threshold
+245    246    0.011288   0.999277            0.999620    0.992647      0.999620        0.996134  0.996567          0.980627  0.964750    0.998196      0.981473          0.230
+246    247    0.008346   0.998735            0.999335    0.987203      0.999335        0.993269  0.996748          0.977208  0.966292    0.998292      0.982292          0.105
+247    248    0.008400   0.998555            0.999240    0.985401      0.999240        0.992321  0.997651          0.981197  0.975610    0.998766      0.987188          0.085
+248    249    0.007412   0.998284            0.999098    0.982712      0.999097        0.990904  0.998013          0.984900  0.979439    0.998956      0.989198          0.090
+249    250    0.006594   0.998916            0.999430    0.989011      0.999430        0.994220  0.997471          0.981102  0.973783    0.998671      0.986227          0.105

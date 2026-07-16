@@ -1,0 +1,154 @@
+=== Job started: Wed Jun  3 11:05:05 AM UTC 2026  Node: nid011199 ===
+cuda: True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+
+Loading and preparing data...
+Rows: 22140  static cols: 13
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Panel: M=12, N=1845, D=13, T_eff=32
+Train: 11070  Val: 5535  Test: 5535
+
+======================================================================
+STEP 1 — Training AGG-DGRU with Recency-biased Attention
+======================================================================
+Model params: 666,912
+  Ep 001 | loss=0.4913 | lr=1.81e-03 | train_f1=0.5161 | val_f1=0.5991 (th=0.225) | ni=0/50
+  Ep 010 | loss=0.3041 | lr=1.81e-03 | train_f1=0.5891 | val_f1=0.5997 (th=0.190) | ni=3/50
+  Ep 020 | loss=0.2866 | lr=1.79e-03 | train_f1=0.6247 | val_f1=0.6247 (th=0.130) | ni=0/50
+  Ep 030 | loss=0.2692 | lr=1.77e-03 | train_f1=0.6294 | val_f1=0.6314 (th=0.170) | ni=0/50
+  Ep 040 | loss=0.2368 | lr=1.74e-03 | train_f1=0.6762 | val_f1=0.6405 (th=0.160) | ni=1/50
+  Ep 050 | loss=0.2128 | lr=1.69e-03 | train_f1=0.6777 | val_f1=0.6423 (th=0.205) | ni=2/50
+  Ep 060 | loss=0.1898 | lr=1.64e-03 | train_f1=0.7509 | val_f1=0.7188 (th=0.155) | ni=0/50
+  Ep 070 | loss=0.1490 | lr=1.58e-03 | train_f1=0.7982 | val_f1=0.7519 (th=0.155) | ni=0/50
+  Ep 080 | loss=0.1168 | lr=1.52e-03 | train_f1=0.8794 | val_f1=0.7824 (th=0.060) | ni=4/50
+  Ep 090 | loss=0.1018 | lr=1.44e-03 | train_f1=0.8893 | val_f1=0.8369 (th=0.100) | ni=2/50
+  Ep 100 | loss=0.0827 | lr=1.37e-03 | train_f1=0.9341 | val_f1=0.8794 (th=0.075) | ni=0/50
+  Ep 110 | loss=0.0625 | lr=1.28e-03 | train_f1=0.9412 | val_f1=0.9041 (th=0.060) | ni=0/50
+  Ep 120 | loss=0.0488 | lr=1.19e-03 | train_f1=0.9610 | val_f1=0.9160 (th=0.065) | ni=0/50
+  Ep 130 | loss=0.0491 | lr=1.10e-03 | train_f1=0.9758 | val_f1=0.9196 (th=0.105) | ni=0/50
+  Ep 140 | loss=0.0382 | lr=1.01e-03 | train_f1=0.9632 | val_f1=0.9165 (th=0.125) | ni=6/50
+  Ep 150 | loss=0.0288 | lr=9.16e-04 | train_f1=0.9830 | val_f1=0.9356 (th=0.090) | ni=7/50
+  Ep 160 | loss=0.0274 | lr=8.22e-04 | train_f1=0.9812 | val_f1=0.9450 (th=0.170) | ni=1/50
+  Ep 170 | loss=0.0236 | lr=7.30e-04 | train_f1=0.9821 | val_f1=0.9515 (th=0.170) | ni=2/50
+  Ep 180 | loss=0.0244 | lr=6.39e-04 | train_f1=0.9923 | val_f1=0.9538 (th=0.060) | ni=12/50
+  Ep 190 | loss=0.0191 | lr=5.51e-04 | train_f1=0.9753 | val_f1=0.9564 (th=0.185) | ni=5/50
+  Ep 200 | loss=0.0166 | lr=4.67e-04 | train_f1=0.9853 | val_f1=0.9659 (th=0.175) | ni=1/50
+  Ep 210 | loss=0.0230 | lr=3.88e-04 | train_f1=0.9844 | val_f1=0.9675 (th=0.230) | ni=6/50
+  Ep 220 | loss=0.0151 | lr=3.15e-04 | train_f1=0.9904 | val_f1=0.9726 (th=0.085) | ni=0/50
+  Ep 230 | loss=0.0154 | lr=2.49e-04 | train_f1=0.9909 | val_f1=0.9707 (th=0.140) | ni=8/50
+  Ep 240 | loss=0.0158 | lr=1.90e-04 | train_f1=0.9937 | val_f1=0.9758 (th=0.090) | ni=4/50
+  Ep 250 | loss=0.0121 | lr=1.38e-04 | train_f1=0.9900 | val_f1=0.9730 (th=0.135) | ni=14/50
+  Ep 260 | loss=0.0110 | lr=9.58e-05 | train_f1=0.9872 | val_f1=0.9743 (th=0.210) | ni=24/50
+  Ep 270 | loss=0.0106 | lr=6.21e-05 | train_f1=0.9867 | val_f1=0.9723 (th=0.230) | ni=34/50
+  Ep 280 | loss=0.0112 | lr=3.78e-05 | train_f1=0.9839 | val_f1=0.9736 (th=0.275) | ni=44/50
+  Early stopping @ epoch 286. Best epoch 236, val_f1=0.9790
+
+Best epoch: 236  threshold: 0.110
+Val  F1_macro: 0.9790
+Test metrics: {'f1_macro': 0.9802842788686854, 'f1_0': 0.9625668449197861, 'f1_1': 0.9980017128175849, 'prec_0': 0.9278350515463918, 'rec_0': 1.0, 'balanced_acc': 0.9980056980056979, 'acc': 0.9962059620596206}
+Test confusion matrix:
+[[ 270    0]
+ [  21 5244]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.9278    1.0000    0.9626       270
+           1     1.0000    0.9960    0.9980      5265
+
+    accuracy                         0.9962      5535
+   macro avg     0.9639    0.9980    0.9803      5535
+weighted avg     0.9965    0.9962    0.9963      5535
+
+
+Checkpoint saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_agg_improved_v2/agg_dgru_recency_best.pt
+Loss curves saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_agg_improved_v2/recency_training_curves.png
+
+======================================================================
+STEP 2 — Robustness Evaluation (4 models)
+======================================================================
+
+Loading checkpoints...
+  AGG-DGRU (Recency) — from training above
+  STGCN loaded (T=48)
+  GAT loaded
+  DualRNN loaded
+
+Tuning thresholds on val set...
+  AGG-DGRU     th=0.110  F1_macro=0.9803  F1_c0=0.9626
+  STGCN        th=0.495  F1_macro=0.5753  F1_c0=0.2330
+  GAT          th=0.355  F1_macro=0.6573  F1_c0=0.3799
+  DualRNN      th=0.145  F1_macro=1.0000  F1_c0=1.0000
+
+--- missing_data ---
+  AGG-DGRU     level=0.00  F1_macro=0.9803±0.0000
+  STGCN        level=0.00  F1_macro=0.5753±0.0000
+  GAT          level=0.00  F1_macro=0.6573±0.0000
+  DualRNN      level=0.00  F1_macro=1.0000±0.0000
+  AGG-DGRU     level=0.10  F1_macro=0.9223±0.0040
+  STGCN        level=0.10  F1_macro=0.5826±0.0014
+  GAT          level=0.10  F1_macro=0.6560±0.0064
+  DualRNN      level=0.10  F1_macro=0.7353±0.0041
+  AGG-DGRU     level=0.20  F1_macro=0.8415±0.0107
+  STGCN        level=0.20  F1_macro=0.5818±0.0027
+  GAT          level=0.20  F1_macro=0.6125±0.0066
+  DualRNN      level=0.20  F1_macro=0.6279±0.0101
+  AGG-DGRU     level=0.30  F1_macro=0.7724±0.0138
+  STGCN        level=0.30  F1_macro=0.5864±0.0058
+  GAT          level=0.30  F1_macro=0.5641±0.0146
+  DualRNN      level=0.30  F1_macro=0.5961±0.0060
+  AGG-DGRU     level=0.50  F1_macro=0.6906±0.0076
+  STGCN        level=0.50  F1_macro=0.5809±0.0035
+  GAT          level=0.50  F1_macro=0.5396±0.0115
+  DualRNN      level=0.50  F1_macro=0.5654±0.0111
+
+--- gaussian_noise ---
+  AGG-DGRU     level=0.00  F1_macro=0.9803±0.0000
+  STGCN        level=0.00  F1_macro=0.5753±0.0000
+  GAT          level=0.00  F1_macro=0.6573±0.0000
+  DualRNN      level=0.00  F1_macro=1.0000±0.0000
+  AGG-DGRU     level=0.50  F1_macro=0.9746±0.0026
+  STGCN        level=0.50  F1_macro=0.5791±0.0016
+  GAT          level=0.50  F1_macro=0.6472±0.0078
+  DualRNN      level=0.50  F1_macro=0.5423±0.0060
+  AGG-DGRU     level=1.00  F1_macro=0.9363±0.0094
+  STGCN        level=1.00  F1_macro=0.5812±0.0014
+  GAT          level=1.00  F1_macro=0.6261±0.0035
+  DualRNN      level=1.00  F1_macro=0.5107±0.0049
+  AGG-DGRU     level=2.00  F1_macro=0.8061±0.0025
+  STGCN        level=2.00  F1_macro=0.5674±0.0036
+  GAT          level=2.00  F1_macro=0.5391±0.0124
+  DualRNN      level=2.00  F1_macro=0.5387±0.0049
+  AGG-DGRU     level=3.00  F1_macro=0.7036±0.0045
+  STGCN        level=3.00  F1_macro=0.5454±0.0020
+  GAT          level=3.00  F1_macro=0.5213±0.0045
+  DualRNN      level=3.00  F1_macro=0.5343±0.0079
+
+--- point_outliers ---
+  AGG-DGRU     level=0.00  F1_macro=0.9803±0.0000
+  STGCN        level=0.00  F1_macro=0.5753±0.0000
+  GAT          level=0.00  F1_macro=0.6573±0.0000
+  DualRNN      level=0.00  F1_macro=1.0000±0.0000
+  AGG-DGRU     level=0.05  F1_macro=0.9397±0.0045
+  STGCN        level=0.05  F1_macro=0.5781±0.0018
+  GAT          level=0.05  F1_macro=0.5837±0.0048
+  DualRNN      level=0.05  F1_macro=0.5737±0.0106
+  AGG-DGRU     level=0.10  F1_macro=0.9034±0.0092
+  STGCN        level=0.10  F1_macro=0.5771±0.0020
+  GAT          level=0.10  F1_macro=0.5573±0.0034
+  DualRNN      level=0.10  F1_macro=0.5124±0.0059
+  AGG-DGRU     level=0.20  F1_macro=0.8338±0.0089
+  STGCN        level=0.20  F1_macro=0.5782±0.0013
+  GAT          level=0.20  F1_macro=0.5252±0.0061
+  DualRNN      level=0.20  F1_macro=0.5015±0.0037
+  AGG-DGRU     level=0.30  F1_macro=0.7738±0.0154
+  STGCN        level=0.30  F1_macro=0.5781±0.0048
+  GAT          level=0.30  F1_macro=0.5092±0.0124
+  DualRNN      level=0.30  F1_macro=0.5069±0.0068
+
+Robustness results saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/robustness_all_models_recency.csv
+Robustness plot saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/robustness_all_models_recency.png
+
+All done.
+=== Job finished: Wed Jun  3 11:08:05 AM UTC 2026 ===

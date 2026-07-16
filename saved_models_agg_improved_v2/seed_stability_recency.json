@@ -1,0 +1,1273 @@
+[
+  {
+    "seed": 42,
+    "metrics": {
+      "f1_macro": 0.9802842788686854,
+      "f1_0": 0.9625668449197861,
+      "f1_1": 0.9980017128175849,
+      "prec_0": 0.9278350515463918,
+      "rec_0": 1.0,
+      "balanced_acc": 0.9980056980056979,
+      "acc": 0.9962059620596206
+    },
+    "best_epoch": 236,
+    "best_th": 0.10999999999999999,
+    "fp": [
+      {
+        "grid_id": 26,
+        "month": 10
+      },
+      {
+        "grid_id": 44,
+        "month": 10
+      },
+      {
+        "grid_id": 62,
+        "month": 10
+      },
+      {
+        "grid_id": 77,
+        "month": 10
+      },
+      {
+        "grid_id": 316,
+        "month": 10
+      },
+      {
+        "grid_id": 520,
+        "month": 10
+      },
+      {
+        "grid_id": 1155,
+        "month": 10
+      },
+      {
+        "grid_id": 1176,
+        "month": 10
+      },
+      {
+        "grid_id": 1466,
+        "month": 10
+      },
+      {
+        "grid_id": 26,
+        "month": 11
+      },
+      {
+        "grid_id": 44,
+        "month": 11
+      },
+      {
+        "grid_id": 77,
+        "month": 11
+      },
+      {
+        "grid_id": 316,
+        "month": 11
+      },
+      {
+        "grid_id": 443,
+        "month": 11
+      },
+      {
+        "grid_id": 1651,
+        "month": 11
+      },
+      {
+        "grid_id": 77,
+        "month": 12
+      },
+      {
+        "grid_id": 316,
+        "month": 12
+      },
+      {
+        "grid_id": 325,
+        "month": 12
+      },
+      {
+        "grid_id": 442,
+        "month": 12
+      },
+      {
+        "grid_id": 443,
+        "month": 12
+      },
+      {
+        "grid_id": 1085,
+        "month": 12
+      }
+    ],
+    "fn": [],
+    "confusion_matrix": [
+      [
+        270,
+        0
+      ],
+      [
+        21,
+        5244
+      ]
+    ]
+  },
+  {
+    "seed": 1,
+    "metrics": {
+      "f1_macro": 0.9032623155794459,
+      "f1_0": 0.8171334431630972,
+      "f1_1": 0.9893911879957947,
+      "prec_0": 0.7359050445103857,
+      "rec_0": 0.9185185185185185,
+      "balanced_acc": 0.9508072174738842,
+      "acc": 0.9799457994579945
+    },
+    "best_epoch": 241,
+    "best_th": 0.13999999999999999,
+    "fp": [
+      {
+        "grid_id": 144,
+        "month": 10
+      },
+      {
+        "grid_id": 145,
+        "month": 10
+      },
+      {
+        "grid_id": 198,
+        "month": 10
+      },
+      {
+        "grid_id": 411,
+        "month": 10
+      },
+      {
+        "grid_id": 480,
+        "month": 10
+      },
+      {
+        "grid_id": 534,
+        "month": 10
+      },
+      {
+        "grid_id": 577,
+        "month": 10
+      },
+      {
+        "grid_id": 680,
+        "month": 10
+      },
+      {
+        "grid_id": 919,
+        "month": 10
+      },
+      {
+        "grid_id": 1031,
+        "month": 10
+      },
+      {
+        "grid_id": 1176,
+        "month": 10
+      },
+      {
+        "grid_id": 1343,
+        "month": 10
+      },
+      {
+        "grid_id": 1651,
+        "month": 10
+      },
+      {
+        "grid_id": 1785,
+        "month": 10
+      },
+      {
+        "grid_id": 142,
+        "month": 11
+      },
+      {
+        "grid_id": 144,
+        "month": 11
+      },
+      {
+        "grid_id": 145,
+        "month": 11
+      },
+      {
+        "grid_id": 198,
+        "month": 11
+      },
+      {
+        "grid_id": 567,
+        "month": 11
+      },
+      {
+        "grid_id": 573,
+        "month": 11
+      },
+      {
+        "grid_id": 677,
+        "month": 11
+      },
+      {
+        "grid_id": 680,
+        "month": 11
+      },
+      {
+        "grid_id": 1000,
+        "month": 11
+      },
+      {
+        "grid_id": 1651,
+        "month": 11
+      },
+      {
+        "grid_id": 1706,
+        "month": 11
+      },
+      {
+        "grid_id": 1763,
+        "month": 11
+      },
+      {
+        "grid_id": 1785,
+        "month": 11
+      },
+      {
+        "grid_id": 1840,
+        "month": 11
+      },
+      {
+        "grid_id": 2,
+        "month": 12
+      },
+      {
+        "grid_id": 4,
+        "month": 12
+      },
+      {
+        "grid_id": 54,
+        "month": 12
+      },
+      {
+        "grid_id": 62,
+        "month": 12
+      },
+      {
+        "grid_id": 167,
+        "month": 12
+      },
+      {
+        "grid_id": 222,
+        "month": 12
+      },
+      {
+        "grid_id": 230,
+        "month": 12
+      },
+      {
+        "grid_id": 237,
+        "month": 12
+      },
+      {
+        "grid_id": 262,
+        "month": 12
+      },
+      {
+        "grid_id": 278,
+        "month": 12
+      },
+      {
+        "grid_id": 283,
+        "month": 12
+      },
+      {
+        "grid_id": 285,
+        "month": 12
+      },
+      {
+        "grid_id": 290,
+        "month": 12
+      },
+      {
+        "grid_id": 291,
+        "month": 12
+      },
+      {
+        "grid_id": 339,
+        "month": 12
+      },
+      {
+        "grid_id": 340,
+        "month": 12
+      },
+      {
+        "grid_id": 342,
+        "month": 12
+      },
+      {
+        "grid_id": 345,
+        "month": 12
+      },
+      {
+        "grid_id": 392,
+        "month": 12
+      },
+      {
+        "grid_id": 441,
+        "month": 12
+      },
+      {
+        "grid_id": 442,
+        "month": 12
+      },
+      {
+        "grid_id": 443,
+        "month": 12
+      },
+      {
+        "grid_id": 448,
+        "month": 12
+      },
+      {
+        "grid_id": 498,
+        "month": 12
+      },
+      {
+        "grid_id": 499,
+        "month": 12
+      },
+      {
+        "grid_id": 500,
+        "month": 12
+      },
+      {
+        "grid_id": 501,
+        "month": 12
+      },
+      {
+        "grid_id": 503,
+        "month": 12
+      },
+      {
+        "grid_id": 504,
+        "month": 12
+      },
+      {
+        "grid_id": 509,
+        "month": 12
+      },
+      {
+        "grid_id": 552,
+        "month": 12
+      },
+      {
+        "grid_id": 553,
+        "month": 12
+      },
+      {
+        "grid_id": 558,
+        "month": 12
+      },
+      {
+        "grid_id": 570,
+        "month": 12
+      },
+      {
+        "grid_id": 608,
+        "month": 12
+      },
+      {
+        "grid_id": 662,
+        "month": 12
+      },
+      {
+        "grid_id": 680,
+        "month": 12
+      },
+      {
+        "grid_id": 690,
+        "month": 12
+      },
+      {
+        "grid_id": 694,
+        "month": 12
+      },
+      {
+        "grid_id": 715,
+        "month": 12
+      },
+      {
+        "grid_id": 717,
+        "month": 12
+      },
+      {
+        "grid_id": 772,
+        "month": 12
+      },
+      {
+        "grid_id": 826,
+        "month": 12
+      },
+      {
+        "grid_id": 835,
+        "month": 12
+      },
+      {
+        "grid_id": 883,
+        "month": 12
+      },
+      {
+        "grid_id": 884,
+        "month": 12
+      },
+      {
+        "grid_id": 885,
+        "month": 12
+      },
+      {
+        "grid_id": 892,
+        "month": 12
+      },
+      {
+        "grid_id": 927,
+        "month": 12
+      },
+      {
+        "grid_id": 941,
+        "month": 12
+      },
+      {
+        "grid_id": 943,
+        "month": 12
+      },
+      {
+        "grid_id": 945,
+        "month": 12
+      },
+      {
+        "grid_id": 990,
+        "month": 12
+      },
+      {
+        "grid_id": 998,
+        "month": 12
+      },
+      {
+        "grid_id": 1000,
+        "month": 12
+      },
+      {
+        "grid_id": 1046,
+        "month": 12
+      },
+      {
+        "grid_id": 1141,
+        "month": 12
+      },
+      {
+        "grid_id": 1155,
+        "month": 12
+      },
+      {
+        "grid_id": 1211,
+        "month": 12
+      },
+      {
+        "grid_id": 1213,
+        "month": 12
+      },
+      {
+        "grid_id": 1651,
+        "month": 12
+      }
+    ],
+    "fn": [
+      {
+        "grid_id": 5,
+        "month": 10
+      },
+      {
+        "grid_id": 186,
+        "month": 10
+      },
+      {
+        "grid_id": 378,
+        "month": 10
+      },
+      {
+        "grid_id": 404,
+        "month": 10
+      },
+      {
+        "grid_id": 435,
+        "month": 10
+      },
+      {
+        "grid_id": 510,
+        "month": 10
+      },
+      {
+        "grid_id": 569,
+        "month": 10
+      },
+      {
+        "grid_id": 607,
+        "month": 10
+      },
+      {
+        "grid_id": 651,
+        "month": 10
+      },
+      {
+        "grid_id": 679,
+        "month": 10
+      },
+      {
+        "grid_id": 726,
+        "month": 10
+      },
+      {
+        "grid_id": 994,
+        "month": 10
+      },
+      {
+        "grid_id": 995,
+        "month": 10
+      },
+      {
+        "grid_id": 186,
+        "month": 11
+      },
+      {
+        "grid_id": 404,
+        "month": 11
+      },
+      {
+        "grid_id": 435,
+        "month": 11
+      },
+      {
+        "grid_id": 510,
+        "month": 11
+      },
+      {
+        "grid_id": 607,
+        "month": 11
+      },
+      {
+        "grid_id": 679,
+        "month": 11
+      },
+      {
+        "grid_id": 994,
+        "month": 11
+      },
+      {
+        "grid_id": 995,
+        "month": 11
+      },
+      {
+        "grid_id": 435,
+        "month": 12
+      }
+    ],
+    "confusion_matrix": [
+      [
+        248,
+        22
+      ],
+      [
+        89,
+        5176
+      ]
+    ]
+  },
+  {
+    "seed": 7,
+    "metrics": {
+      "f1_macro": 0.923402432652466,
+      "f1_0": 0.8546099290780141,
+      "f1_1": 0.9921949362269179,
+      "prec_0": 0.8197278911564626,
+      "rec_0": 0.8925925925925926,
+      "balanced_acc": 0.9412630579297245,
+      "acc": 0.9851851851851852
+    },
+    "best_epoch": 179,
+    "best_th": 0.19999999999999996,
+    "fp": [
+      {
+        "grid_id": 22,
+        "month": 10
+      },
+      {
+        "grid_id": 76,
+        "month": 10
+      },
+      {
+        "grid_id": 558,
+        "month": 10
+      },
+      {
+        "grid_id": 567,
+        "month": 10
+      },
+      {
+        "grid_id": 570,
+        "month": 10
+      },
+      {
+        "grid_id": 611,
+        "month": 10
+      },
+      {
+        "grid_id": 613,
+        "month": 10
+      },
+      {
+        "grid_id": 701,
+        "month": 10
+      },
+      {
+        "grid_id": 837,
+        "month": 10
+      },
+      {
+        "grid_id": 970,
+        "month": 10
+      },
+      {
+        "grid_id": 1000,
+        "month": 10
+      },
+      {
+        "grid_id": 1343,
+        "month": 10
+      },
+      {
+        "grid_id": 1539,
+        "month": 10
+      },
+      {
+        "grid_id": 1594,
+        "month": 10
+      },
+      {
+        "grid_id": 1595,
+        "month": 10
+      },
+      {
+        "grid_id": 1651,
+        "month": 10
+      },
+      {
+        "grid_id": 21,
+        "month": 11
+      },
+      {
+        "grid_id": 22,
+        "month": 11
+      },
+      {
+        "grid_id": 33,
+        "month": 11
+      },
+      {
+        "grid_id": 40,
+        "month": 11
+      },
+      {
+        "grid_id": 76,
+        "month": 11
+      },
+      {
+        "grid_id": 403,
+        "month": 11
+      },
+      {
+        "grid_id": 558,
+        "month": 11
+      },
+      {
+        "grid_id": 567,
+        "month": 11
+      },
+      {
+        "grid_id": 570,
+        "month": 11
+      },
+      {
+        "grid_id": 611,
+        "month": 11
+      },
+      {
+        "grid_id": 701,
+        "month": 11
+      },
+      {
+        "grid_id": 837,
+        "month": 11
+      },
+      {
+        "grid_id": 970,
+        "month": 11
+      },
+      {
+        "grid_id": 1000,
+        "month": 11
+      },
+      {
+        "grid_id": 1343,
+        "month": 11
+      },
+      {
+        "grid_id": 1539,
+        "month": 11
+      },
+      {
+        "grid_id": 1594,
+        "month": 11
+      },
+      {
+        "grid_id": 1595,
+        "month": 11
+      },
+      {
+        "grid_id": 1602,
+        "month": 11
+      },
+      {
+        "grid_id": 1651,
+        "month": 11
+      },
+      {
+        "grid_id": 22,
+        "month": 12
+      },
+      {
+        "grid_id": 33,
+        "month": 12
+      },
+      {
+        "grid_id": 34,
+        "month": 12
+      },
+      {
+        "grid_id": 144,
+        "month": 12
+      },
+      {
+        "grid_id": 316,
+        "month": 12
+      },
+      {
+        "grid_id": 509,
+        "month": 12
+      },
+      {
+        "grid_id": 570,
+        "month": 12
+      },
+      {
+        "grid_id": 671,
+        "month": 12
+      },
+      {
+        "grid_id": 970,
+        "month": 12
+      },
+      {
+        "grid_id": 1343,
+        "month": 12
+      },
+      {
+        "grid_id": 1539,
+        "month": 12
+      },
+      {
+        "grid_id": 1594,
+        "month": 12
+      },
+      {
+        "grid_id": 1595,
+        "month": 12
+      },
+      {
+        "grid_id": 1651,
+        "month": 12
+      },
+      {
+        "grid_id": 1682,
+        "month": 12
+      },
+      {
+        "grid_id": 1705,
+        "month": 12
+      },
+      {
+        "grid_id": 1706,
+        "month": 12
+      }
+    ],
+    "fn": [
+      {
+        "grid_id": 186,
+        "month": 10
+      },
+      {
+        "grid_id": 261,
+        "month": 10
+      },
+      {
+        "grid_id": 410,
+        "month": 10
+      },
+      {
+        "grid_id": 435,
+        "month": 10
+      },
+      {
+        "grid_id": 510,
+        "month": 10
+      },
+      {
+        "grid_id": 569,
+        "month": 10
+      },
+      {
+        "grid_id": 571,
+        "month": 10
+      },
+      {
+        "grid_id": 607,
+        "month": 10
+      },
+      {
+        "grid_id": 678,
+        "month": 10
+      },
+      {
+        "grid_id": 679,
+        "month": 10
+      },
+      {
+        "grid_id": 1063,
+        "month": 10
+      },
+      {
+        "grid_id": 1121,
+        "month": 10
+      },
+      {
+        "grid_id": 1671,
+        "month": 10
+      },
+      {
+        "grid_id": 186,
+        "month": 11
+      },
+      {
+        "grid_id": 410,
+        "month": 11
+      },
+      {
+        "grid_id": 435,
+        "month": 11
+      },
+      {
+        "grid_id": 502,
+        "month": 11
+      },
+      {
+        "grid_id": 510,
+        "month": 11
+      },
+      {
+        "grid_id": 571,
+        "month": 11
+      },
+      {
+        "grid_id": 607,
+        "month": 11
+      },
+      {
+        "grid_id": 678,
+        "month": 11
+      },
+      {
+        "grid_id": 734,
+        "month": 11
+      },
+      {
+        "grid_id": 1121,
+        "month": 11
+      },
+      {
+        "grid_id": 1156,
+        "month": 11
+      },
+      {
+        "grid_id": 435,
+        "month": 12
+      },
+      {
+        "grid_id": 502,
+        "month": 12
+      },
+      {
+        "grid_id": 607,
+        "month": 12
+      },
+      {
+        "grid_id": 994,
+        "month": 12
+      },
+      {
+        "grid_id": 1156,
+        "month": 12
+      }
+    ],
+    "confusion_matrix": [
+      [
+        241,
+        29
+      ],
+      [
+        53,
+        5212
+      ]
+    ]
+  },
+  {
+    "seed": 123,
+    "metrics": {
+      "f1_macro": 0.9621265513744606,
+      "f1_0": 0.9280575539568345,
+      "f1_1": 0.9961955487920867,
+      "prec_0": 0.9020979020979021,
+      "rec_0": 0.9555555555555556,
+      "balanced_acc": 0.9751187084520418,
+      "acc": 0.992773261065944
+    },
+    "best_epoch": 170,
+    "best_th": 0.07,
+    "fp": [
+      {
+        "grid_id": 436,
+        "month": 10
+      },
+      {
+        "grid_id": 519,
+        "month": 10
+      },
+      {
+        "grid_id": 558,
+        "month": 10
+      },
+      {
+        "grid_id": 570,
+        "month": 10
+      },
+      {
+        "grid_id": 650,
+        "month": 10
+      },
+      {
+        "grid_id": 1064,
+        "month": 10
+      },
+      {
+        "grid_id": 1306,
+        "month": 10
+      },
+      {
+        "grid_id": 1343,
+        "month": 10
+      },
+      {
+        "grid_id": 1464,
+        "month": 10
+      },
+      {
+        "grid_id": 436,
+        "month": 11
+      },
+      {
+        "grid_id": 558,
+        "month": 11
+      },
+      {
+        "grid_id": 570,
+        "month": 11
+      },
+      {
+        "grid_id": 1064,
+        "month": 11
+      },
+      {
+        "grid_id": 1343,
+        "month": 11
+      },
+      {
+        "grid_id": 1918,
+        "month": 11
+      },
+      {
+        "grid_id": 316,
+        "month": 12
+      },
+      {
+        "grid_id": 366,
+        "month": 12
+      },
+      {
+        "grid_id": 437,
+        "month": 12
+      },
+      {
+        "grid_id": 456,
+        "month": 12
+      },
+      {
+        "grid_id": 558,
+        "month": 12
+      },
+      {
+        "grid_id": 608,
+        "month": 12
+      },
+      {
+        "grid_id": 610,
+        "month": 12
+      },
+      {
+        "grid_id": 663,
+        "month": 12
+      },
+      {
+        "grid_id": 664,
+        "month": 12
+      },
+      {
+        "grid_id": 671,
+        "month": 12
+      },
+      {
+        "grid_id": 717,
+        "month": 12
+      },
+      {
+        "grid_id": 1343,
+        "month": 12
+      },
+      {
+        "grid_id": 1918,
+        "month": 12
+      }
+    ],
+    "fn": [
+      {
+        "grid_id": 5,
+        "month": 10
+      },
+      {
+        "grid_id": 186,
+        "month": 10
+      },
+      {
+        "grid_id": 435,
+        "month": 10
+      },
+      {
+        "grid_id": 607,
+        "month": 10
+      },
+      {
+        "grid_id": 1055,
+        "month": 10
+      },
+      {
+        "grid_id": 1156,
+        "month": 10
+      },
+      {
+        "grid_id": 1399,
+        "month": 10
+      },
+      {
+        "grid_id": 5,
+        "month": 11
+      },
+      {
+        "grid_id": 186,
+        "month": 11
+      },
+      {
+        "grid_id": 607,
+        "month": 11
+      },
+      {
+        "grid_id": 5,
+        "month": 12
+      },
+      {
+        "grid_id": 186,
+        "month": 12
+      }
+    ],
+    "confusion_matrix": [
+      [
+        258,
+        12
+      ],
+      [
+        28,
+        5237
+      ]
+    ]
+  },
+  {
+    "seed": 2026,
+    "metrics": {
+      "f1_macro": 0.972210146451827,
+      "f1_0": 0.9471766848816029,
+      "f1_1": 0.9972436080220511,
+      "prec_0": 0.931899641577061,
+      "rec_0": 0.9629629629629629,
+      "balanced_acc": 0.9796771130104462,
+      "acc": 0.9947606142728094
+    },
+    "best_epoch": 208,
+    "best_th": 0.095,
+    "fp": [
+      {
+        "grid_id": 613,
+        "month": 10
+      },
+      {
+        "grid_id": 671,
+        "month": 10
+      },
+      {
+        "grid_id": 681,
+        "month": 10
+      },
+      {
+        "grid_id": 976,
+        "month": 10
+      },
+      {
+        "grid_id": 1031,
+        "month": 10
+      },
+      {
+        "grid_id": 1651,
+        "month": 10
+      },
+      {
+        "grid_id": 1810,
+        "month": 10
+      },
+      {
+        "grid_id": 671,
+        "month": 11
+      },
+      {
+        "grid_id": 681,
+        "month": 11
+      },
+      {
+        "grid_id": 717,
+        "month": 11
+      },
+      {
+        "grid_id": 1810,
+        "month": 11
+      },
+      {
+        "grid_id": 4,
+        "month": 12
+      },
+      {
+        "grid_id": 316,
+        "month": 12
+      },
+      {
+        "grid_id": 570,
+        "month": 12
+      },
+      {
+        "grid_id": 671,
+        "month": 12
+      },
+      {
+        "grid_id": 681,
+        "month": 12
+      },
+      {
+        "grid_id": 736,
+        "month": 12
+      },
+      {
+        "grid_id": 1651,
+        "month": 12
+      },
+      {
+        "grid_id": 1810,
+        "month": 12
+      }
+    ],
+    "fn": [
+      {
+        "grid_id": 5,
+        "month": 10
+      },
+      {
+        "grid_id": 404,
+        "month": 10
+      },
+      {
+        "grid_id": 510,
+        "month": 10
+      },
+      {
+        "grid_id": 678,
+        "month": 10
+      },
+      {
+        "grid_id": 679,
+        "month": 10
+      },
+      {
+        "grid_id": 5,
+        "month": 11
+      },
+      {
+        "grid_id": 510,
+        "month": 11
+      },
+      {
+        "grid_id": 678,
+        "month": 11
+      },
+      {
+        "grid_id": 435,
+        "month": 12
+      },
+      {
+        "grid_id": 510,
+        "month": 12
+      }
+    ],
+    "confusion_matrix": [
+      [
+        260,
+        10
+      ],
+      [
+        19,
+        5246
+      ]
+    ]
+  }
+]

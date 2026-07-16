@@ -1,0 +1,36 @@
+=== Job started: Tue Jun  2 08:30:51 PM UTC 2026  Node: nid010714 ===
+cuda: True NVIDIA GH200 120GB
+Device: cuda
+
+======================================================================
+Grid-Split: AGG-DGRU (Recency-biased attn)
+======================================================================
+Grid split — train:1107(54c0)  val:369(18c0)  test:369(18c0)
+  [Recency] Ep 001 | val_f1=0.5848 (th=0.200) | ni=0/50
+  [Recency] Ep 050 | val_f1=0.5751 (th=0.110) | ni=30/50
+  Early stop @70. Best=0.6481
+
+  [Recency] Test → F1=0.5148  F1_c0=0.0661  Prec_c0=0.0940  Rec_c0=0.0509  Bal=0.5129
+  Confusion:
+  [[  11  205]
+ [ 106 4106]]
+
+Saved: /home/b5by/zhirong.b5by/work/willey revise/grid_split_results/grid_split_final.csv
+
+===============================================================================================
+GRID-SPLIT FINAL COMPARISON
+(test grids: 18 non-congested + ~367 congested — never seen during training)
+===============================================================================================
+Model                       F1_macro   F1_c0   Prec_c0   Rec_c0   F1_c1   Bal_Acc
+-----------------------------------------------------------------------------------------------
+STGCN                         0.5452  0.1287    0.1529   0.1111  0.9617    0.5398
+GAT                           0.5301  0.1670    0.1063   0.3889  0.8932    0.6106
+DualRNN                       0.5403  0.1215    0.1341   0.1111  0.9590    0.5372
+AGG-DGRU (original)           0.4972  0.0311    0.0472   0.0231  0.9634    0.4996
+AGG-DGRU (Recency attn)       0.5148  0.0661    0.0940   0.0509  0.9635    0.5129 ← best
+===============================================================================================
+c0 = non-congested zones (class 0, 18 test grids × 12 months = 216 samples)
+Plot saved: /home/b5by/zhirong.b5by/work/willey revise/grid_split_results/grid_split_final.png
+
+Done.
+=== Job finished: Tue Jun  2 08:31:46 PM UTC 2026 ===

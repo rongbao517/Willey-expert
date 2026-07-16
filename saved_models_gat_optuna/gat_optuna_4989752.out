@@ -1,0 +1,24 @@
+=== Job started: Tue Jun  2 12:47:59 PM UTC 2026 ===
+Node: nid011034  GPU: 0
+torch=2.6.0+cu126  pyg=2.7.0  optuna=4.8.0
+CUDA=True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+N_TRIALS=40, TRIAL_MAX_EPOCHS=100, FINAL_MAX_EPOCHS=350
+
+Building GAT data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Features: 117  Edges: 222582
+Train=11070  Val=5535  Test=5535
+Label dist (train): [540, 10530]
+
+Starting Optuna: 40 trials × up to 100 epochs each
+Optuna finished in 9.8 min
+
+Best trial #22
+Best val f1_macro: 0.7627
+Best params: {'heads': 8, 'hidden_channels': 64, 'num_layers': 3, 'dropout': 0.14142184366949975, 'lr': 0.004988656801192917, 'weight_decay': 5.080510203649947e-06, 'focal_gamma': 0.48119784815030253}
+All trials saved.
+
+============================================================
+Final training with best params (up to 350 epochs)...

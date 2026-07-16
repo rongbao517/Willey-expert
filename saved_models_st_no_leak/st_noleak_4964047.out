@@ -1,0 +1,102 @@
+Python preflight OK
+torch: 2.6.0+cu126
+CUDA available: True
+CUDA device: NVIDIA GH200 120GB
+Device: cuda
+CUDA device: NVIDIA GH200 120GB
+Save dir: /home/b5by/zhirong.b5by/work/willey revise/saved_models_st_no_leak
+Leakage diagnostic: constant binary-label grids: 1845 / 1845
+Grid split sizes -> train: 1107 val: 369 test: 369
+Grid overlap train/val/test: 0 0 0
+Row split sizes -> train: 13284 val: 4428 test: 4428
+Label counts train/val/test: [648, 12636] [216, 4212] [216, 4212]
+train panel X_dyn=(12, 1107, 48, 2) X_static=(12, 1107, 13) neighbor_index=(1107, 14)
+val panel X_dyn=(12, 369, 48, 2) X_static=(12, 369, 13) neighbor_index=(369, 15)
+test panel X_dyn=(12, 369, 48, 2) X_static=(12, 369, 13) neighbor_index=(369, 14)
+STTransformerNoLeakBinaryClassifier(
+  (dynamic_proj): Linear(in_features=2, out_features=64, bias=True)
+  (static_proj): Linear(in_features=13, out_features=64, bias=True)
+  (input_norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+  (temporal_encoder): TransformerEncoder(
+    (layers): ModuleList(
+      (0): TransformerEncoderLayer(
+        (self_attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=64, out_features=64, bias=True)
+        )
+        (linear1): Linear(in_features=64, out_features=128, bias=True)
+        (dropout): Dropout(p=0.2, inplace=False)
+        (linear2): Linear(in_features=128, out_features=64, bias=True)
+        (norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (dropout2): Dropout(p=0.2, inplace=False)
+      )
+    )
+  )
+  (spatial_blocks): ModuleList(
+    (0-1): 2 x LocalSpatialTransformerBlock(
+      (norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (attn): LocalSpatialAttention(
+        (q_proj): Linear(in_features=64, out_features=64, bias=True)
+        (k_proj): Linear(in_features=64, out_features=64, bias=True)
+        (v_proj): Linear(in_features=64, out_features=64, bias=True)
+        (out_proj): Linear(in_features=64, out_features=64, bias=True)
+        (dropout): Dropout(p=0.2, inplace=False)
+      )
+      (dropout1): Dropout(p=0.2, inplace=False)
+      (norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (ffn): Sequential(
+        (0): Linear(in_features=64, out_features=128, bias=True)
+        (1): GELU(approximate='none')
+        (2): Dropout(p=0.2, inplace=False)
+        (3): Linear(in_features=128, out_features=64, bias=True)
+      )
+      (dropout2): Dropout(p=0.2, inplace=False)
+    )
+  )
+  (classifier): Sequential(
+    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+    (1): Linear(in_features=64, out_features=64, bias=True)
+    (2): GELU(approximate='none')
+    (3): Dropout(p=0.2, inplace=False)
+    (4): Linear(in_features=64, out_features=2, bias=True)
+  )
+)
+Epoch 001 | loss=0.7271 | train_macro_f1=0.4580 | val_macro_f1=0.4703 | val_acc=0.6258
+Epoch 010 | loss=0.5799 | train_macro_f1=0.5349 | val_macro_f1=0.5470 | val_acc=0.7489
+Epoch 020 | loss=0.5567 | train_macro_f1=0.5435 | val_macro_f1=0.5461 | val_acc=0.7577
+Epoch 030 | loss=0.5100 | train_macro_f1=0.5534 | val_macro_f1=0.5672 | val_acc=0.7832
+Epoch 040 | loss=0.4402 | train_macro_f1=0.5688 | val_macro_f1=0.5758 | val_acc=0.8071
+Epoch 050 | loss=0.3661 | train_macro_f1=0.6245 | val_macro_f1=0.5712 | val_acc=0.8342
+Epoch 060 | loss=0.2943 | train_macro_f1=0.6629 | val_macro_f1=0.5735 | val_acc=0.8616
+Epoch 070 | loss=0.2487 | train_macro_f1=0.6523 | val_macro_f1=0.5805 | val_acc=0.8494
+Epoch 080 | loss=0.2049 | train_macro_f1=0.7007 | val_macro_f1=0.5786 | val_acc=0.8722
+Epoch 090 | loss=0.1695 | train_macro_f1=0.7205 | val_macro_f1=0.5751 | val_acc=0.8821
+Epoch 100 | loss=0.1438 | train_macro_f1=0.7969 | val_macro_f1=0.5890 | val_acc=0.9054
+Epoch 110 | loss=0.1500 | train_macro_f1=0.7826 | val_macro_f1=0.5873 | val_acc=0.8936
+Epoch 120 | loss=0.1180 | train_macro_f1=0.8166 | val_macro_f1=0.6080 | val_acc=0.9155
+Epoch 130 | loss=0.0982 | train_macro_f1=0.8403 | val_macro_f1=0.5863 | val_acc=0.9167
+Epoch 140 | loss=0.1003 | train_macro_f1=0.8625 | val_macro_f1=0.5676 | val_acc=0.9140
+Epoch 150 | loss=0.0827 | train_macro_f1=0.8543 | val_macro_f1=0.5607 | val_acc=0.9076
+Epoch 160 | loss=0.0778 | train_macro_f1=0.8644 | val_macro_f1=0.5543 | val_acc=0.9063
+Early stopping at epoch 161. Best epoch: 121, best val f1_macro: 0.6279
+Best epoch: 121
+Best validation score: 0.6279274484933118
+Validation metrics: {'acc': 0.9193766937669376, 'balanced_acc': 0.6501661918328585, 'f1_0': 0.29862475442043224, 'f1_pos': 0.9572301425661914, 'f1_macro': 0.6279274484933118}
+Test metrics: {'acc': 0.8814363143631436, 'balanced_acc': 0.6192426400759734, 'f1_0': 0.2128935532233883, 'f1_pos': 0.9358896080107462, 'f1_macro': 0.5743915806170672}
+Test confusion matrix:
+[[  71  145]
+ [ 380 3832]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.1574    0.3287    0.2129       216
+           1     0.9635    0.9098    0.9359      4212
+
+    accuracy                         0.8814      4428
+   macro avg     0.5605    0.6192    0.5744      4428
+weighted avg     0.9242    0.8814    0.9006      4428
+
+Checkpoint saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_st_no_leak/best_st_transformer_no_leak_grid_split.pt
+History saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_st_no_leak/st_transformer_no_leak_training_history.csv

@@ -1,0 +1,11 @@
+Using device: cpu
+Save path: /home/b5by/zhirong.b5by/work/willey revise/uam_demand_model/save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260630223750
+Arguments: Namespace(dataname='shanghai_uam_od', timestep_in=48, timestep_out=1, n_node=30, channel=1, batchsize=4, lr=0.001, epoch=3, patience=6, optimizer='Adam', loss='MSE', trainratio=0.896551724137931, trainvalsplit=0.11538461538461539, flowpath='shanghai_od_30min_1channel.npz', adjpath='shanghai_adj_matrix_30.csv', corridor_mask='', restricted_mask='', gpu=0, num_blocks=1, num_heads=8, head_dim=8, dropout=0.1, seed=100, allow_self_loop=False, allow_negative_output=False, no_context_standardize=False, disable_context_graph=False, disable_context_message=False, disable_context_decoder=False, disable_context_film=False, init_checkpoint='save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260630215914/ShanghaiUAM_1.pt', epoch_offset=1)
+data.shape (1, 1392, 30, 30)
+context_standardized True
+TRAIN XS.shape YS.shape (1200, 30, 30, 1, 48) (1200, 30, 30, 1)
+TEST XS.shape YS.shape (144, 30, 30, 1, 48) (144, 30, 30, 1)
+tr/val/test sample counts: 1061/139/144
+resumed from save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260630215914/ShanghaiUAM_1.pt, val loss = 0.0284817516
+pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260630223750 training started Tue Jun 30 22:39:01 2026
+epoch 1 time used: 1290 seconds train loss: 0.0282930504 validation loss: 0.0283353293

@@ -1,0 +1,99 @@
+==========================================
+5-Model Profiling Job (v2 - Optimized)
+==========================================
+torch: 2.6.0+cu126
+CUDA available: True
+GPU: NVIDIA GH200 120GB
+GPU Memory: 95.0GB
+==========================================
+Starting profiling...
+==========================================
+Device: cuda
+Output: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results
+======================================================================
+
+[1] Loading data...
+  X_dyn: torch.Size([12, 256, 48, 2])
+  X_static: torch.Size([12, 256, 5])
+
+[2] Initializing models...
+  STTransformer... ✓
+  AGG-DGRU... ✓
+  SGD-LSTM... ✓
+  STGCN-250... ✓
+  GAT-250... ✓
+
+[3] Counting parameters...
+  STTransformer  :     9330 params    0.04 MB
+  AGG-DGRU       :     6242 params    0.02 MB
+  SGD-LSTM       :    13570 params    0.05 MB
+  STGCN-250      :     7282 params    0.03 MB
+  GAT-250        :     4422 params    0.02 MB
+
+[4] Profiling inference...
+
+  STTransformer:
+    N= 50  time=   3.87± 0.04ms  mem=     83MB  thrpt=   12921/s
+    N=100  time=   4.86± 0.31ms  mem=    134MB  thrpt=   20586/s
+    N=200  time=   5.08± 0.08ms  mem=    233MB  thrpt=   39354/s
+    N=300  time=   5.70± 0.55ms  mem=    335MB  thrpt=   52628/s
+    N=500  time=   6.68± 0.18ms  mem=    536MB  thrpt=   74888/s
+
+  AGG-DGRU:
+    N= 50  time=   6.39± 0.16ms  mem=   1341MB  thrpt=    7830/s
+    N=100  time=  10.34± 1.07ms  mem=   2638MB  thrpt=    9669/s
+    N=200  time=  16.07± 0.05ms  mem=   5235MB  thrpt=   12444/s
+    N=300  time=  22.51± 0.17ms  mem=   7833MB  thrpt=   13328/s
+    N=500  time=  35.38± 0.72ms  mem=  13028MB  thrpt=   14131/s
+
+  SGD-LSTM:
+    N= 50  time=   7.53± 1.12ms  mem=   1724MB  thrpt=    6636/s
+    N=100  time=  15.63± 4.27ms  mem=   3403MB  thrpt=    6397/s
+    N=200  time=  35.20± 2.29ms  mem=   6767MB  thrpt=    5681/s
+    N=300  time=  47.86± 1.44ms  mem=  10130MB  thrpt=    6269/s
+    N=500  time=  76.57± 3.56ms  mem=  16857MB  thrpt=    6530/s
+
+  STGCN-250:
+    N= 50  time=   1.34± 1.28ms  mem=     43MB  thrpt=   37194/s
+    N=100  time=   2.44± 0.65ms  mem=     55MB  thrpt=   40991/s
+    N=200  time=   1.35± 0.22ms  mem=     77MB  thrpt=  148318/s
+    N=300  time=   1.72± 0.50ms  mem=    100MB  thrpt=  174406/s
+    N=500  time=   2.39± 0.09ms  mem=    145MB  thrpt=  209600/s
+
+  GAT-250:
+    N= 50  time=   3.65± 0.64ms  mem=     41MB  thrpt=   13706/s
+    N=100  time=   1.23± 0.06ms  mem=     45MB  thrpt=   81484/s
+    N=200  time=   3.29± 0.04ms  mem=     54MB  thrpt=   60754/s
+    N=300  time=   3.27± 0.04ms  mem=     62MB  thrpt=   91645/s
+    N=500  time=   5.94± 2.07ms  mem=     78MB  thrpt=   84158/s
+
+[5] Aggregating results...
+  Saved: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_5way.csv
+
+[6] Generating comparison table...
+====================================================================================================
+5-MODEL INFERENCE COMPARISON
+====================================================================================================
+Model             Parameters       Size     Avg Time   Avg Memory   Throughput
+----------------------------------------------------------------------------------------------------
+STTransformer          9,330      0.04MB        5.24ms         264MB       40075/s
+AGG-DGRU               6,242      0.02MB       18.14ms        6015MB       11480/s
+SGD-LSTM              13,570      0.05MB       36.56ms        7776MB        6302/s
+STGCN-250              7,282      0.03MB        1.85ms          84MB      122102/s
+GAT-250                4,422      0.02MB        3.48ms          56MB       66349/s
+====================================================================================================
+  Saved: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_5way_table.txt
+
+[7] Creating visualization...
+  Saved: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_5way.png
+
+======================================================================
+✓ Profiling complete!
+  Results: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results
+  CSV:     /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_5way.csv
+  Table:   /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_5way_table.txt
+  PNG:     /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_5way.png
+======================================================================
+==========================================
+Profiling complete!
+==========================================

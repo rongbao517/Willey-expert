@@ -1,0 +1,70 @@
+Empirical base pool: N_REAL=1676
+Stage-1 N_LIST=[1000, 10000, 100000, 1000000, 5000000], retained M=1000
+Stage-2 M_LIST=[500, 1000, 2000, 5000, 10000], P_LIST=[80, 160, 320, 640, 1280], G_LIST=[20, 40, 80, 160]
+[Stage1] N=    1000, seed=0, runtime=0.0001s
+[Stage1] N=    1000, seed=1, runtime=0.0001s
+[Stage1] N=    1000, seed=2, runtime=0.0001s
+[Stage1] N=   10000, seed=0, runtime=0.0003s
+[Stage1] N=   10000, seed=1, runtime=0.0003s
+[Stage1] N=   10000, seed=2, runtime=0.0003s
+[Stage1] N=  100000, seed=0, runtime=0.0017s
+[Stage1] N=  100000, seed=1, runtime=0.0018s
+[Stage1] N=  100000, seed=2, runtime=0.0015s
+[Stage1] N= 1000000, seed=0, runtime=0.0135s
+[Stage1] N= 1000000, seed=1, runtime=0.0167s
+[Stage1] N= 1000000, seed=2, runtime=0.0175s
+[Stage1] N= 5000000, seed=0, runtime=0.0989s
+[Stage1] N= 5000000, seed=1, runtime=0.1043s
+[Stage1] N= 5000000, seed=2, runtime=0.0928s
+[Stage2-M] M=  500, runtime/gen=0.0082s
+[Stage2-M] M=  500, runtime/gen=0.0079s
+[Stage2-M] M=  500, runtime/gen=0.0079s
+[Stage2-M] M= 1000, runtime/gen=0.0116s
+[Stage2-M] M= 1000, runtime/gen=0.0110s
+[Stage2-M] M= 1000, runtime/gen=0.0110s
+[Stage2-M] M= 2000, runtime/gen=0.0173s
+[Stage2-M] M= 2000, runtime/gen=0.0173s
+[Stage2-M] M= 2000, runtime/gen=0.0174s
+[Stage2-M] M= 5000, runtime/gen=0.0408s
+[Stage2-M] M= 5000, runtime/gen=0.0402s
+[Stage2-M] M= 5000, runtime/gen=0.0401s
+[Stage2-M] M=10000, runtime/gen=0.0783s
+[Stage2-M] M=10000, runtime/gen=0.0795s
+[Stage2-M] M=10000, runtime/gen=0.0779s
+[Stage2-P] P=   80, runtime/gen=0.0057s
+[Stage2-P] P=   80, runtime/gen=0.0057s
+[Stage2-P] P=   80, runtime/gen=0.0057s
+[Stage2-P] P=  160, runtime/gen=0.0109s
+[Stage2-P] P=  160, runtime/gen=0.0110s
+[Stage2-P] P=  160, runtime/gen=0.0110s
+[Stage2-P] P=  320, runtime/gen=0.0219s
+[Stage2-P] P=  320, runtime/gen=0.0227s
+[Stage2-P] P=  320, runtime/gen=0.0222s
+[Stage2-P] P=  640, runtime/gen=0.0469s
+[Stage2-P] P=  640, runtime/gen=0.0482s
+[Stage2-P] P=  640, runtime/gen=0.0490s
+[Stage2-P] P= 1280, runtime/gen=0.1097s
+[Stage2-P] P= 1280, runtime/gen=0.1104s
+[Stage2-P] P= 1280, runtime/gen=0.1120s
+[Stage2-G] G=   20, runtime=0.2195s
+[Stage2-G] G=   20, runtime=0.2405s
+[Stage2-G] G=   20, runtime=0.2201s
+[Stage2-G] G=   40, runtime=0.4372s
+[Stage2-G] G=   40, runtime=0.4385s
+[Stage2-G] G=   40, runtime=0.4395s
+[Stage2-G] G=   80, runtime=0.8729s
+[Stage2-G] G=   80, runtime=0.8976s
+[Stage2-G] G=   80, runtime=0.8791s
+[Stage2-G] G=  160, runtime=1.7446s
+[Stage2-G] G=  160, runtime=1.7715s
+[Stage2-G] G=  160, runtime=1.7646s
+[Components] P=   80 done
+[Components] P=  160 done
+[Components] P=  320 done
+[Components] P=  640 done
+[Components] P= 1280 done
+Backed up nsga_complexity_combined.png to nsga_complexity_combined_before_stagewise.png
+Backed up nsga_complexity_combined.svg to nsga_complexity_combined_before_stagewise.svg
+Saved final figure:
+/home/b5by/zhirong.b5by/work/willey revise/nsga_complexity/nsga_complexity_combined.png
+/home/b5by/zhirong.b5by/work/willey revise/nsga_complexity/nsga_complexity_combined.svg

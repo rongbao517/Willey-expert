@@ -1,0 +1,18 @@
+=== Job started: Tue Jun  2 11:15:10 AM UTC 2026 ===
+Node: nid010082  GPU: 0
+Device: cuda
+AGG-DGRU  checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_optuna/agg_dgru_trialbest_val_f1_macro_0.9892.pt
+DualRNN   checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_val_f1_macro_1.0000.pt
+
+Loading data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Train=11070, Val=5535, Test=5535
+
+--- Loading DualRNN ---
+DualRNN params: 524,930
+DualRNN config: {'rnn_type': 'gru', 'hidden_size': 96, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.2, 'mlp_hidden': 192, 'lr': 0.0008, 'weight_decay': 0.0001, 'batch_size': 128, 'fixed_len': 48}
+
+--- Building panel tensors for AGG-DGRU ---
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+
+--- Loading AGG-DGRU ---

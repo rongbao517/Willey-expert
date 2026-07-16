@@ -1,0 +1,89 @@
+==========================================
+4-Model Profiling Job (v2 - Optimized)
+==========================================
+torch: 2.6.0+cu126
+CUDA available: True
+GPU: NVIDIA GH200 120GB
+GPU Memory: 95.0GB
+==========================================
+Starting profiling...
+==========================================
+Device: cuda
+Output: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results
+======================================================================
+
+[1] Loading data...
+  X_dyn: torch.Size([12, 256, 48, 2])
+  X_static: torch.Size([12, 256, 5])
+
+[2] Initializing models...
+  STTransformer... ✓
+  AGG-DGRU... ✓
+  STGCN-250... ✓
+  GAT-250... ✓
+
+[3] Counting parameters...
+  STTransformer  :     9330 params    0.04 MB
+  AGG-DGRU       :     6242 params    0.02 MB
+  STGCN-250      :     7282 params    0.03 MB
+  GAT-250        :     4422 params    0.02 MB
+
+[4] Profiling inference...
+
+  STTransformer:
+    N= 50  time=   3.79± 0.02ms  mem=     83MB  thrpt=   13178/s
+    N=100  time=   4.67± 0.41ms  mem=    134MB  thrpt=   21408/s
+    N=200  time=   5.00± 0.08ms  mem=    233MB  thrpt=   40029/s
+    N=300  time=   5.42± 0.44ms  mem=    335MB  thrpt=   55384/s
+    N=500  time=   6.59± 0.14ms  mem=    536MB  thrpt=   75894/s
+
+  AGG-DGRU:
+    N= 50  time=   6.55± 0.71ms  mem=   1341MB  thrpt=    7637/s
+    N=100  time=  10.10± 0.05ms  mem=   2638MB  thrpt=    9904/s
+    N=200  time=  16.15± 0.16ms  mem=   5235MB  thrpt=   12382/s
+    N=300  time=  22.54± 0.08ms  mem=   7833MB  thrpt=   13310/s
+    N=500  time=  35.42± 0.76ms  mem=  13028MB  thrpt=   14117/s
+
+  STGCN-250:
+    N= 50  time=   1.20± 0.14ms  mem=     43MB  thrpt=   41705/s
+    N=100  time=   2.10± 0.20ms  mem=     54MB  thrpt=   47524/s
+    N=200  time=   1.28± 0.06ms  mem=     77MB  thrpt=  156589/s
+    N=300  time=   1.27± 0.01ms  mem=    100MB  thrpt=  236734/s
+    N=500  time=   2.38± 0.10ms  mem=    145MB  thrpt=  210101/s
+
+  GAT-250:
+    N= 50  time=   3.37± 0.10ms  mem=     41MB  thrpt=   14832/s
+    N=100  time=   1.25± 0.02ms  mem=     45MB  thrpt=   79719/s
+    N=200  time=   3.31± 0.04ms  mem=     53MB  thrpt=   60475/s
+    N=300  time=   3.38± 0.16ms  mem=     62MB  thrpt=   88825/s
+    N=500  time=   4.93± 0.50ms  mem=     78MB  thrpt=  101453/s
+
+[5] Aggregating results...
+  Saved: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_4way.csv
+
+[6] Generating comparison table...
+====================================================================================================
+4-MODEL INFERENCE COMPARISON
+====================================================================================================
+Model             Parameters       Size     Avg Time   Avg Memory   Throughput
+----------------------------------------------------------------------------------------------------
+STTransformer          9,330      0.04MB        5.09ms         264MB       41179/s
+AGG-DGRU               6,242      0.02MB       18.15ms        6015MB       11470/s
+STGCN-250              7,282      0.03MB        1.65ms          84MB      138531/s
+GAT-250                4,422      0.02MB        3.25ms          56MB       69061/s
+====================================================================================================
+  Saved: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_table.txt
+
+[7] Creating visualization...
+  Saved: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_4way.png
+
+======================================================================
+✓ Profiling complete!
+  Results: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results
+  CSV:     /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_4way.csv
+  Table:   /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_table.txt
+  PNG:     /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results/model_comparison_4way.png
+======================================================================
+==========================================
+Profiling complete!
+==========================================

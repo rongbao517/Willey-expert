@@ -1,0 +1,40 @@
+=== Started: Tue Jun  2 03:01:36 PM UTC 2026 ===
+Test samples: 5535 | Device: cuda
+
+Missing Data (both TC+DM):
+    0.0%:  0.9981 ± 0.0000  ← REALISTIC
+    1.0%:  0.9340 ± 0.0067  ← REALISTIC
+    2.0%:  0.9340 ± 0.0067  ← REALISTIC
+    5.0%:  0.8330 ± 0.0087  ← REALISTIC
+    8.0%:  0.7529 ± 0.0126  
+   10.0%:  0.7304 ± 0.0041  
+   15.0%:  0.6749 ± 0.0082  
+   20.0%:  0.6417 ± 0.0083  
+   30.0%:  0.6007 ± 0.0098  
+
+Gaussian Noise (both TC+DM):
+  σ=0.00:  0.9981 ± 0.0000  ← REALISTIC
+  σ=0.10:  0.9737 ± 0.0037  ← REALISTIC
+  σ=0.20:  0.9545 ± 0.0055  ← REALISTIC
+  σ=0.30:  0.9390 ± 0.0065  ← REALISTIC
+  σ=0.50:  0.9082 ± 0.0058  
+  σ=1.00:  0.8145 ± 0.0095  
+  σ=1.50:  0.7398 ± 0.0083  
+  σ=2.00:  0.6747 ± 0.0102  
+  σ=3.00:  0.5991 ± 0.0117  
+
+Point Outliers (both TC+DM):
+    0.0%:  0.9981 ± 0.0000  ← REALISTIC
+    1.0%:  0.8647 ± 0.0091  ← REALISTIC
+    2.0%:  0.8647 ± 0.0091  ← REALISTIC
+    3.0%:  0.8647 ± 0.0091  ← REALISTIC
+    5.0%:  0.7300 ± 0.0139  
+    8.0%:  0.6526 ± 0.0065  
+   10.0%:  0.6324 ± 0.0101  
+   15.0%:  0.5841 ± 0.0103  
+   20.0%:  0.5588 ± 0.0096  
+   30.0%:  0.5243 ± 0.0047  
+
+Figure saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/robustness_finegrained.png
+Done.
+=== Finished: Tue Jun  2 03:03:55 PM UTC 2026 ===

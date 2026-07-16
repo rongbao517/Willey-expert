@@ -1,0 +1,4 @@
+train/val/test rows: 105600/14400/14400  (K*K=100 pairs pooled per window)
+val log-space MSE: 0.0868
+test metrics: {'MSE': 30.12040243036786, 'RMSE': 5.488205756927109, 'MAE': 2.058293472831574, 'MAPE': 60.72738665330261, 'R2': 0.48093153929873667, 'PCC': 0.7112393918574854}
+saved -> /home/b5by/zhirong.b5by/work/willey revise/uam_demand_model/save_od_gbm/k10_260701071758

@@ -1,0 +1,179 @@
+=== Job started: Tue Jun  2 06:28:45 PM UTC 2026 ===
+Node: nid010164  GPU: 0
+Device: cuda
+
+Building panel tensors...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Panel built. N=1845 nodes, M=12 months, D=13 static dims, T_eff=32
+Train: 11070  Val: 5535  Test: 5535
+
+======================================================================
+A) INFERENCE-TIME INPUT ABLATIONS (pre-trained checkpoint)
+======================================================================
+Loaded checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_agg_improved_v2/agg_dgru_v2_test_f1_macro_0.9133.pt
+Checkpoint threshold: 0.300
+
+Variant                                 F1_macro   F1_c0   F1_c1   Bal_Acc  Δ F1_macro
+-----------------------------------------------------------------------------------
+Full model (baseline)                     0.9133  0.8363  0.9903    0.9693    baseline
+No TC input (zero TC)                     0.7183  0.4649  0.9718    0.7241     -0.1950
+No DM input (zero DM)                     0.7642  0.5535  0.9749    0.7870     -0.1491
+No static features                        0.5088  0.0426  0.9750    0.5105     -0.4046
+TC only (no DM, no static)                0.4875  0.0000  0.9750    0.5000     -0.4258
+DM only (no TC, no static)                0.5225  0.0781  0.9669    0.5184     -0.3908
+
+======================================================================
+B) STRUCTURAL ABLATIONS (retrain from scratch, same hyperparams)
+======================================================================
+
+=================================================================
+  Retraining: Full model (retrained)
+  Flags: {}
+=================================================================
+  Epoch 001 | loss=0.4584 | val_f1=0.5907 (th=0.215) | no_improve=0/50
+  Epoch 020 | loss=0.2943 | val_f1=0.6123 (th=0.120) | no_improve=2/50
+  Epoch 040 | loss=0.2621 | val_f1=0.6350 (th=0.110) | no_improve=4/50
+  Epoch 060 | loss=0.2007 | val_f1=0.7000 (th=0.100) | no_improve=2/50
+  Epoch 080 | loss=0.1335 | val_f1=0.8045 (th=0.120) | no_improve=0/50
+  Epoch 100 | loss=0.0947 | val_f1=0.7979 (th=0.085) | no_improve=5/50
+  Epoch 120 | loss=0.0663 | val_f1=0.8918 (th=0.125) | no_improve=0/50
+  Epoch 140 | loss=0.0444 | val_f1=0.9239 (th=0.125) | no_improve=0/50
+  Epoch 160 | loss=0.0337 | val_f1=0.9396 (th=0.260) | no_improve=0/50
+  Epoch 180 | loss=0.0281 | val_f1=0.9501 (th=0.110) | no_improve=0/50
+  Epoch 200 | loss=0.0282 | val_f1=0.9704 (th=0.135) | no_improve=0/50
+  Epoch 220 | loss=0.0200 | val_f1=0.9737 (th=0.290) | no_improve=2/50
+  Epoch 240 | loss=0.0163 | val_f1=0.9675 (th=0.250) | no_improve=19/50
+  Epoch 260 | loss=0.0145 | val_f1=0.9668 (th=0.400) | no_improve=39/50
+  Early stop @ epoch 271. Best epoch=221, val_f1=0.9746
+
+  Test metrics: F1_macro=0.9133 | F1_c0=0.8363 | Bal_acc=0.9693
+  Confusion matrix:
+  [[ 258   12]
+ [  89 5176]]
+
+=================================================================
+  Retraining: No spatial attention
+  Flags: {'no_spatial': True}
+=================================================================
+  Epoch 001 | loss=0.4331 | val_f1=0.5803 (th=0.180) | no_improve=0/50
+  Epoch 020 | loss=0.3024 | val_f1=0.6210 (th=0.120) | no_improve=2/50
+  Epoch 040 | loss=0.2840 | val_f1=0.6323 (th=0.160) | no_improve=0/50
+  Epoch 060 | loss=0.2581 | val_f1=0.6581 (th=0.120) | no_improve=1/50
+  Epoch 080 | loss=0.2111 | val_f1=0.7101 (th=0.155) | no_improve=0/50
+  Epoch 100 | loss=0.1757 | val_f1=0.7392 (th=0.160) | no_improve=1/50
+  Epoch 120 | loss=0.1332 | val_f1=0.7746 (th=0.150) | no_improve=2/50
+  Epoch 140 | loss=0.1060 | val_f1=0.7984 (th=0.110) | no_improve=2/50
+  Epoch 160 | loss=0.0808 | val_f1=0.8425 (th=0.150) | no_improve=9/50
+  Epoch 180 | loss=0.0678 | val_f1=0.8471 (th=0.155) | no_improve=14/50
+  Epoch 200 | loss=0.0617 | val_f1=0.8434 (th=0.200) | no_improve=15/50
+  Epoch 220 | loss=0.0501 | val_f1=0.8651 (th=0.170) | no_improve=8/50
+  Epoch 240 | loss=0.0511 | val_f1=0.8650 (th=0.130) | no_improve=10/50
+  Epoch 260 | loss=0.0538 | val_f1=0.8686 (th=0.150) | no_improve=30/50
+  Epoch 280 | loss=0.0459 | val_f1=0.8639 (th=0.145) | no_improve=50/50
+  Early stop @ epoch 280. Best epoch=230, val_f1=0.8703
+
+  Test metrics: F1_macro=0.8829 | F1_c0=0.7783 | Bal_acc=0.9173
+  Confusion matrix:
+  [[ 230   40]
+ [  91 5174]]
+
+=================================================================
+  Retraining: No cross-modal gate (avg)
+  Flags: {'no_cross_gate': True}
+=================================================================
+  Epoch 001 | loss=0.4657 | val_f1=0.5844 (th=0.165) | no_improve=0/50
+  Epoch 020 | loss=0.2904 | val_f1=0.6251 (th=0.145) | no_improve=0/50
+  Epoch 040 | loss=0.2553 | val_f1=0.6594 (th=0.140) | no_improve=1/50
+  Epoch 060 | loss=0.2030 | val_f1=0.6972 (th=0.110) | no_improve=2/50
+  Epoch 080 | loss=0.1360 | val_f1=0.7734 (th=0.115) | no_improve=0/50
+  Epoch 100 | loss=0.0951 | val_f1=0.8518 (th=0.140) | no_improve=0/50
+  Epoch 120 | loss=0.0546 | val_f1=0.8837 (th=0.130) | no_improve=5/50
+  Epoch 140 | loss=0.0403 | val_f1=0.9309 (th=0.075) | no_improve=0/50
+  Epoch 160 | loss=0.0300 | val_f1=0.9464 (th=0.130) | no_improve=9/50
+  Epoch 180 | loss=0.0275 | val_f1=0.9658 (th=0.125) | no_improve=1/50
+  Epoch 200 | loss=0.0217 | val_f1=0.9678 (th=0.080) | no_improve=3/50
+  Epoch 220 | loss=0.0153 | val_f1=0.9707 (th=0.180) | no_improve=8/50
+  Epoch 240 | loss=0.0173 | val_f1=0.9726 (th=0.220) | no_improve=28/50
+  Epoch 260 | loss=0.0141 | val_f1=0.9798 (th=0.285) | no_improve=6/50
+  Epoch 280 | loss=0.0120 | val_f1=0.9807 (th=0.310) | no_improve=26/50
+  Epoch 300 | loss=0.0136 | val_f1=0.9817 (th=0.325) | no_improve=46/50
+
+  Test metrics: F1_macro=0.9422 | F1_c0=0.8907 | Bal_acc=0.9920
+  Confusion matrix:
+  [[ 269    1]
+ [  65 5200]]
+
+=================================================================
+  Retraining: No temporal attn (last state)
+  Flags: {'no_temp_attn': True}
+=================================================================
+  Epoch 001 | loss=0.4304 | val_f1=0.5938 (th=0.125) | no_improve=0/50
+  Epoch 020 | loss=0.2929 | val_f1=0.6181 (th=0.130) | no_improve=3/50
+  Epoch 040 | loss=0.2536 | val_f1=0.6292 (th=0.115) | no_improve=2/50
+  Epoch 060 | loss=0.2002 | val_f1=0.6712 (th=0.100) | no_improve=4/50
+  Epoch 080 | loss=0.1462 | val_f1=0.7711 (th=0.110) | no_improve=2/50
+  Epoch 100 | loss=0.1012 | val_f1=0.8505 (th=0.140) | no_improve=0/50
+  Epoch 120 | loss=0.0671 | val_f1=0.8908 (th=0.110) | no_improve=0/50
+  Epoch 140 | loss=0.0509 | val_f1=0.9358 (th=0.100) | no_improve=0/50
+  Epoch 160 | loss=0.0399 | val_f1=0.9339 (th=0.070) | no_improve=12/50
+  Epoch 180 | loss=0.0293 | val_f1=0.9622 (th=0.065) | no_improve=8/50
+  Epoch 200 | loss=0.0234 | val_f1=0.9649 (th=0.060) | no_improve=17/50
+  Epoch 220 | loss=0.0184 | val_f1=0.9734 (th=0.070) | no_improve=1/50
+  Epoch 240 | loss=0.0190 | val_f1=0.9717 (th=0.105) | no_improve=21/50
+  Epoch 260 | loss=0.0167 | val_f1=0.9770 (th=0.060) | no_improve=0/50
+  Epoch 280 | loss=0.0169 | val_f1=0.9769 (th=0.205) | no_improve=16/50
+  Epoch 300 | loss=0.0133 | val_f1=0.9740 (th=0.050) | no_improve=36/50
+
+  Test metrics: F1_macro=0.9592 | F1_c0=0.9225 | Bal_acc=0.9713
+  Confusion matrix:
+  [[ 256   14]
+ [  29 5236]]
+
+=================================================================
+  Retraining: No spatial gating (plain attn)
+  Flags: {'no_spatial_gate': True}
+=================================================================
+  Epoch 001 | loss=0.4401 | val_f1=0.5881 (th=0.210) | no_improve=0/50
+  Epoch 020 | loss=0.2963 | val_f1=0.6059 (th=0.110) | no_improve=2/50
+  Epoch 040 | loss=0.2686 | val_f1=0.6385 (th=0.105) | no_improve=0/50
+  Epoch 060 | loss=0.2087 | val_f1=0.6904 (th=0.100) | no_improve=0/50
+  Epoch 080 | loss=0.1508 | val_f1=0.7522 (th=0.075) | no_improve=1/50
+  Epoch 100 | loss=0.0947 | val_f1=0.8420 (th=0.070) | no_improve=1/50
+  Epoch 120 | loss=0.0755 | val_f1=0.8898 (th=0.130) | no_improve=0/50
+  Epoch 140 | loss=0.0446 | val_f1=0.9299 (th=0.055) | no_improve=0/50
+  Epoch 160 | loss=0.0331 | val_f1=0.9335 (th=0.105) | no_improve=5/50
+  Epoch 180 | loss=0.0273 | val_f1=0.9514 (th=0.160) | no_improve=16/50
+  Epoch 200 | loss=0.0217 | val_f1=0.9516 (th=0.175) | no_improve=8/50
+  Epoch 220 | loss=0.0183 | val_f1=0.9805 (th=0.130) | no_improve=0/50
+  Epoch 240 | loss=0.0166 | val_f1=0.9717 (th=0.185) | no_improve=20/50
+  Epoch 260 | loss=0.0147 | val_f1=0.9780 (th=0.240) | no_improve=40/50
+  Early stop @ epoch 270. Best epoch=220, val_f1=0.9805
+
+  Test metrics: F1_macro=0.9596 | F1_c0=0.9233 | Bal_acc=0.9870
+  Confusion matrix:
+  [[ 265    5]
+ [  39 5226]]
+
+===============================================================================================
+COMPLETE ABLATION RESULTS
+===============================================================================================
+Variant                                  Category      F1_macro   F1_c0   F1_c1   Bal_Acc  Δ F1_macro
+-----------------------------------------------------------------------------------------------
+Full model (baseline)                    input           0.9133  0.8363  0.9903    0.9693   baseline (ckpt)
+No TC input (zero TC)                    input           0.7183  0.4649  0.9718    0.7241     -0.1950
+No DM input (zero DM)                    input           0.7642  0.5535  0.9749    0.7870     -0.1491
+No static features                       input           0.5088  0.0426  0.9750    0.5105     -0.4046
+TC only (no DM, no static)               input           0.4875  0.0000  0.9750    0.5000     -0.4258
+DM only (no TC, no static)               input           0.5225  0.0781  0.9669    0.5184     -0.3908
+Full model (retrained)                   structural      0.9133  0.8363  0.9903    0.9693   baseline (retrain)
+No spatial attention                     structural      0.8829  0.7783  0.9875    0.9173     -0.0304
+No cross-modal gate (avg)                structural      0.9422  0.8907  0.9937    0.9920     +0.0289
+No temporal attn (last state)            structural      0.9592  0.9225  0.9959    0.9713     +0.0459
+No spatial gating (plain attn)           structural      0.9596  0.9233  0.9958    0.9870     +0.0463
+===============================================================================================
+
+Saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_agg_improved_v2/ablation_agg_gru.csv
+Plot saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_agg_improved_v2/ablation_agg_gru.png
+
+Done.
+=== Job finished: Tue Jun  2 06:35:00 PM UTC 2026 ===

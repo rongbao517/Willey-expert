@@ -1,0 +1,74 @@
+=== Job started: Wed Jun  3 08:51:32 AM UTC 2026  Node: nid010722 ===
+cuda: True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+MAX_EPOCHS=200, PATIENCE=35
+Group split succeeded on attempt 1/200.
+
+Group split diagnostics
+Group column: Grid ID
+Rows   — train=13284, val=4428, test=4428
+Groups — train=1107, val=369, test=369
+Label dist train: [612, 12672]
+Label dist val:   [252, 4176]
+Label dist test:  [216, 4212]
+Group overlap train-val: 0
+Group overlap train-test: 0
+Group overlap val-test: 0
+Split assignment saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_group_split/group_split_assignment.csv
+
+Split — train: 13284, val: 4428, test: 4428
+Train label dist: [612, 12672]
+Val   label dist: [252, 4176]
+Test  label dist: [216, 4212]
+
+============================================================
+Config A: {'rnn_type': 'gru', 'hidden_size': 96, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.2, 'mlp_hidden': 192, 'lr': 0.0008, 'weight_decay': 0.0001, 'batch_size': 128, 'fixed_len': 48}
+Epoch 001 | loss=0.5831 | lr=1.16e-04 | train_f1=0.5629 | val_f1=0.5273 | no_improve=0/35
+Epoch 010 | loss=0.4492 | lr=4.40e-04 | train_f1=0.5866 | val_f1=0.5270 | no_improve=9/35
+Epoch 020 | loss=0.1564 | lr=8.00e-04 | train_f1=0.8202 | val_f1=0.4898 | no_improve=19/35
+Epoch 030 | loss=0.0163 | lr=7.94e-04 | train_f1=0.9920 | val_f1=0.5123 | no_improve=29/35
+Early stopping at epoch 36. Best epoch: 1, best val f1_macro: 0.5273
+Config A best val f1_macro: 0.5273
+
+============================================================
+Config B: {'rnn_type': 'lstm', 'hidden_size': 64, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.3, 'mlp_hidden': 128, 'lr': 0.001, 'weight_decay': 0.0005, 'batch_size': 64, 'fixed_len': 64}
+Epoch 001 | loss=0.6468 | lr=1.45e-04 | train_f1=0.5954 | val_f1=0.5356 | no_improve=0/35
+Epoch 010 | loss=0.4945 | lr=5.50e-04 | train_f1=0.5994 | val_f1=0.5241 | no_improve=7/35
+Epoch 020 | loss=0.4112 | lr=1.00e-03 | train_f1=0.6550 | val_f1=0.5542 | no_improve=3/35
+Epoch 030 | loss=0.2586 | lr=9.92e-04 | train_f1=0.7330 | val_f1=0.5590 | no_improve=0/35
+Epoch 040 | loss=0.1190 | lr=9.70e-04 | train_f1=0.9242 | val_f1=0.5870 | no_improve=3/35
+Epoch 050 | loss=0.0620 | lr=9.34e-04 | train_f1=0.9440 | val_f1=0.5718 | no_improve=8/35
+Epoch 060 | loss=0.0374 | lr=8.84e-04 | train_f1=0.9864 | val_f1=0.6031 | no_improve=3/35
+Epoch 070 | loss=0.1870 | lr=8.23e-04 | train_f1=0.9702 | val_f1=0.5978 | no_improve=3/35
+Epoch 080 | loss=0.0325 | lr=7.52e-04 | train_f1=0.9883 | val_f1=0.6155 | no_improve=5/35
+Epoch 090 | loss=0.0138 | lr=6.74e-04 | train_f1=0.9924 | val_f1=0.5778 | no_improve=15/35
+Epoch 100 | loss=0.0267 | lr=5.91e-04 | train_f1=0.9846 | val_f1=0.5837 | no_improve=25/35
+Epoch 110 | loss=0.0090 | lr=5.05e-04 | train_f1=0.9949 | val_f1=0.5651 | no_improve=35/35
+Early stopping at epoch 110. Best epoch: 75, best val f1_macro: 0.6388
+Config B best val f1_macro: 0.6388
+
+Winner: Config B — val f1_macro: 0.6388
+Training history saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_group_split/dual_rnn_training_history.csv
+
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_group_split/dual_rnn_server_val_f1_macro_0.6388.pt
+Best epoch: 75
+Val  metrics: {'acc': 0.9394760614272809, 'balanced_acc': 0.6099480021893815, 'f1_0': 0.30927835051546393, 'f1_pos': 0.9683514407179972, 'f1_macro': 0.6388148956167305}
+Test metrics: {'acc': 0.9247967479674797, 'balanced_acc': 0.5651709401709402, 'f1_0': 0.17777777777777778, 'f1_pos': 0.9605963791267306, 'f1_macro': 0.5691870784522541}
+
+Test confusion matrix:
+[[  36  180]
+ [ 153 4059]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.1905    0.1667    0.1778       216
+           1     0.9575    0.9637    0.9606      4212
+
+    accuracy                         0.9248      4428
+   macro avg     0.5740    0.5652    0.5692      4428
+weighted avg     0.9201    0.9248    0.9224      4428
+
+Training curves saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_group_split/dual_rnn_server_training_curves.png
+=== Job finished: Wed Jun  3 08:56:49 AM UTC 2026 ===

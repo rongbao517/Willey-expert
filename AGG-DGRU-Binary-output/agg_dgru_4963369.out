@@ -1,0 +1,68 @@
+Preflight torch: 2.6.0+cu126
+CUDA available: True
+CUDA device count: 1
+CUDA device: NVIDIA GH200 120GB
+Google Drive mount skipped: No module named 'google.colab'
+Skipping Optuna install/import for server run; RUN_OPTUNA=False
+Optuna unavailable: Module 'sqlite3' is not installed.
+Use:
+  sudo zypper install python311
+to install it.
+Device: cuda
+Save dir: /home/b5by/zhirong.b5by/work/willey revise/saved_models
+Split mode: time
+Time split -> train months=[1, 2, 3, 4, 5, 6], val months=[7, 8, 9], test months=[10, 11, 12]
+Grid ID is used for splitting and graph construction, but excluded from static features.
+X_dyn: (12, 1845, 64, 2) [months, grids, time_steps, channels]
+X_static: (12, 1845, 13)
+y: (12, 1845)
+Neighbor index: (1845, 13)
+Train labels: 11070
+Val labels: 5535
+Test labels: 5535
+Label counts: [1080, 21060]
+Using default params: {'rnn_type': 'gru', 'hidden_size': 64, 'num_layers': 1, 'bidirectional': False, 'fixed_len': 48, 'd_model': 64, 'nhead': 4, 'num_spatial_layers': 2, 'dim_feedforward': 128, 'dropout': 0.1, 'lr': 0.001, 'weight_decay': 0.0001, 'focal_gamma': 2.0}
+Epoch 001 | loss=0.4126 | train_macro_f1=0.1182 | val_macro_f1=0.4906 | val_th=0.370
+Epoch 010 | loss=0.2421 | train_macro_f1=0.3832 | val_macro_f1=0.6183 | val_th=0.140
+Epoch 020 | loss=0.2351 | train_macro_f1=0.2367 | val_macro_f1=0.6228 | val_th=0.120
+Epoch 030 | loss=0.2304 | train_macro_f1=0.3058 | val_macro_f1=0.6205 | val_th=0.165
+Epoch 040 | loss=0.2233 | train_macro_f1=0.3364 | val_macro_f1=0.6228 | val_th=0.120
+Epoch 050 | loss=0.2194 | train_macro_f1=0.3217 | val_macro_f1=0.6281 | val_th=0.150
+Epoch 060 | loss=0.2135 | train_macro_f1=0.3412 | val_macro_f1=0.6312 | val_th=0.150
+Epoch 070 | loss=0.2029 | train_macro_f1=0.3918 | val_macro_f1=0.6375 | val_th=0.160
+Epoch 080 | loss=0.1925 | train_macro_f1=0.4239 | val_macro_f1=0.6549 | val_th=0.200
+Epoch 090 | loss=0.1806 | train_macro_f1=0.4610 | val_macro_f1=0.6759 | val_th=0.160
+Epoch 100 | loss=0.1532 | train_macro_f1=0.4996 | val_macro_f1=0.6913 | val_th=0.125
+Epoch 110 | loss=0.1347 | train_macro_f1=0.5416 | val_macro_f1=0.7010 | val_th=0.155
+Epoch 120 | loss=0.1138 | train_macro_f1=0.5769 | val_macro_f1=0.7351 | val_th=0.140
+Epoch 130 | loss=0.0922 | train_macro_f1=0.6285 | val_macro_f1=0.7411 | val_th=0.130
+Epoch 140 | loss=0.0784 | train_macro_f1=0.6536 | val_macro_f1=0.8099 | val_th=0.105
+Epoch 150 | loss=0.0660 | train_macro_f1=0.6760 | val_macro_f1=0.8115 | val_th=0.110
+Epoch 160 | loss=0.0559 | train_macro_f1=0.7333 | val_macro_f1=0.8450 | val_th=0.090
+Epoch 170 | loss=0.0476 | train_macro_f1=0.7507 | val_macro_f1=0.8335 | val_th=0.105
+Epoch 180 | loss=0.0446 | train_macro_f1=0.7779 | val_macro_f1=0.8359 | val_th=0.125
+Epoch 190 | loss=0.0373 | train_macro_f1=0.8241 | val_macro_f1=0.8478 | val_th=0.155
+Epoch 200 | loss=0.0322 | train_macro_f1=0.8485 | val_macro_f1=0.9024 | val_th=0.075
+Best model saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models/agg_dgru_trialbest_val_f1_macro_0.9024.pt
+Training history saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models/agg_dgru_training_history.csv
+Best validation threshold: 0.075
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models/agg_dgru_trialbest_val_f1_macro_0.9024.pt
+Best epoch: 200
+Best validation threshold: 0.075
+Validation metrics: {'acc': 0.9821138211382113, 'balanced_acc': 0.8974833808167142, 'f1_0': 0.8142589118198874, 'f1_pos': 0.9906045363955585, 'f1_macro': 0.9024317241077229}
+Test metrics: {'acc': 0.9813911472448058, 'balanced_acc': 0.9445394112060779, 'f1_0': 0.8257191201353637, 'f1_pos': 0.9901708178261285, 'f1_macro': 0.9079449689807462}
+
+Test confusion matrix:
+[[ 244   26]
+ [  77 5188]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.7601    0.9037    0.8257       270
+           1     0.9950    0.9854    0.9902      5265
+
+    accuracy                         0.9814      5535
+   macro avg     0.8776    0.9445    0.9079      5535
+weighted avg     0.9836    0.9814    0.9821      5535
+

@@ -1,0 +1,50 @@
+Google Drive mount skipped: No module named 'google.colab'
+Skipping Optuna install/import for server run; RUN_OPTUNA=False
+Optuna unavailable: Module 'sqlite3' is not installed.
+Use:
+  sudo zypper install python311
+to install it.
+Device: cuda
+Save dir: /home/b5by/zhirong.b5by/work/willey revise/saved_models
+Split mode: time
+Time split -> train months=[1, 2, 3, 4, 5, 6], val months=[7, 8, 9], test months=[10, 11, 12]
+Grid ID is used for splitting and graph construction, but excluded from static features.
+X_dyn: (12, 1845, 64, 2) [months, grids, time_steps, channels]
+X_static: (12, 1845, 13)
+y: (12, 1845)
+Neighbor index: (1845, 13)
+Train labels: 11070
+Val labels: 5535
+Test labels: 5535
+Label counts: [1080, 21060]
+Checkpoint best_threshold: 0.075
+有效节点数: 1845
+概率范围: [0.011, 0.996]
+节点→原始行映射: 1607 / 1845
+
+=== η 敏感性实验 ===
+η=0.1 | 候选点=1537 | knee_demand=90699 | avg_noise=0.3663 | HV=8.198e+04
+η=0.1 | 候选点=1525 | knee_demand=89445 | avg_noise=0.3667 | HV=7.025e+04
+η=0.1 | 候选点=1517 | knee_demand=93001 | avg_noise=0.3745 | HV=7.915e+04
+η=0.1 | 候选点=1509 | knee_demand=86058 | avg_noise=0.3601 | HV=7.234e+04
+η=0.2 | 候选点=1504 | knee_demand=92586 | avg_noise=0.3732 | HV=7.569e+04
+η=0.3 | 候选点=1492 | knee_demand=85759 | avg_noise=0.3592 | HV=6.872e+04
+η=0.4 | 候选点=1479 | knee_demand=87112 | avg_noise=0.3583 | HV=7.058e+04
+η=0.5 | 候选点=1462 | knee_demand=80044 | avg_noise=0.3517 | HV=6.499e+04
+η=0.6 | 候选点=1434 | knee_demand=86019 | avg_noise=0.3647 | HV=8.358e+04
+η=0.7 | 候选点=1393 | knee_demand=85306 | avg_noise=0.3598 | HV=6.982e+04
+
+结果已保存: /home/b5by/zhirong.b5by/work/willey revise/sensitivity_figs/eta_sensitivity_results.csv
+  eta  n_cand  knee_demand  avg_noise           hv
+0.050    1537 90698.807917   0.366282 81984.649350
+0.075    1525 89444.549167   0.366703 70248.340571
+0.100    1517 93001.403333   0.374467 79152.248512
+0.150    1509 86057.681875   0.360054 72338.723962
+0.200    1504 92585.523542   0.373192 75694.734749
+0.300    1492 85758.623125   0.359184 68719.833580
+0.400    1479 87111.935417   0.358256 70584.160356
+0.500    1462 80044.343542   0.351669 64994.981673
+0.600    1434 86019.009375   0.364653 83575.280733
+0.700    1393 85305.590833   0.359826 69817.108249
+图已保存: /home/b5by/zhirong.b5by/work/willey revise/sensitivity_figs/eta_sensitivity.png / .svg
+Our setting η=0.075 | Best siting η=0.60

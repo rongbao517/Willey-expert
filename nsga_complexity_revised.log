@@ -1,0 +1,63 @@
+Using all ranked urban grids for empirical scaling: N_REAL=1676
+M_LIST=[100, 200, 400, 800, 1200, 1600], P_LIST=[40, 80, 160, 320], G_LIST=[50, 100, 200, 400], repeats=3
+[M] M= 100, seed=0, runtime=0.585s
+[M] M= 100, seed=1, runtime=0.557s
+[M] M= 100, seed=2, runtime=0.550s
+[M] M= 200, seed=0, runtime=0.638s
+[M] M= 200, seed=1, runtime=0.618s
+[M] M= 200, seed=2, runtime=0.614s
+[M] M= 400, seed=0, runtime=0.767s
+[M] M= 400, seed=1, runtime=0.753s
+[M] M= 400, seed=2, runtime=0.738s
+[M] M= 800, seed=0, runtime=1.017s
+[M] M= 800, seed=1, runtime=0.998s
+[M] M= 800, seed=2, runtime=0.990s
+[M] M=1200, seed=0, runtime=1.267s
+[M] M=1200, seed=1, runtime=1.257s
+[M] M=1200, seed=2, runtime=1.242s
+[M] M=1600, seed=0, runtime=1.520s
+[M] M=1600, seed=1, runtime=1.509s
+[M] M=1600, seed=2, runtime=1.505s
+[P] P=  40, seed=0, runtime=0.297s
+[P] P=  40, seed=1, runtime=0.297s
+[P] P=  40, seed=2, runtime=0.299s
+[P] P=  80, seed=0, runtime=0.555s
+[P] P=  80, seed=1, runtime=0.557s
+[P] P=  80, seed=2, runtime=0.555s
+[P] P= 160, seed=0, runtime=1.117s
+[P] P= 160, seed=1, runtime=1.095s
+[P] P= 160, seed=2, runtime=1.114s
+[P] P= 320, seed=0, runtime=2.303s
+[P] P= 320, seed=1, runtime=2.283s
+[P] P= 320, seed=2, runtime=2.285s
+[G] G=  50, seed=0, runtime=0.549s
+[G] G=  50, seed=1, runtime=0.568s
+[G] G=  50, seed=2, runtime=0.549s
+[G] G= 100, seed=0, runtime=1.095s
+[G] G= 100, seed=1, runtime=1.095s
+[G] G= 100, seed=2, runtime=1.115s
+[G] G= 200, seed=0, runtime=2.187s
+[G] G= 200, seed=1, runtime=2.217s
+[G] G= 200, seed=2, runtime=2.206s
+[G] G= 400, seed=0, runtime=4.391s
+[G] G= 400, seed=1, runtime=4.391s
+[G] G= 400, seed=2, runtime=4.393s
+   sweep             x_name  x_value  ...  runtime_q25  runtime_q75  n_runs
+0      G       generation_G       50  ...     0.548968     0.558560       3
+1      G       generation_G      100  ...     1.095282     1.105043       3
+2      G       generation_G      200  ...     2.196906     2.211593       3
+3      G       generation_G      400  ...     4.390836     4.392091       3
+4      M   candidate_size_M      100  ...     0.553668     0.570987       3
+5      M   candidate_size_M      200  ...     0.615893     0.628272       3
+6      M   candidate_size_M      400  ...     0.745599     0.760053       3
+7      M   candidate_size_M      800  ...     0.993869     1.007425       3
+8      M   candidate_size_M     1200  ...     1.249653     1.261984       3
+9      M   candidate_size_M     1600  ...     1.506635     1.514016       3
+10     P  population_size_P       40  ...     0.297208     0.298459       3
+11     P  population_size_P       80  ...     0.554808     0.555916       3
+12     P  population_size_P      160  ...     1.104544     1.115484       3
+13     P  population_size_P      320  ...     2.283710     2.293963       3
+
+[14 rows x 9 columns]
+Backed up previous combined figure to nsga_complexity/nsga_complexity_combined_previous.png
+Saved revised combined figure: nsga_complexity/nsga_complexity_combined.png

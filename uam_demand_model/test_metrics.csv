@@ -1,0 +1,11 @@
+space,metric,value
+log1p(demand),MSE,0.20937693119049072
+log1p(demand),RMSE,0.4575772285461426
+log1p(demand),MAE,0.3591284453868866
+log1p(demand),MAPE(%),40.599632263183594
+original (trip count),MSE,12.197861671447754
+original (trip count),RMSE,3.4925436973571777
+original (trip count),MAE,1.0381883382797241
+original (trip count),MAPE(%),51.28890872001648
+original (trip count),R2,0.2138533592224121
+original (trip count),PCC,0.5365336429085592

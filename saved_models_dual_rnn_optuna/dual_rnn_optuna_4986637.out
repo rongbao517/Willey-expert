@@ -1,0 +1,25 @@
+=== Job started: Tue Jun  2 10:37:38 AM UTC 2026 ===
+Node: nid010735
+GPU: 0
+optuna: 4.8.0 | torch: 2.6.0+cu126 | sqlite3: 3.50.2
+CUDA available: True
+CUDA device: NVIDIA GH200 120GB
+Device: cuda
+N_TRIALS=60, TRIAL_MAX_EPOCHS=60, FINAL_MAX_EPOCHS=200
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+
+Split — train: 11070, val: 5535, test: 5535
+Train label dist: [540, 10530]
+Val   label dist: [270, 5265]
+Test  label dist: [270, 5265]
+
+Starting Optuna search: 60 trials, up to 60 epochs each.
+Optuna finished in 102.7 min
+
+Best trial #5
+Best val f1_macro: 1.0000
+Best params: {'rnn_type': 'gru', 'hidden_size': 64, 'num_layers': 3, 'bidirectional': True, 'dropout': 0.09117406501677668, 'mlp_hidden': 192, 'lr': 0.0007374699809816792, 'weight_decay': 1.7874463256238412e-05, 'batch_size': 256, 'fixed_len': 32, 'focal_gamma': 2.4060379177903557}
+All trials saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn_optuna/optuna_trials.csv
+
+============================================================
+Final training with best params (up to 200 epochs)...

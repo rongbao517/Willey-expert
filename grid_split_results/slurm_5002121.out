@@ -1,0 +1,48 @@
+=== Job started: Tue Jun  2 07:07:37 PM UTC 2026  Node: nid010153 ===
+torch 2.6.0+cu126   cuda: True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+
+======================================================================
+Grid-Split Unified Evaluation
+======================================================================
+Loaded 22140 rows  |  static features: 13
+Grid split — train: 1107 (54 c0 + 1053 c1)  val: 369 (18 c0 + 351 c1)  test: 369 (18 c0 + 351 c1)
+
+----------------------------------------------------------------------
+Training DualRNN (inductive) ...
+  [DualRNN] Epoch 001 | val_f1=0.6094 (th=0.120) | no_improve=0/50
+  [DualRNN] Epoch 050 | val_f1=0.5983 (th=0.225) | no_improve=46/50
+  Early stop @ 54. Best val_f1=0.6763
+
+  [DualRNN] Test → F1_macro=0.5403  F1_c0=0.1215  Bal_acc=0.5372
+  Confusion matrix:
+  [[  24  192]
+ [ 155 4057]]
+
+----------------------------------------------------------------------
+Training AGG-DGRU (transductive) ...
+  [AGG-DGRU] Epoch 001 | loss=0.4566 | val_f1=0.5947 (th=0.135) | no_improve=0/50
+  [AGG-DGRU] Epoch 050 | loss=0.1419 | val_f1=0.5500 (th=0.070) | no_improve=39/50
+  Early stop @ 61. Best val_f1=0.6110
+
+  [AGG-DGRU] Test → F1_macro=0.5375  F1_c0=0.1263  Bal_acc=0.5428
+  Confusion matrix:
+  [[  31  185]
+ [ 244 3968]]
+
+=====================================================================================
+GRID-SPLIT EVALUATION RESULTS
+(test grids: 18 class-0 + ~367 class-1, never seen during training)
+=====================================================================================
+Model           F1_macro   F1_c0   F1_c1   Prec_c0   Rec_c0   Bal_Acc
+-------------------------------------------------------------------------------------
+DualRNN           0.5403  0.1215  0.9590    0.1341   0.1111    0.5372
+AGG-DGRU          0.5375  0.1263  0.9487    0.1127   0.1435    0.5428
+=====================================================================================
+
+Saved: /home/b5by/zhirong.b5by/work/willey revise/grid_split_results/grid_split_comparison.csv
+Plot saved.
+
+Done.
+=== Job finished: Tue Jun  2 07:09:03 PM UTC 2026 ===

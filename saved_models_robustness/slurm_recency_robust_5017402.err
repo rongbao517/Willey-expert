@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/b5by/zhirong.b5by/work/willey revise/run_recency_train_robust.py", line 543, in <module>
+    stgcn_model.load_state_dict(stgcn_ckpt['model_state_dict']); stgcn_model.eval()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/b5by/zhirong.b5by/.local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 2581, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for STGCNBinaryClassifier:
+	Missing key(s) in state_dict: "blocks.0.t1.c.weight", "blocks.0.t1.c.bias", "blocks.0.g.l.weight", "blocks.0.g.l.bias", "blocks.0.t2.c.weight", "blocks.0.t2.c.bias", "blocks.0.res.weight", "blocks.0.res.bias", "blocks.1.t1.c.weight", "blocks.1.t1.c.bias", "blocks.1.g.l.weight", "blocks.1.g.l.bias", "blocks.1.t2.c.weight", "blocks.1.t2.c.bias", "clf.0.weight", "clf.0.bias", "clf.3.weight", "clf.3.bias". 
+	Unexpected key(s) in state_dict: "classifier.0.weight", "classifier.0.bias", "classifier.3.weight", "classifier.3.bias", "blocks.0.tconv1.conv.weight", "blocks.0.tconv1.conv.bias", "blocks.0.gconv.linear.weight", "blocks.0.gconv.linear.bias", "blocks.0.tconv2.conv.weight", "blocks.0.tconv2.conv.bias", "blocks.0.res_proj.weight", "blocks.0.res_proj.bias", "blocks.1.tconv1.conv.weight", "blocks.1.tconv1.conv.bias", "blocks.1.gconv.linear.weight", "blocks.1.gconv.linear.bias", "blocks.1.tconv2.conv.weight", "blocks.1.tconv2.conv.bias". 

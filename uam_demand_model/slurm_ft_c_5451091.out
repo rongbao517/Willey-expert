@@ -1,0 +1,48 @@
+Using device: cuda:0
+Save path: /home/b5by/zhirong.b5by/work/willey revise/uam_demand_model/save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701052738
+Arguments: Namespace(dataname='shanghai_uam_od', timestep_in=48, timestep_out=1, n_node=30, channel=1, batchsize=64, lr=0.0003, epoch=80, patience=20, optimizer='Adam', loss='WeightedMSE', trainratio=0.896551724137931, trainvalsplit=0.11538461538461539, flowpath='shanghai_od_30min_1channel.npz', adjpath='shanghai_adj_matrix_30.csv', corridor_mask='', restricted_mask='', gpu=0, num_blocks=1, num_heads=8, head_dim=8, dropout=0.1, seed=100, allow_self_loop=False, allow_negative_output=False, no_context_standardize=False, disable_context_graph=False, disable_context_message=False, disable_context_decoder=False, disable_context_film=False, init_checkpoint='save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701051353/ShanghaiUAM_1.pt', epoch_offset=23)
+data.shape (1, 1392, 30, 30)
+context_standardized True
+TRAIN XS.shape YS.shape (1200, 30, 30, 1, 48) (1200, 30, 30, 1)
+TEST XS.shape YS.shape (144, 30, 30, 1, 48) (144, 30, 30, 1)
+tr/val/test sample counts: 1061/139/144
+resumed from save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701051353/ShanghaiUAM_1.pt, val loss = 0.3604519500
+pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701052738 training started Wed Jul  1 05:27:43 2026
+epoch 23 time used: 2 seconds train loss: 0.1730651216 validation loss: 0.0859923872
+epoch 24 time used: 2 seconds train loss: 0.0852584834 validation loss: 0.0826010015
+epoch 25 time used: 2 seconds train loss: 0.0797538537 validation loss: 0.0822098093
+epoch 26 time used: 2 seconds train loss: 0.0785218264 validation loss: 0.0806498778
+epoch 27 time used: 2 seconds train loss: 0.0779218370 validation loss: 0.0804703294
+epoch 28 time used: 2 seconds train loss: 0.0773771339 validation loss: 0.0803859453
+epoch 29 time used: 2 seconds train loss: 0.0773700589 validation loss: 0.0803390977
+epoch 30 time used: 2 seconds train loss: 0.0772307091 validation loss: 0.0802917407
+epoch 31 time used: 2 seconds train loss: 0.0770334644 validation loss: 0.0803586756
+epoch 32 time used: 2 seconds train loss: 0.0771360065 validation loss: 0.0803608983
+epoch 33 time used: 2 seconds train loss: 0.0769523897 validation loss: 0.0805736537
+epoch 34 time used: 2 seconds train loss: 0.0766561317 validation loss: 0.0803982006
+epoch 35 time used: 2 seconds train loss: 0.0764254575 validation loss: 0.0803853420
+epoch 36 time used: 2 seconds train loss: 0.0766972680 validation loss: 0.0803398713
+epoch 37 time used: 2 seconds train loss: 0.0763851206 validation loss: 0.0802954824
+epoch 38 time used: 2 seconds train loss: 0.0762832321 validation loss: 0.0804053913
+epoch 39 time used: 2 seconds train loss: 0.0764791753 validation loss: 0.0804223784
+epoch 40 time used: 2 seconds train loss: 0.0762481335 validation loss: 0.0803760082
+epoch 41 time used: 2 seconds train loss: 0.0757942190 validation loss: 0.0804081104
+epoch 42 time used: 2 seconds train loss: 0.0757588356 validation loss: 0.0803430371
+epoch 43 time used: 2 seconds train loss: 0.0756530535 validation loss: 0.0804633334
+epoch 44 time used: 2 seconds train loss: 0.0757367419 validation loss: 0.0805391776
+epoch 45 time used: 2 seconds train loss: 0.0753556006 validation loss: 0.0804289355
+epoch 46 time used: 2 seconds train loss: 0.0756739313 validation loss: 0.0803965338
+epoch 47 time used: 2 seconds train loss: 0.0753665850 validation loss: 0.0808301270
+epoch 48 time used: 2 seconds train loss: 0.0754436015 validation loss: 0.0804809517
+epoch 49 time used: 2 seconds train loss: 0.0752273383 validation loss: 0.0806758152
+epoch 50 time used: 2 seconds train loss: 0.0750547947 validation loss: 0.0806830868
+Early stopping at epoch: 50
+****************************************
+ShanghaiUAM_1, train, log-space MSE, RMSE, MAE, MAPE, 0.0765271336, 0.2766353786, 0.1816385835, 19.0196216106
+ShanghaiUAM_1, train, original-space MSE, RMSE, MAE, MAPE, 5.4270668030, 2.3296065331, 0.6172103286, 29.8693388700
+pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701052738 testing started Wed Jul  1 05:28:52 2026
+****************************************
+ShanghaiUAM_1, test, log-space MSE, RMSE, MAE, MAPE, 0.0970334560, 0.3115019500, 0.1995234191, 19.8077455163
+ShanghaiUAM_1, test, original-space MSE, RMSE, MAE, MAPE, 11.6490087509, 3.4130644798, 0.7937391996, 31.3237309456
+Model Testing Ended Wed Jul  1 05:28:52 2026
+Saved model weight: /home/b5by/zhirong.b5by/work/willey revise/uam_demand_model/save/pred_shanghai_uam_od_ShanghaiUAM_1_1_30_260701052738/ShanghaiUAM_1.pt

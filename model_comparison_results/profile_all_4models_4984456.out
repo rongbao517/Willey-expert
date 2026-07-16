@@ -1,0 +1,44 @@
+==========================================
+4-Model Profiling Job
+==========================================
+torch: 2.6.0+cu126
+CUDA available: True
+GPU: NVIDIA GH200 120GB
+GPU Memory: 95.0GB
+==========================================
+Starting profiling...
+==========================================
+Device: cuda
+Output: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results
+======================================================================
+
+[1] Loading data...
+  X_dyn: torch.Size([12, 1924, 48, 2])
+  X_static: torch.Size([12, 1924, 5])
+
+[2] Initializing models...
+  STTransformer... ✗ ([Errno 2] No such file or directory: '/home/b5by/zhirong.b5by/work/willey revise/saved_models/best_st_transformer_binary.pt')
+  Using random weights
+  AGG-DGRU... ✗ ([Errno 2] No such file or directory: '/home/b5by/zhirong.b5by/work/willey revise/saved_models/best_agg_dgru_binary.pt')
+  Using random weights
+  STGCN-250... ✗ (Error(s) in loading state_dict for STGCNBinary:
+	Missing key(s) in state_dict: "blocks.0.0.weight", "blocks.0.0.bias", "blocks.0.1.weight", "blocks.0.1.bias", "blocks.1.0.weight", "blocks.1.0.bias", "blocks.1.1.weight", "blocks.1.1.bias", "classifier.0.weight", "classifier.0.bias", "classifier.3.weight", "classifier.3.bias". 
+	Unexpected key(s) in state_dict: "model_state_dict", "config", "best_epoch", "best_val_score", "best_val_f1_macro", "best_val_f1_pos", "static_cols", "grid_ids", "months". )
+  Using random weights
+  GAT-250... ✗ (Error(s) in loading state_dict for GATBinary:
+	Missing key(s) in state_dict: "convs.0.att_src", "convs.0.att_dst", "convs.0.bias", "convs.0.lin.weight", "out_conv.att_src", "out_conv.att_dst", "out_conv.bias", "out_conv.lin.weight". 
+	Unexpected key(s) in state_dict: "model_state_dict", "config", "feature_names", "best_epoch", "best_val_score", "best_val_f1_macro", "best_val_f1_pos". )
+  Using random weights
+
+[3] Counting parameters...
+  STTransformer  :    47074 params  (   47074 trainable)    0.18 MB
+  AGG-DGRU       :    23746 params  (   23746 trainable)    0.09 MB
+  STGCN-250      :    29378 params  (   29378 trainable)    0.11 MB
+  GAT-250        :    31238 params  (   31238 trainable)    0.12 MB
+
+[4] Profiling inference...
+
+  STTransformer:
+  STTransformer   N= 100  time=  47.40± 0.67ms  mem=   8863MB  thrpt=    2110s/s
+  STTransformer   N= 300  time= 142.99± 0.60ms  mem=  26522MB  thrpt=    2098s/s
+  STTransformer   N= 600  time= 282.65± 1.60ms  mem=  53007MB  thrpt=    2123s/s

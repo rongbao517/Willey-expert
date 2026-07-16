@@ -1,0 +1,47 @@
+==========================================
+4-Model Profiling Job (v2 - Optimized)
+==========================================
+torch: 2.6.0+cu126
+CUDA available: True
+GPU: NVIDIA GH200 120GB
+GPU Memory: 95.0GB
+==========================================
+Starting profiling...
+==========================================
+Device: cuda
+Output: /home/b5by/zhirong.b5by/work/willey revise/model_comparison_results
+======================================================================
+
+[1] Loading data...
+  X_dyn: torch.Size([12, 256, 48, 2])
+  X_static: torch.Size([12, 256, 5])
+
+[2] Initializing models...
+  STTransformer... ✓
+  AGG-DGRU... ✓
+  STGCN-250... ✓
+  GAT-250... ✓
+
+[3] Counting parameters...
+  STTransformer  :     9330 params    0.04 MB
+  AGG-DGRU       :     6242 params    0.02 MB
+  STGCN-250      :   527810 params    2.01 MB
+  GAT-250        :     4422 params    0.02 MB
+
+[4] Profiling inference...
+
+  STTransformer:
+    N= 50  time=   4.00± 0.15ms  mem=     86MB  thrpt=   12496/s
+    N=100  time=   4.84± 0.48ms  mem=    136MB  thrpt=   20680/s
+    N=200  time=   4.18± 0.06ms  mem=    235MB  thrpt=   47853/s
+    N=300  time=   5.43± 0.11ms  mem=    337MB  thrpt=   55198/s
+    N=500  time=   6.92± 0.14ms  mem=    538MB  thrpt=   72252/s
+
+  AGG-DGRU:
+    N= 50  time=   6.66± 0.05ms  mem=   1343MB  thrpt=    7503/s
+    N=100  time=   9.39± 0.21ms  mem=   2640MB  thrpt=   10651/s
+    N=200  time=  15.19± 0.05ms  mem=   5237MB  thrpt=   13164/s
+    N=300  time=  22.45± 0.10ms  mem=   7835MB  thrpt=   13361/s
+    N=500  time=  35.26± 0.77ms  mem=  13030MB  thrpt=   14182/s
+
+  STGCN-250:

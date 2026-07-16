@@ -1,0 +1,10 @@
+/home/b5by/zhirong.b5by/work/willey revise/unified_eval.py:536: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  gat_tr_mask[tr_idx] = True; gat_va_mask[va_idx] = True; gat_te_mask[te_idx] = True
+Traceback (most recent call last):
+  File "/home/b5by/zhirong.b5by/work/willey revise/unified_eval.py", line 655, in <module>
+    stgcn_model.load_state_dict(stgcn_ckpt['model_state_dict'])
+  File "/home/b5by/zhirong.b5by/.local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 2581, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for STGCNBinaryClassifier:
+	Missing key(s) in state_dict: "blocks.0.t1.conv.weight", "blocks.0.t1.conv.bias", "blocks.0.g.l.weight", "blocks.0.g.l.bias", "blocks.0.t2.conv.weight", "blocks.0.t2.conv.bias", "blocks.0.n.weight", "blocks.0.n.bias", "blocks.0.r.weight", "blocks.0.r.bias", "blocks.1.t1.conv.weight", "blocks.1.t1.conv.bias", "blocks.1.g.l.weight", "blocks.1.g.l.bias", "blocks.1.t2.conv.weight", "blocks.1.t2.conv.bias", "blocks.1.n.weight", "blocks.1.n.bias". 
+	Unexpected key(s) in state_dict: "blocks.0.tconv1.conv.weight", "blocks.0.tconv1.conv.bias", "blocks.0.gconv.linear.weight", "blocks.0.gconv.linear.bias", "blocks.0.tconv2.conv.weight", "blocks.0.tconv2.conv.bias", "blocks.0.norm.weight", "blocks.0.norm.bias", "blocks.0.res_proj.weight", "blocks.0.res_proj.bias", "blocks.1.tconv1.conv.weight", "blocks.1.tconv1.conv.bias", "blocks.1.gconv.linear.weight", "blocks.1.gconv.linear.bias", "blocks.1.tconv2.conv.weight", "blocks.1.tconv2.conv.bias", "blocks.1.norm.weight", "blocks.1.norm.bias". 

@@ -1,0 +1,116 @@
+=== Job started: Tue Jun  2 01:30:18 PM UTC 2026 ===
+Node: nid011021  GPU: 0
+Device: cuda
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_val_f1_macro_1.0000.pt
+
+Loading data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Test set: 5535 samples
+
+Loading checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_val_f1_macro_1.0000.pt
+Model loaded. Params: 302,082
+Using threshold: 0.500
+
+Baseline (clean): f1_macro=0.9981  f1_0=0.9963  balanced_acc=0.9998
+
+--- missing_data | target=tc ---
+  missing_rate=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.10 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.20 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.30 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.40 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.50 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+
+--- missing_data | target=dm ---
+  missing_rate=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.10 | f1_macro=0.7286±0.0105 | f1_0=0.4849±0.0205 | balanced_acc=0.7387±0.0159
+  missing_rate=0.20 | f1_macro=0.6435±0.0089 | f1_0=0.3232±0.0174 | balanced_acc=0.6491±0.0121
+  missing_rate=0.30 | f1_macro=0.5943±0.0102 | f1_0=0.2305±0.0199 | balanced_acc=0.5997±0.0122
+  missing_rate=0.40 | f1_macro=0.5681±0.0060 | f1_0=0.1832±0.0116 | balanced_acc=0.5759±0.0073
+  missing_rate=0.50 | f1_macro=0.5630±0.0077 | f1_0=0.1758±0.0141 | balanced_acc=0.5736±0.0085
+
+--- missing_data | target=both ---
+  missing_rate=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  missing_rate=0.10 | f1_macro=0.7279±0.0124 | f1_0=0.4831±0.0235 | balanced_acc=0.7348±0.0134
+  missing_rate=0.20 | f1_macro=0.6439±0.0067 | f1_0=0.3242±0.0126 | balanced_acc=0.6509±0.0070
+  missing_rate=0.30 | f1_macro=0.5989±0.0082 | f1_0=0.2393±0.0149 | balanced_acc=0.6043±0.0074
+  missing_rate=0.40 | f1_macro=0.5721±0.0092 | f1_0=0.1914±0.0177 | balanced_acc=0.5813±0.0109
+  missing_rate=0.50 | f1_macro=0.5611±0.0090 | f1_0=0.1724±0.0169 | balanced_acc=0.5717±0.0105
+
+--- gaussian_noise | target=tc ---
+  sigma=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  sigma=0.50 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  sigma=1.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  sigma=1.50 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  sigma=2.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  sigma=3.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+
+--- gaussian_noise | target=dm ---
+  sigma=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  sigma=0.50 | f1_macro=0.9098±0.0049 | f1_0=0.8284±0.0092 | balanced_acc=0.9148±0.0056
+  sigma=1.00 | f1_macro=0.8205±0.0077 | f1_0=0.6605±0.0144 | balanced_acc=0.8543±0.0068
+  sigma=1.50 | f1_macro=0.7427±0.0089 | f1_0=0.5166±0.0162 | balanced_acc=0.7994±0.0080
+  sigma=2.00 | f1_macro=0.6854±0.0093 | f1_0=0.4137±0.0171 | balanced_acc=0.7573±0.0123
+  sigma=3.00 | f1_macro=0.6074±0.0081 | f1_0=0.2803±0.0145 | balanced_acc=0.6897±0.0131
+
+--- gaussian_noise | target=both ---
+  sigma=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  sigma=0.50 | f1_macro=0.9083±0.0055 | f1_0=0.8256±0.0104 | balanced_acc=0.9095±0.0062
+  sigma=1.00 | f1_macro=0.8235±0.0118 | f1_0=0.6656±0.0221 | balanced_acc=0.8489±0.0115
+  sigma=1.50 | f1_macro=0.7419±0.0104 | f1_0=0.5142±0.0189 | balanced_acc=0.7898±0.0091
+  sigma=2.00 | f1_macro=0.6801±0.0091 | f1_0=0.4025±0.0164 | balanced_acc=0.7429±0.0100
+  sigma=3.00 | f1_macro=0.6053±0.0101 | f1_0=0.2752±0.0174 | balanced_acc=0.6818±0.0145
+
+--- point_outliers | target=tc ---
+  outlier_rate=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  outlier_rate=0.05 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  outlier_rate=0.10 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  outlier_rate=0.20 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  outlier_rate=0.30 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+
+--- point_outliers | target=dm ---
+  outlier_rate=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  outlier_rate=0.05 | f1_macro=0.7311±0.0142 | f1_0=0.4906±0.0266 | balanced_acc=0.7489±0.0126
+  outlier_rate=0.10 | f1_macro=0.6275±0.0127 | f1_0=0.2978±0.0241 | balanced_acc=0.6497±0.0161
+  outlier_rate=0.20 | f1_macro=0.5516±0.0063 | f1_0=0.1631±0.0125 | balanced_acc=0.5730±0.0099
+  outlier_rate=0.30 | f1_macro=0.5235±0.0060 | f1_0=0.1216±0.0110 | balanced_acc=0.5460±0.0097
+
+--- point_outliers | target=both ---
+  outlier_rate=0.00 | f1_macro=0.9981±0.0000 | f1_0=0.9963±0.0000 | balanced_acc=0.9998±0.0000
+  outlier_rate=0.05 | f1_macro=0.7286±0.0103 | f1_0=0.4858±0.0197 | balanced_acc=0.7467±0.0137
+  outlier_rate=0.10 | f1_macro=0.6286±0.0082 | f1_0=0.3004±0.0158 | balanced_acc=0.6529±0.0113
+  outlier_rate=0.20 | f1_macro=0.5555±0.0087 | f1_0=0.1703±0.0151 | balanced_acc=0.5778±0.0098
+  outlier_rate=0.30 | f1_macro=0.5251±0.0092 | f1_0=0.1234±0.0163 | balanced_acc=0.5471±0.0133
+
+Results saved: /home/b5by/zhirong.b5by/work/willey revise/saved_models_robustness/robustness_results.csv
+    scenario target  missing_rate  acc_mean      acc_std  balanced_acc_mean  balanced_acc_std  f1_macro_mean  f1_macro_std  f1_0_mean     f1_0_std  f1_pos_mean  f1_pos_std  precision_0_mean  precision_0_std  recall_0_mean  recall_0_std  sigma  outlier_rate
+missing_data     tc           0.0  0.999639 1.110223e-16           0.999810      1.110223e-16       0.998060  1.110223e-16   0.996310 1.110223e-16     0.999810    0.000000          0.992647     1.110223e-16       1.000000      0.000000    NaN           NaN
+missing_data     tc           0.1  0.999639 1.110223e-16           0.999810      1.110223e-16       0.998060  1.110223e-16   0.996310 1.110223e-16     0.999810    0.000000          0.992647     1.110223e-16       1.000000      0.000000    NaN           NaN
+missing_data     tc           0.2  0.999639 1.110223e-16           0.999810      1.110223e-16       0.998060  1.110223e-16   0.996310 1.110223e-16     0.999810    0.000000          0.992647     1.110223e-16       1.000000      0.000000    NaN           NaN
+missing_data     tc           0.3  0.999639 1.110223e-16           0.999810      1.110223e-16       0.998060  1.110223e-16   0.996310 1.110223e-16     0.999810    0.000000          0.992647     1.110223e-16       1.000000      0.000000    NaN           NaN
+missing_data     tc           0.4  0.999639 1.110223e-16           0.999810      1.110223e-16       0.998060  1.110223e-16   0.996310 1.110223e-16     0.999810    0.000000          0.992647     1.110223e-16       1.000000      0.000000    NaN           NaN
+missing_data     tc           0.5  0.999639 1.110223e-16           0.999810      1.110223e-16       0.998060  1.110223e-16   0.996310 1.110223e-16     0.999810    0.000000          0.992647     1.110223e-16       1.000000      0.000000    NaN           NaN
+missing_data     dm           0.0  0.999639 1.110223e-16           0.999810      1.110223e-16       0.998060  1.110223e-16   0.996310 1.110223e-16     0.999810    0.000000          0.992647     1.110223e-16       1.000000      0.000000    NaN           NaN
+missing_data     dm           0.1  0.947498 1.265195e-03           0.738737      1.587437e-02       0.728603  1.047383e-02   0.484868 2.047907e-02     0.972338    0.000660          0.464818     1.266856e-02       0.507407      0.032668    NaN           NaN
+missing_data     dm           0.2  0.931382 1.771657e-03           0.649098      1.213937e-02       0.643517  8.875969e-03   0.323177 1.744401e-02     0.963857    0.000967          0.311539     1.383435e-02       0.336296      0.025488    NaN           NaN
+missing_data     dm           0.3  0.920614 2.136476e-03           0.599691      1.218743e-02       0.594315  1.023888e-02   0.230484 1.993833e-02     0.958147    0.001160          0.218610     1.719260e-02       0.244074      0.024980    NaN           NaN
+Plot saved: robustness_missing_data.png
+Plot saved: robustness_gaussian_noise.png
+Plot saved: robustness_point_outliers.png
+
+======================================================================
+SUMMARY — degradation at worst level vs baseline (target=both)
+======================================================================
+      Scenario       Metric  Baseline  At worst level       Δ
+  Missing Data     Macro-F1    0.9981          0.5611 -0.4370
+  Missing Data F1 (Class 0)    0.9963          0.1724 -0.8240
+  Missing Data Balanced Acc    0.9998          0.5717 -0.4281
+Gaussian Noise     Macro-F1    0.9981          0.6053 -0.3927
+Gaussian Noise F1 (Class 0)    0.9963          0.2752 -0.7211
+Gaussian Noise Balanced Acc    0.9998          0.6818 -0.3180
+Point Outliers     Macro-F1    0.9981          0.5251 -0.4730
+Point Outliers F1 (Class 0)    0.9963          0.1234 -0.8729
+Point Outliers Balanced Acc    0.9998          0.5471 -0.4527
+
+Done.
+=== Job finished: Tue Jun  2 01:33:25 PM UTC 2026 ===

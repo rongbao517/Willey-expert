@@ -1,0 +1,78 @@
+=== Job started: Tue Jun  2 01:46:12 PM UTC 2026 ===
+Node: nid011080  GPU: 0
+Device: cuda
+Augmentation: prob=0.8, missing≤0.3, noise_σ≤1.5, outlier≤0.15
+
+Loading data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Train=11070, Val=5535, Test=5535
+
+Training with augmentation for 200 epochs...
+Epoch 001 | loss=0.2280 | lr=7.37e-04 | val_f1=0.6167 (th=0.155) | no_improve=0/35
+Epoch 010 | loss=0.1911 | lr=7.33e-04 | val_f1=0.6404 (th=0.155) | no_improve=0/35
+Epoch 020 | loss=0.1644 | lr=7.19e-04 | val_f1=0.6616 (th=0.165) | no_improve=1/35
+Epoch 030 | loss=0.1286 | lr=6.97e-04 | val_f1=0.7058 (th=0.090) | no_improve=1/35
+Epoch 040 | loss=0.0898 | lr=6.67e-04 | val_f1=0.8202 (th=0.130) | no_improve=1/35
+Epoch 050 | loss=0.0616 | lr=6.30e-04 | val_f1=0.8749 (th=0.115) | no_improve=1/35
+Epoch 060 | loss=0.0475 | lr=5.87e-04 | val_f1=0.9348 (th=0.095) | no_improve=0/35
+Epoch 070 | loss=0.0385 | lr=5.38e-04 | val_f1=0.9626 (th=0.130) | no_improve=0/35
+Epoch 080 | loss=0.0322 | lr=4.85e-04 | val_f1=0.9575 (th=0.085) | no_improve=3/35
+Epoch 090 | loss=0.0276 | lr=4.29e-04 | val_f1=0.9738 (th=0.105) | no_improve=0/35
+Epoch 100 | loss=0.0273 | lr=3.72e-04 | val_f1=0.9683 (th=0.080) | no_improve=5/35
+Epoch 110 | loss=0.0238 | lr=3.15e-04 | val_f1=0.9795 (th=0.140) | no_improve=0/35
+Epoch 120 | loss=0.0233 | lr=2.59e-04 | val_f1=0.9697 (th=0.075) | no_improve=8/35
+Epoch 130 | loss=0.0181 | lr=2.07e-04 | val_f1=0.9821 (th=0.100) | no_improve=0/35
+Epoch 140 | loss=0.0202 | lr=1.58e-04 | val_f1=0.9803 (th=0.095) | no_improve=4/35
+Epoch 150 | loss=0.0188 | lr=1.14e-04 | val_f1=0.9773 (th=0.085) | no_improve=14/35
+Epoch 160 | loss=0.0142 | lr=7.70e-05 | val_f1=0.9765 (th=0.090) | no_improve=24/35
+Epoch 170 | loss=0.0158 | lr=4.71e-05 | val_f1=0.9802 (th=0.085) | no_improve=34/35
+Early stop @ epoch 171. Best epoch 136, val f1=0.9822
+
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dualrnn_augmented/dualrnn_aug_val_f1_0.9822.pt
+
+Best epoch: 136  threshold=0.080
+Clean test metrics: {'acc': 0.992773261065944, 'balanced_acc': 0.9610636277302944, 'f1_macro': 0.9610636277302944, 'f1_0': 0.9259259259259259, 'precision_0': 0.9259259259259259, 'recall_0': 0.9259259259259259}
+
+Test confusion matrix:
+[[ 250   20]
+ [  20 5245]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.9259    0.9259    0.9259       270
+           1     0.9962    0.9962    0.9962      5265
+
+    accuracy                         0.9928      5535
+   macro avg     0.9611    0.9611    0.9611      5535
+weighted avg     0.9928    0.9928    0.9928      5535
+
+
+Running robustness tests on augmented model...
+
+--- missing_data ---
+  missing_rate=0.00 | f1_macro=0.9611±0.0000 | f1_0=0.9259±0.0000
+  missing_rate=0.10 | f1_macro=0.9571±0.0019 | f1_0=0.9183±0.0036
+  missing_rate=0.20 | f1_macro=0.9499±0.0041 | f1_0=0.9047±0.0079
+  missing_rate=0.30 | f1_macro=0.9286±0.0045 | f1_0=0.8640±0.0085
+  missing_rate=0.40 | f1_macro=0.8923±0.0069 | f1_0=0.7944±0.0131
+  missing_rate=0.50 | f1_macro=0.8059±0.0064 | f1_0=0.6289±0.0123
+
+--- gaussian_noise ---
+  sigma=0.00 | f1_macro=0.9611±0.0000 | f1_0=0.9259±0.0000
+  sigma=0.50 | f1_macro=0.9567±0.0018 | f1_0=0.9175±0.0034
+  sigma=1.00 | f1_macro=0.9372±0.0058 | f1_0=0.8806±0.0110
+  sigma=1.50 | f1_macro=0.9017±0.0066 | f1_0=0.8131±0.0125
+  sigma=2.00 | f1_macro=0.8490±0.0083 | f1_0=0.7125±0.0158
+  sigma=3.00 | f1_macro=0.7219±0.0094 | f1_0=0.4686±0.0180
+
+--- point_outliers ---
+  outlier_rate=0.00 | f1_macro=0.9611±0.0000 | f1_0=0.9259±0.0000
+  outlier_rate=0.05 | f1_macro=0.9581±0.0011 | f1_0=0.9204±0.0021
+  outlier_rate=0.10 | f1_macro=0.9485±0.0035 | f1_0=0.9021±0.0067
+  outlier_rate=0.20 | f1_macro=0.9247±0.0051 | f1_0=0.8567±0.0097
+  outlier_rate=0.30 | f1_macro=0.8657±0.0073 | f1_0=0.7441±0.0140
+
+Robustness plot: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dualrnn_augmented/robustness_augmented.png
+Done.
+=== Job finished: Tue Jun  2 01:53:19 PM UTC 2026 ===

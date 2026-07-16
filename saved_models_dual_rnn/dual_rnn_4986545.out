@@ -1,0 +1,82 @@
+=== Job started: Tue Jun  2 10:35:07 AM UTC 2026 ===
+Node: nid010013
+GPU: 0
+pandas: 3.0.3 | torch: 2.6.0+cu126
+CUDA available: True
+CUDA device: NVIDIA GH200 120GB
+Device: cuda
+MAX_EPOCHS=200, PATIENCE=35
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+
+Split — train: 11070, val: 5535, test: 5535
+Train label dist: [540, 10530]
+Val   label dist: [270, 5265]
+Test  label dist: [270, 5265]
+
+============================================================
+Config A: {'rnn_type': 'gru', 'hidden_size': 96, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.2, 'mlp_hidden': 192, 'lr': 0.0008, 'weight_decay': 0.0001, 'batch_size': 128, 'fixed_len': 48}
+Epoch 001 | loss=0.5649 | train_f1=0.5124 | val_f1=0.5254 | no_improve=0/35
+Epoch 010 | loss=0.4799 | train_f1=0.5302 | val_f1=0.5319 | no_improve=2/35
+Epoch 020 | loss=0.2430 | train_f1=0.7482 | val_f1=0.7626 | no_improve=0/35
+Epoch 030 | loss=0.0715 | train_f1=0.8866 | val_f1=0.8853 | no_improve=1/35
+Epoch 040 | loss=0.0511 | train_f1=0.9475 | val_f1=0.9430 | no_improve=1/35
+Epoch 050 | loss=0.0067 | train_f1=0.9789 | val_f1=0.9776 | no_improve=8/35
+Epoch 060 | loss=0.0043 | train_f1=0.9937 | val_f1=0.9952 | no_improve=3/35
+Epoch 070 | loss=0.0028 | train_f1=0.9942 | val_f1=0.9961 | no_improve=2/35
+Epoch 080 | loss=0.0045 | train_f1=0.9952 | val_f1=0.9961 | no_improve=9/35
+Epoch 090 | loss=0.0018 | train_f1=0.9942 | val_f1=0.9942 | no_improve=5/35
+Epoch 100 | loss=0.0017 | train_f1=0.9952 | val_f1=0.9981 | no_improve=15/35
+Epoch 110 | loss=0.0032 | train_f1=0.9942 | val_f1=1.0000 | no_improve=25/35
+Epoch 120 | loss=0.0019 | train_f1=0.9971 | val_f1=0.9981 | no_improve=35/35
+Early stopping at epoch 120. Best epoch: 85, best val f1_macro: 1.0000
+Config A best val f1_macro: 1.0000
+
+============================================================
+Config B: {'rnn_type': 'lstm', 'hidden_size': 64, 'num_layers': 2, 'bidirectional': True, 'dropout': 0.3, 'mlp_hidden': 128, 'lr': 0.001, 'weight_decay': 0.0005, 'batch_size': 64, 'fixed_len': 64}
+Epoch 001 | loss=0.5943 | train_f1=0.5515 | val_f1=0.5669 | no_improve=0/35
+Epoch 010 | loss=0.5175 | train_f1=0.5285 | val_f1=0.5456 | no_improve=6/35
+Epoch 020 | loss=0.4417 | train_f1=0.5803 | val_f1=0.6069 | no_improve=3/35
+Epoch 030 | loss=0.3388 | train_f1=0.6477 | val_f1=0.6554 | no_improve=3/35
+Epoch 040 | loss=0.2712 | train_f1=0.6871 | val_f1=0.6751 | no_improve=6/35
+Epoch 050 | loss=0.2158 | train_f1=0.7761 | val_f1=0.7690 | no_improve=0/35
+Epoch 060 | loss=0.2117 | train_f1=0.7603 | val_f1=0.7730 | no_improve=1/35
+Epoch 070 | loss=0.1115 | train_f1=0.8403 | val_f1=0.8782 | no_improve=0/35
+Epoch 080 | loss=0.0758 | train_f1=0.9325 | val_f1=0.9330 | no_improve=0/35
+Epoch 090 | loss=0.1066 | train_f1=0.9080 | val_f1=0.8872 | no_improve=4/35
+Epoch 100 | loss=0.0537 | train_f1=0.9297 | val_f1=0.9335 | no_improve=2/35
+Epoch 110 | loss=0.0738 | train_f1=0.9062 | val_f1=0.9099 | no_improve=1/35
+Epoch 120 | loss=0.0627 | train_f1=0.9459 | val_f1=0.9442 | no_improve=7/35
+Epoch 130 | loss=0.1268 | train_f1=0.9034 | val_f1=0.9119 | no_improve=2/35
+Epoch 140 | loss=0.2853 | train_f1=0.7515 | val_f1=0.7989 | no_improve=12/35
+Epoch 150 | loss=0.0445 | train_f1=0.9594 | val_f1=0.9777 | no_improve=6/35
+Epoch 160 | loss=0.0252 | train_f1=0.9824 | val_f1=0.9835 | no_improve=6/35
+Epoch 170 | loss=0.0973 | train_f1=0.9790 | val_f1=0.9820 | no_improve=5/35
+Epoch 180 | loss=0.0205 | train_f1=0.9786 | val_f1=0.9759 | no_improve=15/35
+Epoch 190 | loss=0.0550 | train_f1=0.9884 | val_f1=0.9883 | no_improve=7/35
+Epoch 200 | loss=0.0233 | train_f1=0.9909 | val_f1=0.9981 | no_improve=17/35
+Config B best val f1_macro: 1.0000
+
+Winner: Config A — val f1_macro: 1.0000
+Training history saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_training_history.csv
+
+Checkpoint: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_val_f1_macro_1.0000.pt
+Best epoch: 183
+Val  metrics: {'acc': 1.0, 'balanced_acc': 1.0, 'f1_0': 1.0, 'f1_pos': 1.0, 'f1_macro': 1.0}
+Test metrics: {'acc': 1.0, 'balanced_acc': 1.0, 'f1_0': 1.0, 'f1_pos': 1.0, 'f1_macro': 1.0}
+
+Test confusion matrix:
+[[ 270    0]
+ [   0 5265]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000       270
+           1     1.0000    1.0000    1.0000      5265
+
+    accuracy                         1.0000      5535
+   macro avg     1.0000    1.0000    1.0000      5535
+weighted avg     1.0000    1.0000    1.0000      5535
+
+Training curves saved to: /home/b5by/zhirong.b5by/work/willey revise/saved_models_dual_rnn/dual_rnn_server_training_curves.png
+=== Job finished: Tue Jun  2 10:44:10 AM UTC 2026 ===

@@ -1,0 +1,8 @@
+Variant,F1_macro,F1_class0,F1_class1,Prec_class0,Rec_class0,Balanced_Acc,Accuracy
+Full model (baseline),0.9981,0.9963,0.9998,0.9926,1.0,0.9998,0.9996
+No TC  (zero TC input),0.9981,0.9963,0.9998,0.9926,1.0,0.9998,0.9996
+No DM  (zero DM input),0.4874,0.0,0.9748,0.0,0.0,0.4998,0.9509
+No Static (zero static),0.6795,0.3817,0.9772,0.6098,0.2778,0.6343,0.9561
+"DM branch only (no TC, no St)",0.6795,0.3817,0.9772,0.6098,0.2778,0.6343,0.9561
+DM mean only  (no temporal),0.5895,0.2431,0.9359,0.1768,0.3889,0.648,0.8818
+"TC branch only (no DM, no St)",0.4875,0.0,0.975,0.0,0.0,0.5,0.9512

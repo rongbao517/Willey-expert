@@ -1,0 +1,65 @@
+=== Job started: Tue Jun  2 02:43:03 PM UTC 2026 ===
+Node: nid010632  GPU: 0
+optuna=4.8.0  torch=2.6.0+cu126  sqlite3=3.50.2
+CUDA=True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+N_TRIALS=60, TRIAL_MAX_EPOCHS=60, FINAL_MAX_EPOCHS=200
+
+Loading data...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Train=11070, Val=5535, Test=5535
+Train label dist: [540, 10530]
+
+Starting Optuna: 60 trials × up to 60 epochs
+Optuna finished in 73.5 min
+
+Best trial #34  val f1_macro=1.0000
+Best params: {'rnn_type': 'gru', 'hidden_size': 64, 'num_layers': 1, 'bidirectional': True, 'dropout': 0.2309176247956376, 'mlp_hidden': 256, 'lr': 0.0037271778772973384, 'weight_decay': 9.753671913830174e-06, 'batch_size': 128, 'fixed_len': 48, 'focal_gamma': 2.6998029573866216}
+All trials saved.
+
+============================================================
+Final training (200 epochs, patience=35)...
+Epoch 001 | loss=0.2059 | lr=3.73e-03 | val_f1=0.6279 (th=0.135) | no_improve=0/35
+Epoch 010 | loss=0.1708 | lr=3.70e-03 | val_f1=0.6597 (th=0.175) | no_improve=0/35
+Epoch 020 | loss=0.1090 | lr=3.64e-03 | val_f1=0.7831 (th=0.140) | no_improve=0/35
+Epoch 030 | loss=0.0454 | lr=3.53e-03 | val_f1=0.9283 (th=0.100) | no_improve=0/35
+Epoch 040 | loss=0.0217 | lr=3.37e-03 | val_f1=0.9546 (th=0.185) | no_improve=2/35
+Epoch 050 | loss=0.0260 | lr=3.19e-03 | val_f1=0.9490 (th=0.075) | no_improve=6/35
+Epoch 060 | loss=0.0130 | lr=2.97e-03 | val_f1=0.9707 (th=0.155) | no_improve=9/35
+Epoch 070 | loss=0.0146 | lr=2.72e-03 | val_f1=0.9696 (th=0.060) | no_improve=19/35
+Epoch 080 | loss=0.0112 | lr=2.45e-03 | val_f1=0.9786 (th=0.130) | no_improve=29/35
+Early stop @ epoch 86. Best epoch 51, val f1=0.9840
+
+Best val f1_macro: 0.9840  threshold: 0.155
+
+============================================================
+CM-DualRNN Final Results
+============================================================
+Model params: 234,782
+Best epoch: 51  threshold: 0.155
+Val  metrics: {'acc': 0.9971093044263776, 'balanced_acc': 0.9703703703703703, 'f1_macro': 0.9839742429747974, 'f1_0': 0.9694656488549618, 'f1_pos': 0.998482837094633, 'precision_0': 1.0, 'recall_0': 0.9407407407407408}
+Test metrics: {'acc': 0.9965672990063233, 'balanced_acc': 0.9753561253561254, 'f1_macro': 0.9812747753338054, 'f1_0': 0.9643527204502814, 'f1_pos': 0.9981968302173294, 'precision_0': 0.9771863117870723, 'recall_0': 0.9518518518518518}
+
+Test confusion matrix:
+[[ 257   13]
+ [   6 5259]]
+
+Test classification report:
+              precision    recall  f1-score   support
+
+           0     0.9772    0.9519    0.9644       270
+           1     0.9975    0.9989    0.9982      5265
+
+    accuracy                         0.9966      5535
+   macro avg     0.9874    0.9754    0.9813      5535
+weighted avg     0.9965    0.9966    0.9965      5535
+
+
+============================================================
+COMPARISON vs DualRNN baseline (test f1_macro=0.9981):
+  CM-DualRNN test f1_macro = 0.9813
+  Δ = -0.0168  (↓ degradation)
+
+Plots saved. Done.
+=== Job finished: Tue Jun  2 03:58:49 PM UTC 2026 ===

@@ -1,0 +1,55 @@
+=== Job started: Tue Jun  2 08:12:01 PM UTC 2026  Node: nid010882 ===
+torch 2.6.0+cu126   cuda: True
+GPU: NVIDIA GH200 120GB
+Device: cuda
+
+Building panel tensors...
+Time split — train [1, 2, 3, 4, 5, 6], val [7, 8, 9], test [10, 11, 12]
+Panel: N=1845, M=12, T_eff=32, D=13
+
+=================================================================
+  Training: All redesigns combined
+  (recency_attn + scalar_static_gate + semantic_spatial_gate)
+=================================================================
+  Epoch 001 | loss=0.4342 | val_f1=0.5725 (th=0.150) | no_improve=0/50
+  Epoch 020 | loss=0.2884 | val_f1=0.6278 (th=0.130) | no_improve=0/50
+  Epoch 040 | loss=0.2421 | val_f1=0.6525 (th=0.145) | no_improve=3/50
+  Epoch 060 | loss=0.1890 | val_f1=0.6971 (th=0.100) | no_improve=0/50
+  Epoch 080 | loss=0.1364 | val_f1=0.7753 (th=0.130) | no_improve=0/50
+  Epoch 100 | loss=0.1074 | val_f1=0.7921 (th=0.085) | no_improve=13/50
+  Epoch 120 | loss=0.0819 | val_f1=0.8456 (th=0.090) | no_improve=2/50
+  Epoch 140 | loss=0.0622 | val_f1=0.8657 (th=0.065) | no_improve=13/50
+  Epoch 160 | loss=0.0424 | val_f1=0.9023 (th=0.080) | no_improve=2/50
+  Epoch 180 | loss=0.0354 | val_f1=0.8986 (th=0.050) | no_improve=14/50
+  Epoch 200 | loss=0.0307 | val_f1=0.9025 (th=0.055) | no_improve=34/50
+  Epoch 220 | loss=0.0316 | val_f1=0.9018 (th=0.050) | no_improve=11/50
+  Epoch 240 | loss=0.0226 | val_f1=0.9173 (th=0.050) | no_improve=13/50
+  Epoch 260 | loss=0.0258 | val_f1=0.9218 (th=0.050) | no_improve=2/50
+  Epoch 280 | loss=0.0242 | val_f1=0.9244 (th=0.050) | no_improve=5/50
+  Epoch 300 | loss=0.0188 | val_f1=0.9212 (th=0.055) | no_improve=25/50
+
+  Test → F1_macro=0.9420 | F1_c0=0.8901 | Bal_acc=0.9677
+  Confusion:
+  [[ 255   15]
+ [  48 5217]]
+
+Saved to /home/b5by/zhirong.b5by/work/willey revise/saved_models_agg_improved_v2/ablation_agg_gru.csv
+
+===========================================================================
+STRUCTURAL ABLATION — UPDATED
+===========================================================================
+Variant                                 F1_macro   F1_c0        Δ
+---------------------------------------------------------------------------
+Full model (retrained)                    0.9133  0.8363   baseline
+No spatial attention                      0.8829  0.7783  -0.0304
+No cross-modal gate (avg)                 0.9422  0.8907  +0.0289
+No temporal attn (last state)             0.9592  0.9225  +0.0459
+No spatial gating (plain attn)            0.9596  0.9233  +0.0463
+Static-gate fusion                        0.9319  0.8713  +0.0186
+Recency-biased attn                       0.9803  0.9626  +0.0670
+Semantic spatial gate                     0.9613  0.9265  +0.0480
+All redesigns combined                    0.9420  0.8901  +0.0287
+===========================================================================
+
+Done.
+=== Job finished: Tue Jun  2 08:13:42 PM UTC 2026 ===

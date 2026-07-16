@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/b5by/zhirong.b5by/work/willey revise/eta_sensitivity.py", line 91, in <module>
+    for node_i, gid in enumerate(grid_ids):
+                                 ^^^^^^^^
+NameError: name 'grid_ids' is not defined
