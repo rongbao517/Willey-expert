@@ -1,0 +1,2 @@
+vehicles_per_vertiport,fleet_size,discharge_rate,charging_rate_per_bin,dwell_min,demand_source,rebalance_interval,rebalance_min_reserve,predictive_rebalancing,predictive_threshold,predictive_gain,predictive_window,n_rebalance_moves_total,n_bins,total_real_demand,total_met,total_unmet,assignment_ratio,big_picture_assignment_ratio,cumulative_cost
+250,7500,1.0,25.0,5.0,full_dynspeed,1,1,True,1.5,1.0,30,287487,500,1247133.2990608597,1246623,257693.9503291368,0.8286970373678534,0.9995908223593709,62663025.438043565
